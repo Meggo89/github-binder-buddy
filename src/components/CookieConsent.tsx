@@ -1,12 +1,6 @@
 import { useState, useEffect } from 'react';
 import { X } from 'lucide-react';
-import { grantAnalyticsConsent, revokeAnalyticsConsent } from '../utils/analytics';
-
-type CookiePreferences = {
-  necessary: boolean;
-  analytics: boolean;
-  marketing: boolean;
-};
+import { applyAnalyticsConsent, readCookiePreferences, type CookiePreferences } from '../utils/consent';
 
 export function CookieConsent() {
   const [showBanner, setShowBanner] = useState(false);
@@ -18,15 +12,13 @@ export function CookieConsent() {
   });
 
   useEffect(() => {
-    // Banner shows once per browser. GA itself was already initialised in
-    // main.tsx via Consent Mode v2 with analytics granted by default.
-    const cookieChoices = localStorage.getItem('cookiePreferences');
-    if (!cookieChoices) {
+    // Banner shows once per browser. Google Analytics and Snitcher stay off (no cookies) until the
+    // visitor accepts Analytics; a saved choice was already applied at start-up.
+    const saved = readCookiePreferences();
+    if (!saved) {
       setShowBanner(true);
     } else {
-      const saved = JSON.parse(cookieChoices) as CookiePreferences;
       setPreferences(saved);
-      if (saved.analytics === false) revokeAnalyticsConsent();
     }
   }, []);
 
@@ -38,14 +30,13 @@ export function CookieConsent() {
     };
     setPreferences(newPreferences);
     localStorage.setItem('cookiePreferences', JSON.stringify(newPreferences));
-    grantAnalyticsConsent();
+    applyAnalyticsConsent(true);
     setShowBanner(false);
   };
 
   const handleSavePreferences = () => {
     localStorage.setItem('cookiePreferences', JSON.stringify(preferences));
-    if (preferences.analytics) grantAnalyticsConsent();
-    else revokeAnalyticsConsent();
+    applyAnalyticsConsent(preferences.analytics);
     setShowBanner(false);
     setShowPreferences(false);
   };
@@ -58,7 +49,7 @@ export function CookieConsent() {
     };
     setPreferences(newPreferences);
     localStorage.setItem('cookiePreferences', JSON.stringify(newPreferences));
-    revokeAnalyticsConsent();
+    applyAnalyticsConsent(false);
     setShowBanner(false);
     setShowPreferences(false);
   };

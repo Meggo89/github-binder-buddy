@@ -85,6 +85,20 @@ export default function PrivacyPolicy() {
                 We use cookies and similar tracking technologies to track activity on our website and improve user
                 experience. You can control cookies through your browser settings.
               </p>
+              <p>
+                We use Google Analytics to understand how visitors use our website, and it only runs if you accept
+                Analytics cookies in our cookie banner.
+              </p>
+              <p>
+                We use Snitcher to identify the companies, not the individuals, that visit our website. Snitcher
+                matches a visitor&apos;s IP address to the organisation it belongs to, and we use this only to
+                understand which businesses are reading our content. It also records which pages are viewed. You can
+                read how Snitcher handles data in its{' '}
+                <a href="https://www.snitcher.com/privacy-policy" target="_blank" rel="noopener noreferrer">
+                  privacy policy
+                </a>
+                .
+              </p>
 
               <h2>8. Third-Party Links</h2>
               <p>
