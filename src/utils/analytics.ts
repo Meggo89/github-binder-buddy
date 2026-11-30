@@ -1,12 +1,11 @@
-// Google Analytics 4, fired on every page load. Consent Mode v2 defaults to
-// analytics_storage=granted (so pageview data flows) and ad_storage=denied
-// (so no advertising cookies). The cookie banner can still upgrade or revoke
-// these later, but data flows from the first visit, which is what we need.
+// Google Analytics 4. Loaded only after the visitor accepts Analytics in the cookie banner
+// (see src/utils/consent.ts): main.tsx calls initAnalytics() at start-up when consent was given
+// on an earlier visit, and the banner calls it when consent is given. Consent Mode v2 then sets
+// analytics_storage=granted and ad_storage=denied (no advertising cookies). If the visitor later
+// withdraws consent, analytics_storage is set back to denied.
 //
-// Privacy posture: anonymize_ip is on. No advertising cookies. No PII goes
-// into the dataLayer from this firm-side code. UK ICO position on GA4 with
-// IP anonymisation + analytics-only consent is broadly accepted for B2B
-// sites of this kind, but talk to your DPO if you want a stricter default.
+// Privacy posture: anonymize_ip is on. No advertising cookies. No PII goes into the dataLayer
+// from this firm-side code.
 
 const GA_MEASUREMENT_ID = 'G-WQSRQFBCPC';
 
