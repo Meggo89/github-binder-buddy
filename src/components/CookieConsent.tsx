@@ -7,7 +7,7 @@ export function CookieConsent() {
   const [showPreferences, setShowPreferences] = useState(false);
   const [preferences, setPreferences] = useState<CookiePreferences>({
     necessary: true, // Always true as these are essential
-    analytics: true,
+    analytics: false, // Unticked until the visitor chooses: pre-ticked boxes are not valid consent
     marketing: false,
   });
 
