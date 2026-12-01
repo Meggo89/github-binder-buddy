@@ -192,6 +192,16 @@ else {
   if (lastmods !== locs.length) errors.push(`sitemap: ${locs.length - lastmods} URLs without lastmod`);
 }
 
+// Report PDFs are only reachable through the download form: no page, Markdown copy, llms.txt or
+// sitemap may link to /downloads/ directly. (The form's own link is added in the browser, after
+// the visitor has submitted it, so it never appears in the built HTML.)
+for (const f of files) {
+  if (!/\.(html|md|txt|xml)$/.test(f) || f.includes(`${path.sep}downloads${path.sep}`)) continue;
+  const body = fs.readFileSync(f, 'utf8');
+  const hit = body.match(/(?:href="|\]\(|<loc>|\s)(?:https:\/\/mastellagroup\.com)?\/downloads\/[^"\s)<]+\.pdf/);
+  if (hit) errors.push(`${'/' + path.relative(DIST, f).split(path.sep).join('/')}: links straight to a report PDF (${hit[0].trim()})`);
+}
+
 // llms.txt: every mastellagroup.com URL in it is a built page or file, and every sector report is
 // listed with its Markdown copy and its own meta description.
 const llmsFile = path.join(DIST, 'llms.txt');

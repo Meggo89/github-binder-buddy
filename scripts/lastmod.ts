@@ -10,6 +10,8 @@ import { indexablePages, readLedger, today, LEDGER, type Ledger } from './page-t
 import { articles } from '../src/content/insights';
 
 const SEED = process.argv.includes('--seed');
+// `--rehash`: keep every recorded date and store fresh hashes (after a change to how text is hashed).
+const REHASH = process.argv.includes('--rehash');
 
 function gitDate(files: string[]): string | null {
   try {
@@ -63,6 +65,8 @@ let changed = 0;
 for (const { route, hash } of indexablePages()) {
   if (SEED) {
     next[route] = { hash, lastmod: seedDate(route) ?? today() };
+  } else if (REHASH && old[route]) {
+    next[route] = { hash, lastmod: old[route].lastmod };
   } else if (old[route]?.hash === hash) {
     next[route] = old[route];
   } else {
@@ -71,4 +75,4 @@ for (const { route, hash } of indexablePages()) {
   }
 }
 fs.writeFileSync(LEDGER, JSON.stringify(next, null, 2) + '\n');
-console.log(`lastmod: ${Object.keys(next).length} pages, ${SEED ? 'seeded from git history' : `${changed} changed`}; wrote src/seo/lastmod.json`);
+console.log(`lastmod: ${Object.keys(next).length} pages, ${SEED ? 'seeded from git history' : REHASH ? 'rehashed, dates kept' : `${changed} changed`}; wrote src/seo/lastmod.json`);

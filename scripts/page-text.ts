@@ -32,6 +32,9 @@ export function indexablePages(): { route: string; hash: string }[] {
     if (/noindex/i.test(document.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '')) continue;
     const root = document.querySelector('#root');
     if (!root) continue;
+    // Controls marked data-md-skip (the Markdown link, the report download form) are page chrome,
+    // not content: a change to them should not move a page's lastmod.
+    root.querySelectorAll('[data-md-skip]').forEach((el: Element) => el.remove());
     const parts: string[] = [];
     const header = root.querySelector(':scope > div > header');
     if (header) {

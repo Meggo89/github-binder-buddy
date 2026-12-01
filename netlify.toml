@@ -50,6 +50,12 @@
   [headers.values]
     Cache-Control = "public, max-age=3600"
 
+# Report PDFs sit behind the download form on each report page: keep them out of search results.
+[[headers]]
+  for = "/downloads/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # Plain-text Markdown copies of key pages (written at build time by scripts/build-markdown.ts).
 [[headers]]
   for = "/*.md"

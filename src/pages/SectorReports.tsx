@@ -48,7 +48,7 @@ function ReportEntry({ article }: { article: Article }) {
       </div>
       {article.download && (
         <a
-          href={article.download.href}
+          href={`/insights/${article.slug}/#download`}
           className="mt-3 sm:mt-0 inline-flex items-center gap-2 text-sm font-medium text-navy hover:text-accent-dark transition-colors whitespace-nowrap"
         >
           <Download className="h-4 w-4" aria-hidden="true" />
