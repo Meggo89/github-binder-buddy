@@ -2,10 +2,11 @@ import { Fragment } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useParams, Link } from 'react-router-dom';
 import NotFound from './NotFound';
-import { ArrowLeft, Calendar, Clock, Download, User } from 'lucide-react';
+import { ArrowLeft, Calendar, Clock, User } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { PageLayout } from '../components/layout';
 import { MarkdownLink } from '../components/MarkdownLink';
+import { ReportDownload } from '../components/forms/ReportDownload';
 import { markdownPathFor } from '../seo/markdown';
 import { getArticle, articles, INSIGHT_LINKS, type Article } from '../content/insights';
 import { SECTOR_REPORTS, SECTOR_REPORTS_PATH } from '../content/insights/sector-reports';
@@ -148,15 +149,7 @@ export default function InsightArticle() {
                 {article.standfirst && (
                   <p className="text-lg md:text-xl text-sand-light leading-relaxed mb-6 max-w-2xl">{article.standfirst}</p>
                 )}
-                {article.download && (
-                  <a
-                    href={article.download.href}
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent-light underline underline-offset-4 mb-8"
-                  >
-                    <Download className="h-4 w-4" />
-                    {article.download.label}
-                  </a>
-                )}
+                {article.download && <ReportDownload sector={article.slug.replace(/-ma-2026$/, '')} sectorName={reportMeta?.label ?? article.title} href={article.download.href} />}
                 <div className="flex flex-wrap items-center gap-6 text-sm text-sand-light">
                   <span className="flex items-center gap-2"><User className="h-4 w-4" /> {article.author}</span>
                   <span className="flex items-center gap-2"><Calendar className="h-4 w-4" /> {article.date}</span>
