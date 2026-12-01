@@ -58,7 +58,7 @@ export default function PrivacyPolicy() {
               </ul>
               <p>
                 When you download one of our sector reports, we keep the details you give us so we can provide the
-                report and, if you ticked the box, send you future reports. You can ask us to delete them at any time by
+                report and, if you ticked the box, send you the report update and new deals in that sector. You can ask us to delete them at any time by
                 emailing <a href="mailto:leo@mastellagroup.com">leo@mastellagroup.com</a>.
               </p>
 

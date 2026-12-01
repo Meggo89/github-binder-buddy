@@ -149,7 +149,7 @@ export default function InsightArticle() {
                 {article.standfirst && (
                   <p className="text-lg md:text-xl text-sand-light leading-relaxed mb-6 max-w-2xl">{article.standfirst}</p>
                 )}
-                {article.download && <ReportDownload sector={article.slug.replace(/-ma-2026$/, '')} href={article.download.href} />}
+                {article.download && <ReportDownload sector={article.slug.replace(/-ma-2026$/, '')} sectorName={reportMeta?.label ?? article.title} href={article.download.href} />}
                 <div className="flex flex-wrap items-center gap-6 text-sm text-sand-light">
                   <span className="flex items-center gap-2"><User className="h-4 w-4" /> {article.author}</span>
                   <span className="flex items-center gap-2"><Calendar className="h-4 w-4" /> {article.date}</span>

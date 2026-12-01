@@ -45,9 +45,17 @@ const label = 'block text-xs font-mono text-navy tracking-widest uppercase mb-2'
 const button =
   'inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent-light underline underline-offset-4';
 
-type Props = { sector: string; href: string };
+type Props = { sector: string; sectorName: string; href: string };
 
-export function ReportDownload({ sector, href }: Props) {
+// The sector's display name as it reads mid-sentence: "Nurseries and childcare" becomes
+// "nurseries and childcare", while a label that opens with an acronym ("IT, MSP and cyber") is kept.
+function inSentence(name: string): string {
+  const first = name.split(/[\s,]/)[0];
+  return first.length > 1 && first === first.toUpperCase() ? name : name.charAt(0).toLowerCase() + name.slice(1);
+}
+
+export function ReportDownload({ sector, sectorName, href }: Props) {
+  const sectorText = inSentence(sectorName);
   // Both start false so the server render and the first client render match; the browser flag
   // and a #download link from the hub are read after mount.
   const [unlocked, setUnlocked] = useState(false);
@@ -115,7 +123,9 @@ export function ReportDownload({ sector, href }: Props) {
         <div className="max-w-xl rounded-xl border border-navy/10 bg-sand-light p-6">
           <p className="flex items-start gap-3 text-navy leading-relaxed">
             <CheckCircle className="h-5 w-5 text-accent-dark shrink-0 mt-0.5" aria-hidden="true" />
-            <span>Thank you. Your download should start now. If it does not, use the link below.</span>
+            <span>
+              Thank you. Your download has started. If you ticked the box, we&apos;ll email you when the 2027 update and new deals in {sectorText} are out.
+            </span>
           </p>
           <div className="mt-4">{directLink}</div>
         </div>
@@ -125,7 +135,7 @@ export function ReportDownload({ sector, href }: Props) {
         <>
           <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="report-download-form" className={button}>
             <Download className="h-4 w-4" aria-hidden="true" />
-            Download the full report (PDF)
+            Get the full report and sector updates
           </button>
           {open && (
             <form
@@ -135,6 +145,9 @@ export function ReportDownload({ sector, href }: Props) {
               onSubmit={submit}
               className="mt-5 max-w-xl rounded-xl border border-accent/40 bg-sand-light p-6 space-y-4"
             >
+              <h2 className="font-serif text-xl text-navy leading-snug">
+                Get the full report as a PDF, plus the 2027 update and new deals in {sectorText} by email
+              </h2>
               <input type="hidden" name="form-name" value="report-download" />
               <input type="hidden" name="sector" value={sector} />
               <p className="hidden">
@@ -177,7 +190,7 @@ export function ReportDownload({ sector, href }: Props) {
                   onChange={(e) => setFutureReports(e.target.checked)}
                   className="mt-0.5 rounded border-navy/30 text-accent focus:ring-accent"
                 />
-                Send me future Mastella sector reports and insights.
+                Yes, send me the 2027 update and new deals in {sectorText}
               </label>
               <button
                 type="submit"
