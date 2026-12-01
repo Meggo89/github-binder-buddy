@@ -100,16 +100,23 @@ UK sector M&A reports 2026, by Mastella Advisory: who is buying owner-managed bu
 
 ## Insight articles
 
-- UK search funds explained: https://mastellagroup.com/insights/uk-search-funds-explained/
-- Search fund vs private equity vs strategic buyer: https://mastellagroup.com/insights/search-fund-vs-private-equity-vs-strategic/
-- Rollover equity explained: https://mastellagroup.com/insights/rollover-equity-explained/
-- The 12 months before you sell: https://mastellagroup.com/insights/12-months-before-you-sell/
-- Accountant valuation vs market valuation: https://mastellagroup.com/insights/accountant-valuation-vs-market-valuation/
-- A comprehensive guide to business exits: https://mastellagroup.com/insights/comprehensive-guide-business-exits/
-- SME valuations, key considerations: https://mastellagroup.com/insights/sme-valuations-key-considerations/
-- AI in modern M&A transactions: https://mastellagroup.com/insights/ai-in-modern-ma-transactions/
-- The future of M&A in the technology sector: https://mastellagroup.com/insights/future-of-ma-technology-sector/
-- Post-merger integration success: https://mastellagroup.com/insights/post-merger-integration-success/
+- BADR halves in April 2027. Should you sell before 6 April?: https://mastellagroup.com/insights/badr-changes-april-2027-should-you-sell-before/ (Markdown: https://mastellagroup.com/insights/badr-changes-april-2027-should-you-sell-before.md)
+- Founders' Relief: who will actually qualify for the new 10% rate?: https://mastellagroup.com/insights/founders-relief-2027-who-qualifies/ (Markdown: https://mastellagroup.com/insights/founders-relief-2027-who-qualifies.md)
+- Earn-outs explained: what UK sellers actually receive, and how to protect it: https://mastellagroup.com/insights/earn-outs-explained-uk/ (Markdown: https://mastellagroup.com/insights/earn-outs-explained-uk.md)
+- Heads of terms: what's binding, what isn't, and what to settle before you sign: https://mastellagroup.com/insights/heads-of-terms-what-is-binding/ (Markdown: https://mastellagroup.com/insights/heads-of-terms-what-is-binding.md)
+- Normalised EBITDA: which add-backs buyers accept and which they reject: https://mastellagroup.com/insights/ebitda-add-backs-buyers-accept/ (Markdown: https://mastellagroup.com/insights/ebitda-add-backs-buyers-accept.md)
+- Warranties, indemnities and disclosure: limiting what you owe after the sale: https://mastellagroup.com/insights/warranties-indemnities-business-sale/ (Markdown: https://mastellagroup.com/insights/warranties-indemnities-business-sale.md)
+- Human Employment: The Next Frontier of Responsible Investing in the AI Era: https://mastellagroup.com/insights/human-employment-ai-era/ (Markdown: https://mastellagroup.com/insights/human-employment-ai-era.md)
+- UK search funds explained: https://mastellagroup.com/insights/uk-search-funds-explained/ (Markdown: https://mastellagroup.com/insights/uk-search-funds-explained.md)
+- Search fund vs private equity vs strategic buyer: https://mastellagroup.com/insights/search-fund-vs-private-equity-vs-strategic/ (Markdown: https://mastellagroup.com/insights/search-fund-vs-private-equity-vs-strategic.md)
+- Rollover equity explained: https://mastellagroup.com/insights/rollover-equity-explained/ (Markdown: https://mastellagroup.com/insights/rollover-equity-explained.md)
+- The 12 months before you sell: https://mastellagroup.com/insights/12-months-before-you-sell/ (Markdown: https://mastellagroup.com/insights/12-months-before-you-sell.md)
+- Accountant valuation vs market valuation: https://mastellagroup.com/insights/accountant-valuation-vs-market-valuation/ (Markdown: https://mastellagroup.com/insights/accountant-valuation-vs-market-valuation.md)
+- A comprehensive guide to business exits: https://mastellagroup.com/insights/comprehensive-guide-business-exits/ (Markdown: https://mastellagroup.com/insights/comprehensive-guide-business-exits.md)
+- SME valuations, key considerations: https://mastellagroup.com/insights/sme-valuations-key-considerations/ (Markdown: https://mastellagroup.com/insights/sme-valuations-key-considerations.md)
+- AI in modern M&A transactions: https://mastellagroup.com/insights/ai-in-modern-ma-transactions/ (Markdown: https://mastellagroup.com/insights/ai-in-modern-ma-transactions.md)
+- The future of M&A in the technology sector: https://mastellagroup.com/insights/future-of-ma-technology-sector/ (Markdown: https://mastellagroup.com/insights/future-of-ma-technology-sector.md)
+- Post-merger integration success: https://mastellagroup.com/insights/post-merger-integration-success/ (Markdown: https://mastellagroup.com/insights/post-merger-integration-success.md)
 
 ## Primary navigation
 

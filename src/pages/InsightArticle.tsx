@@ -134,6 +134,7 @@ export default function InsightArticle() {
                 ) : (
                   <Link
                     to="/insights/"
+                    data-md-skip=""
                     className="flex w-fit items-center gap-2 text-sand-light hover:text-accent transition-colors mb-10 text-sm"
                   >
                     <ArrowLeft className="h-4 w-4" />
