@@ -154,7 +154,6 @@ export default function InsightArticle() {
                   <span className="flex items-center gap-2"><User className="h-4 w-4" /> {article.author}</span>
                   <span className="flex items-center gap-2"><Calendar className="h-4 w-4" /> {article.date}</span>
                   <span className="flex items-center gap-2"><Clock className="h-4 w-4" /> {article.readTime}</span>
-                  {markdownHref && <MarkdownLink href={markdownHref} className="text-sand-light" />}
                 </div>
               </div>
             </FadeIn>
@@ -176,6 +175,13 @@ export default function InsightArticle() {
                     {i < parts.length - 1 && <BuyerListForm idPrefix={`buyer-list-${i + 1}`} report={article.formReportId ?? article.slug} niches={article.formNiches} />}
                   </Fragment>
                 ))}
+
+                {/* Plain-text copy, linked at the foot of the report just below the sources. */}
+                {markdownHref && (
+                  <p className="mt-6 mb-10">
+                    <MarkdownLink href={markdownHref} plain className="text-xs text-navy-light" />
+                  </p>
+                )}
 
                 <div className="prose-article">
                   <p>
