@@ -26,6 +26,8 @@ export type Article = {
   date: string;
   // Optional: last-modified date for Article schema. Falls back to `date`.
   dateModified?: string;
+  // Show "Updated <dateModified>" beside the date on the page. Opt in, for a report corrected after publication.
+  showUpdated?: boolean;
   readTime: string;
   image: string;
   category: string;

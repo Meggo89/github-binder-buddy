@@ -46,12 +46,12 @@ const article: Article = {
 <tr><td>Apr 2026</td><td>Animalcare: animal health, listed</td><td>Charterhouse</td><td>£235.2m equity; £244.3m with net debt</td><td>FY25 underlying EBITDA</td><td>13.8x, derived; 2.7x revenue</td></tr>
 <tr><td>Jan 2025</td><td>Randlab: equine animal health</td><td>Animalcare</td><td>£60.2m cash</td><td>Post-acquisition revenue</td><td>4.4x revenue, derived</td></tr>
 <tr><td>May 2025</td><td>CVS's pet crematoria business</td><td>Anima Care (Funecap)</td><td>£42.4m cash</td><td>Adjusted EBITDA</td><td>10x, published</td></tr>
-<tr><td>FY24 to FY26</td><td>CVS's acquisition programmes</td><td>CVS Group</td><td>£29.5m to £100.9m a year</td><td>Estimated full-year EBITDA</td><td>About 7.7x (FY24: £100.9m / £13.1m) and about 5.1x (FY26: £44.1m / £8.6m), derived; part-owned deals counted at full EBITDA, so indicative</td></tr>
+<tr><td>FY24 to FY26</td><td>CVS's acquisition programmes</td><td>CVS Group</td><td>£29.5m to £100.9m a year</td><td>Estimated full-year EBITDA</td><td>About 7.7x (FY24: £100.9m / £13.1m) and about 5.1x (FY26: £44.1m / £8.6m), derived; part-owned deals counted at full EBITDA, so indicative; mostly Australian practices, so a rough guide to UK prices only</td></tr>
 <tr><td>Oct 2024</td><td>Park Veterinary Hospital, Leicester</td><td>VetPartners</td><td>£3.58m, 9.8% deferred</td><td>Annualised revenue</td><td>About 1.9x revenue, derived</td></tr>
 </tbody></table></div>
       <h3 id="how-to-read-it">How to read it</h3>
       <p><strong>Brands with scale earn food-sector premiums.</strong> Butcher's at 7.6 to 9.3 times and Jollyes at about 12 times sit well above what small food producers achieve, and Animalcare shows animal health pricing higher still. Oaklins puts the average multiple for veterinary services at about 10.2 times EBITDA.</p>
-      <p><strong>Bolt-on practices price lower than the headlines suggest.</strong> On our calculation from CVS's disclosed consideration and its own estimate of full-year EBITDA for the businesses acquired, CVS paid about 7.7 times in FY24 and about 5.1 times in FY26 (part-owned deals counted at full EBITDA, so indicative). The one UK practice price in the accounts, at about 1.9 times revenue, is consistent with that.</p>
+      <p><strong>What a programme buyer pays.</strong> On our calculation from CVS's disclosed consideration and its own estimate of full-year EBITDA for the businesses acquired, CVS paid about 7.7 times in FY24 and about 5.1 times in FY26 (part-owned deals counted at full EBITDA, so indicative). Most of those acquisitions were in Australia (22 of 27 in FY24, and all of them in FY26, when CVS bought nothing in the UK), so they show how a programme buyer prices bolt-ons and are only a rough guide to UK practice prices. The one UK practice price in the accounts, at about 1.9 times revenue, is the only direct UK evidence.</p>
       <p><strong>The one published multiple is 10x, for a crematoria business with continuing work.</strong> The business keeps serving CVS practices under continuing arrangements, which gives the buyer a recurring flow of work (CVS's results confirm the 10x multiple). Recurring, contracted revenue earns the same premium here as in every sector we have studied.</p>
       <p><strong>Contingent elements are present but not dominant.</strong> CVS's latest programme carried about 28% contingent. Butcher's was bought with nothing deferred. This is a gentler structure market than agencies or packaging.</p>
       <p><strong>Administration changes the price entirely.</strong> Kennelpak's brands were bought after it failed, with 51 jobs lost, and Vital Pet Group went from a solvent sale to administrators inside three months. Wholesale distribution carries thin margins, and buyers price it accordingly.</p>
@@ -67,7 +67,7 @@ const article: Article = {
       <ol><li><strong>Split revenue by brand, own-label and distribution.</strong> Buyers price them differently, so present them separately.</li><li><strong>Show repeat purchase.</strong> Subscription numbers, reorder rates and retailer sell-through alongside invoiced sales.</li><li><strong>Document the accreditations.</strong> Manufacturing certifications, export registrations and the audit trail behind them.</li><li><strong>Reduce retailer concentration.</strong> Identify any customer above about 20% of sales and the terms it trades on.</li><li><strong>For practices: secure the clinicians.</strong> Buyers price the team, so settle who stays before a process starts.</li><li><strong>For practices: know the new rules.</strong> The transparency obligations phasing in from December 2026 will apply to large-group buyers; clean pricing and prescribing records make diligence short.</li><li><strong>Protect the brand.</strong> Trade marks registered, packaging rights clear, and any licensing documented.</li><li><strong>Watch working capital.</strong> Stock-heavy businesses leak value in completion adjustments; measure stock turns now.</li><li><strong>Mind the wholesale lesson.</strong> If distribution margins are thinning, act before the choice narrows.</li><li><strong>Decide your structure.</strong> All-cash deals exist here, and so do earn-outs around 28%; know which you would take.</li></ol>
       <h2 id="faq">FAQ</h2>
       <h3>What multiple will I get for my pet business?</h3>
-      <p>The evidence runs from about 5 to 8 times EBITDA for bolt-on and programme acquisitions, through 7.6 to 9.3 times for a scale pet food brand, to 10 times published for a crematoria business with continuing work and 12 to 14 times for retail scale and listed animal health. Size, brand and recurring revenue decide where in that range a business sits.</p>
+      <p>The evidence runs from about 5 to 8 times EBITDA for one listed group's programme acquisitions (mostly Australian, so a rough guide to UK prices), through 7.6 to 9.3 times for a scale pet food brand, to 10 times published for a crematoria business with continuing work and 12 to 14 times for retail scale and listed animal health. Size, brand and recurring revenue decide where in that range a business sits.</p>
       <h3>Who buys pet food businesses?</h3>
       <p>Investor-backed consolidators: The Nutriment Company, Inspired Pet Nutrition, Assisi, Pets Choice, plus overseas trade buyers. Several bought multiple brands in the period.</p>
       <h3>Can I sell a vet practice now?</h3>
@@ -100,14 +100,15 @@ const article: Article = {
     `,
   author: 'Leo Meggitt',
   date: '26 November 2026',
-  dateModified: '26 November 2026',
+  dateModified: '2 December 2026',
+  showUpdated: true,
   readTime: '12 min read',
   image: 'https://images.unsplash.com/photo-1488229297570-58520851e868?auto=format&fit=crop&q=80&w=2069',
   category: 'Sector Report',
   faqs: [
     {
       q: "What multiple will I get for my pet business?",
-      a: "The evidence runs from about 5 to 8 times EBITDA for bolt-on and programme acquisitions, through 7.6 to 9.3 times for a scale pet food brand, to 10 times published for a crematoria business with continuing work and 12 to 14 times for retail scale and listed animal health. Size, brand and recurring revenue decide where in that range a business sits.",
+      a: "The evidence runs from about 5 to 8 times EBITDA for one listed group's programme acquisitions (mostly Australian, so a rough guide to UK prices), through 7.6 to 9.3 times for a scale pet food brand, to 10 times published for a crematoria business with continuing work and 12 to 14 times for retail scale and listed animal health. Size, brand and recurring revenue decide where in that range a business sits.",
     },
     {
       q: "Who buys pet food businesses?",
