@@ -153,6 +153,7 @@ export default function InsightArticle() {
                 <div className="flex flex-wrap items-center gap-6 text-sm text-sand-light">
                   <span className="flex items-center gap-2"><User className="h-4 w-4" /> {article.author}</span>
                   <span className="flex items-center gap-2"><Calendar className="h-4 w-4" /> {article.date}</span>
+                  {article.showUpdated && article.dateModified && <span>Updated {article.dateModified}</span>}
                   <span className="flex items-center gap-2"><Clock className="h-4 w-4" /> {article.readTime}</span>
                 </div>
               </div>

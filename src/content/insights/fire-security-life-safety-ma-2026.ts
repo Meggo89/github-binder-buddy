@@ -48,7 +48,7 @@ const article: Article = {
 <tr><td>Sep 2025</td><td>Crime and Fire Defence Systems (security systems for infrastructure)</td><td>Journeo</td><td>£13.7m</td><td>Profit before tax £1.36m</td><td>10.1x profit before tax, derived</td></tr>
 <tr><td>Oct 2024</td><td>Argus Fire (sprinklers, suppression and detection)</td><td>Mitie</td><td>£38m</td><td>EBITDA £3.8m</td><td>10.0x EBITDA, derived</td></tr>
 <tr><td>Jun 2025</td><td>UK Safety Management (electrical and fire safety testing)</td><td>PTSG</td><td>£37.4m enterprise value</td><td>Operating profit £2.6m, full-year basis</td><td>14.3x operating profit, derived</td></tr>
-<tr><td>Aug 2025</td><td>Marlowe (fire, security, water and air compliance)</td><td>Mitie</td><td>£366m enterprise value</td><td>Adjusted EBITDA</td><td>11.2x, published by Mainsights</td></tr>
+<tr><td>Aug 2025</td><td>Marlowe (fire, security, water and air compliance)</td><td>Mitie</td><td>About £366m (offer value)</td><td>Adjusted EBITDA</td><td>11.2x, published by Mainsights</td></tr>
 </tbody></table></div>
       <p>Alongside these, two sets of accounts give prices without profits:</p>
       <ul><li><strong>Ranger, 2025:</strong> seven transactions at £1.4m to £3.1m each, £14.4m in total. Twelve more followed in the first months of 2026, including MarkOne Safety Solutions at £1.0m and Fidelity Integrated Systems at £2.7m.</li><li><strong>Churches group, year to April 2025:</strong> nine transactions at £0.5m to £5.9m each, £25.7m in total.</li></ul>
@@ -105,7 +105,8 @@ const article: Article = {
     `,
   author: 'Leo Meggitt',
   date: '23 November 2026',
-  dateModified: '24 November 2026',
+  dateModified: '2 December 2026',
+  showUpdated: true,
   readTime: '14 min read',
   image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=2070',
   category: 'Sector Report',
