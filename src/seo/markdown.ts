@@ -10,8 +10,9 @@ function normalise(path: string): string {
 }
 
 export function markdownPages(): string[] {
-  const reports = articles.filter((a) => a.category === 'Sector Report').map((a) => `/insights/${a.slug}`);
-  return [...STATIC_MARKDOWN_PAGES, ...reports];
+  // Every sector report and every insight article.
+  const insights = articles.map((a) => `/insights/${a.slug}`);
+  return [...STATIC_MARKDOWN_PAGES, ...insights];
 }
 
 // '/' -> '/index.md', '/insights/foo' -> '/insights/foo.md'. Null for pages without a copy.

@@ -101,6 +101,8 @@ function figures(t: string) {
 }
 function mdText(md: string) {
   return md
+    // Undo Markdown escapes (turndown writes "1. Heading" at a line start as "1\\. Heading").
+    .replace(/\\([\\`*_{}[\]()#+\-.!>|])/g, '$1')
     .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/https?:\/\/\S+/g, '')
