@@ -16,7 +16,7 @@ const article: Article = {
       <h2 id="executive-summary">Executive summary</h2>
       <p>Owners of accident repair centres, tyre and servicing businesses, motor factors, vehicle movement firms, fleet services and conversion businesses are selling into a market where private equity backed consolidators are doing most of the buying. We logged 43 UK transactions since January 2024 and read the buyers' filed accounts, which give prices for 14 of them.</p>
       <p><strong>Accident repair is where the money is going.</strong> Steer Automotive Group, controlled by Oakley Capital since April 2024, made nine acquisitions in its year to March 2025 for a cash outflow of £135.9m, taking its sites from 132 to 199. Activate Group, backed by Elysian Capital, The Vella Group and businesses backed by Sun European Partners are buying too.</p>
-      <p><strong>Bodyshop prices sit at about 0.6x to 1.1x revenue.</strong> Steer's accounts give prices from £1.1m to £57.7m. Most of its larger purchases worked out at 0.6x to 1.1x a year's revenue and, where profit could be read, about 6.6x to 9.8x annualised profit after tax. Every Steer purchase was paid in cash with nothing deferred.</p>
+      <p><strong>Bodyshop prices sit at about 0.6x to 1.1x revenue.</strong> Steer's accounts give prices from £1.1m to £57.7m. Most of its larger purchases worked out at 0.6x to 1.1x a year's revenue and, where profit could be read, about 6.6x to 9.8x annualised profit after tax. Steer's accounts show its bodyshop purchases settled in cash, with nothing deferred in the acquisition notes.</p>
       <p><strong>The listed groups have stepped back.</strong> Zigup and Halfords made no acquisitions in their latest financial years. The buyers now are private equity platforms and trade consolidators in tyres, motor factoring and vehicle logistics.</p>
       <p><strong>Demand is growing with the vehicle parc.</strong> The Department for Transport counted 42.9m licensed vehicles at the end of June 2026, including 2.3m zero emission vehicles, up 30.7% in a year. The leasing fleet reached 2.1m cars and vans. More complex vehicles need more specialist repair.</p>
       <p><strong>Skills are the constraint.</strong> An adviser report citing the Institute of the Motor Industry put unfilled automotive roles at about 16,000, mostly in body repair and paint. Buyers pay for technicians, approvals and equipment that are hard to replicate.</p>
@@ -46,7 +46,7 @@ const article: Article = {
 </tbody></table></div>
       <p>The listed groups are notable by their absence. Zigup reported no acquisitions in its year to April 2026, with goodwill unchanged at £111.9m. Its claims and services division earned underlying EBIT of £41.0m on £935.2m of revenue, a 4.4% margin. Halfords made no acquisition in its latest year; its Autocentres business earned £18.9m of underlying operating profit on £725.2m of revenue. Zigup manages a repair network of more than 600 bodyshops and repaired more than 200,000 vehicles in FY2025 (Zigup investor booklet, January 2026), so it remains a major source of work for independent repairers even while it is not buying them.</p>
       <h2 id="what-has-been-paid-the-valuation-evidence">What has been paid: the valuation evidence</h2>
-      <p>The table shows the deals in our log with a price in the buyer's accounts. Multiples are our own calculations from the revenue and profit each business earned after the deal, annualised, so they are approximate.</p>
+      <p>The table shows the 14 deals in our log with a price in the buyer's accounts, and one earlier Steer purchase, CVR in September 2023, from the same accounts. Multiples are our own calculations from the revenue and profit each business earned after the deal, annualised, so they are approximate.</p>
       <div class="report-table"><table>
 <thead><tr><th scope="col">Business</th><th scope="col">Date</th><th scope="col">Buyer</th><th scope="col">Price</th><th scope="col">What the figures imply</th></tr></thead>
 <tbody>
@@ -58,18 +58,22 @@ const article: Article = {
 <tr><td>Pronto Care Midlands, Mondex and Lovells</td><td>Feb 2024</td><td>Steer</td><td>£14.3m, cash</td><td>About 0.6x annualised revenue</td></tr>
 <tr><td>Chartwell (Derby)</td><td>May 2024</td><td>Steer</td><td>£12.5m, cash</td><td>About 14.8x annualised profit after tax; about 1.9x revenue</td></tr>
 <tr><td>Avant</td><td>Jul 2025</td><td>Activate</td><td>£8.6m, cash</td><td>About 1.3x annualised revenue</td></tr>
+<tr><td>CVR Group Holdings</td><td>Sep 2023</td><td>Steer</td><td>£5.3m, cash</td><td>About 0.5x annualised revenue (derived: £6.0m of revenue in 7 months, annualised to £10.3m); thin profit</td></tr>
 <tr><td>IRG Cardiff</td><td>Mar 2024</td><td>Steer</td><td>£5.2m, cash</td><td>Loss-making after the deal</td></tr>
 <tr><td>Mole Properties Holdings (Carcomm Coachworks)</td><td>Sep 2024</td><td>Steer</td><td>£5.1m, cash</td><td>About 9.8x annualised profit after tax; about 0.7x revenue</td></tr>
 <tr><td>The Accident Repair Centre Group</td><td>Oct 2024</td><td>Steer</td><td>£1.9m, cash</td><td>About 0.3x annualised revenue</td></tr>
 <tr><td>Two Motorcare sites (trade and assets)</td><td>Dec 2024</td><td>Activate</td><td>£1.9m</td><td>About 0.4x annualised revenue</td></tr>
+<tr><td>Ionracas</td><td>Oct 2024</td><td>Steer</td><td>£1.1m, cash</td><td>Net liabilities; loss-making after the deal</td></tr>
 <tr><td>First National Vehicles</td><td>Feb 2025</td><td>The Vella Group</td><td>£0.07m</td><td>Net liabilities; loss-making</td></tr>
 </tbody></table></div>
       <h3 id="how-to-read-it">How to read it</h3>
       <p><strong>Revenue is the steadier yardstick.</strong> Because the buyers' accounts show only the months each business was owned, revenue multiples are more reliable than profit multiples. Most of Steer's larger purchases sat between 0.6x and 1.1x annualised revenue. Chartwell, at about 1.9x, and Avant, at about 1.3x, were the highest.</p>
       <p><strong>Profit multiples cluster at about 6.6x to 9.8x after tax.</strong> Where profit after tax could be read over a reasonable period, Steer's purchases ranged from about 6.6x to 9.8x, with Chartwell higher at about 14.8x. These are on post-tax profit after the deal, not EBITDA, so they overstate the equivalent EBITDA multiple. We found no published multiples for the sector; HMT LLP's July 2026 review gives none.</p>
-      <p><strong>The prices were cash.</strong> Steer's accounts show no deferred or contingent element on any purchase. Some targets held significant cash, and the accounts do not say whether prices were on a cash-free, debt-free basis, so the headline figures are best read as what Steer paid in total.</p>
-      <p><strong>Small and loss-making sites go for little.</strong> The Accident Repair Centre Group sold for about 0.3x revenue and the Motorcare sites for about 0.4x. First National Vehicles, with net liabilities, went for £70,000.</p>
+      <p><strong>The prices were cash in the acquisition notes.</strong> Steer's accounts show no deferred or contingent element on any bodyshop purchase, although the group's creditors carry deferred and contingent consideration of £7.0m at 31 March 2024 that is not tied to named targets, so some earn-outs may sit outside the acquisition notes. Some targets held significant cash, and the accounts do not say whether prices were on a cash-free, debt-free basis, so the headline figures are best read as what Steer paid in total.</p>
+      <p><strong>Small and loss-making sites go for little.</strong> The Accident Repair Centre Group sold for about 0.3x revenue, the Motorcare sites for about 0.4x and CVR for about 0.5x. First National Vehicles, with net liabilities, went for £70,000.</p>
       <p><strong>Outside accident repair, prices are not published.</strong> We found no price for a motor factor, tyre, vehicle movement, fleet or conversion deal in our period. Before it, GSF Car Parts' parent was bought in October 2023 for £125.3m; in 2025 it earned adjusted EBITDA of £56.2m on revenue of £581.5m.</p>
+      <h3 id="how-the-price-is-paid">How the price is paid</h3>
+      <p>This rests on 13 UK purchases in the filed accounts of Steer, Activate and The Vella Group. We leave out one pooled figure covering two businesses and four notes whose totals do not reconcile or whose cash is uncertain. In 10 of the 13 the whole price is shown as cash. Two more show cash of 96% (Avant) and 91% (the Motorcare sites) of the total, the rest being deal costs. One services business shows £5.0m of £21.0m as deferred, a cash share of 71% (derived: 14.8 / 21.0). The typical cash share is 100%, with a range of 71% to 100%. The cash figures are gross of cash acquired and of balances settled within the group. Contingent consideration of £7.0m in Steer's creditors at 31 March 2024 is not tied to named targets, so some earn-outs may sit outside the acquisition notes. No shares or loan notes are tied to a named target.</p>
       <h2 id="what-buyers-pay-for">What buyers pay for</h2>
       <p><strong>Insurer and manufacturer approvals.</strong> For bodyshops, approvals from insurers and manufacturers bring the work. A buyer will check which approvals a site holds, how secure they are and how much revenue depends on each insurer or work provider.</p>
       <p><strong>Capability on modern vehicles.</strong> ADAS calibration, electric vehicle and aluminium repair, and the equipment and training behind them, are what HMT LLP names as the edge larger groups have.</p>
@@ -80,7 +84,7 @@ const article: Article = {
       <h3 id="what-reduces-the-price">What reduces the price</h3>
       <p>Dependence on a single insurer or work provider, a lack of approvals for electric or premium vehicles, an ageing workforce or high reliance on agency labour, losses or thin margins, and leases or planning restrictions that would stop a buyer investing. Page Automotive Group, a six-site bodyshop chain in Poole with £24.2m of turnover and a loss in 2024, went into administration in October 2026 with no buyer named.</p>
       <h2 id="routes-to-a-sale">Routes to a sale</h2>
-      <p><strong>Selling the whole company to a consolidator.</strong> Most deals in our log were sales of whole companies to a private equity backed group. Steer's purchases were paid in cash at completion, which spares the seller the risk that comes with deferred consideration. The buyer will test approvals, the team and site compliance in detail before it pays.</p>
+      <p><strong>Selling the whole company to a consolidator.</strong> Most deals in our log were sales of whole companies to a private equity backed group. Steer's accounts show its bodyshop purchases settled in cash, which spares the seller the risk that comes with deferred consideration. The buyer will test approvals, the team and site compliance in detail before it pays.</p>
       <p><strong>Selling sites.</strong> Several deals were for sites. Activate bought two Motorcare sites as trade and assets, Steer bought Marshall Motor Group's Swavesey centre, and ATS Euromaster's centres were reported to have passed to Elite Garages in February 2026 and 35 bases to Formula One Autocentres by May 2026; the reports do not reconcile, so we log them as two entries and do not add up sites. An owner with several sites can sell some and keep others, or sell the operating business and keep the freehold.</p>
       <p><strong>Management buyout.</strong> The managers of 1st Choice Accident Repair Centre in Cardiff bought the business in 2026 with £600,000 from UK Steel Enterprise. Where managers already run the business, a buyout keeps the team and the name in place, though the price is limited by what the managers can raise.</p>
       <p><strong>Selling a business that has already been consolidated.</strong> The Vella Group bought First National Vehicles in February 2025, was itself bought by Vee Bidco in December 2025, and has since added UK Carbody and RGM. Groups that buy can themselves be bought, and the new owner may keep buying.</p>
@@ -92,7 +96,7 @@ const article: Article = {
       <h3>Who is buying accident repair businesses?</h3>
       <p>Steer Automotive Group, Activate Group, The Vella Group and businesses backed by Sun European Partners made most of the purchases in our log.</p>
       <h3>Will I be paid in cash?</h3>
-      <p>In the deals we could read, yes. Steer's accounts show every purchase paid in cash with nothing deferred.</p>
+      <p>In most deals with a price in the buyers' accounts, yes. Steer's accounts show its bodyshop purchases settled in cash with nothing deferred in the acquisition notes. One services purchase carried £5.0m of £21.0m as deferred, and the group has contingent consideration that is not tied to named targets.</p>
       <h3>Are the listed groups still buying?</h3>
       <p>Not at present. Zigup and Halfords made no acquisitions in their latest financial years.</p>
       <h3>What about tyre, motor factor and fleet businesses?</h3>
@@ -132,7 +136,7 @@ const article: Article = {
     },
     {
       q: "Will I be paid in cash?",
-      a: "In the deals we could read, yes. Steer's accounts show every purchase paid in cash with nothing deferred.",
+      a: "In most deals with a price in the buyers' accounts, yes. Steer's accounts show its bodyshop purchases settled in cash with nothing deferred in the acquisition notes. One services purchase carried £5.0m of £21.0m as deferred, and the group has contingent consideration that is not tied to named targets.",
     },
     {
       q: "Are the listed groups still buying?",
