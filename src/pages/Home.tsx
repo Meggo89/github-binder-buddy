@@ -112,7 +112,7 @@ function Hero() {
 // Credentials band directly under the hero (moved out of the hero, Leo's wording).
 const CREDENTIALS = [
   { figure: '15 years', caption: 'in M&A' },
-  { figure: '£800m+', caption: 'of transactions advised on' },
+  { figure: '£1bn+', caption: 'of transactions advised on' },
 ];
 
 function CredentialsBand() {

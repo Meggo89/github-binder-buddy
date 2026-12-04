@@ -11,7 +11,7 @@ const article: Article = {
   formNiches: ["Pet food and treats", "Pet products and accessories", "Grooming products and services", "Veterinary practice", "Animal health and supplements", "Pet retail and wholesale", "Other"],
   download: { href: '/downloads/mastella-pet-care-animal-health-ma-2026.pdf', label: 'Download this report as a PDF' },
   content: `
-      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £800m of transactions across multiple sectors.</p>
+      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £1bn of transactions across multiple sectors.</p>
       <nav class="report-toc" aria-label="Contents"><p class="report-toc-label">Contents</p><ol><li><a href="#executive-summary">Executive summary</a></li><li><a href="#the-market-2024-to-2026">The market, 2024 to 2026</a></li><li><a href="#what-has-been-paid-the-valuation-evidence">What has been paid: the valuation evidence</a></li><li><a href="#what-buyers-pay-for">What buyers pay for</a></li><li><a href="#a-preparation-checklist-for-the-next-12-to-24-months">A preparation checklist for the next 12 to 24 months</a></li><li><a href="#faq">FAQ</a></li><li><a href="#where-to-start">Where to start</a></li><li><a href="#sources">Sources</a></li></ol></nav>
       <h2 id="executive-summary">Executive summary</h2>
       <p>Pet businesses attract confident talk about multiples. We went looking for what has actually been paid, across 43 UK deals since January 2024 and the filed accounts of the main buyers.</p>

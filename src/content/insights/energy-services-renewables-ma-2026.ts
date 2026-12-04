@@ -11,7 +11,7 @@ const article: Article = {
   formNiches: ["Solar PV and battery storage", "Heat pumps and low-carbon heating", "EV charging", "Insulation and retrofit", "Energy consultancy and management", "Grid connections and power", "Other"],
   download: { href: '/downloads/mastella-energy-services-renewables-ma-2026.pdf', label: 'Download this report as a PDF' },
   content: `
-      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £800m of transactions across multiple sectors.</p>
+      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £1bn of transactions across multiple sectors.</p>
       <nav class="report-toc" aria-label="Contents"><p class="report-toc-label">Contents</p><ol><li><a href="#executive-summary">Executive summary</a></li><li><a href="#the-market-2024-to-2026">The market, 2024 to 2026</a></li><li><a href="#what-has-been-paid-the-valuation-evidence">What has been paid: the valuation evidence</a></li><li><a href="#what-buyers-pay-for">What buyers pay for</a></li><li><a href="#a-preparation-checklist-for-the-next-12-to-24-months">A preparation checklist for the next 12 to 24 months</a></li><li><a href="#faq">FAQ</a></li><li><a href="#where-to-start">Where to start</a></li><li><a href="#sources">Sources</a></li></ol></nav>
       <h2 id="executive-summary">Executive summary</h2>
       <p>Owners of solar, heat pump, EV charging, insulation and energy consultancy businesses face a market where the policy news and the deal news point in different directions. We logged 43 UK transactions since January 2024 and read the buyers' filed accounts to find what was actually paid.</p>

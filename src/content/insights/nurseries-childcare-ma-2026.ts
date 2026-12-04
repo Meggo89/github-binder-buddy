@@ -11,7 +11,7 @@ const article: Article = {
   formNiches: ["Single day nursery", "Nursery group (2 to 5 settings)", "Nursery group (6 or more settings)", "Pre-school or Montessori", "Out of school and holiday clubs", "Nursery franchise", "Other"],
   download: { href: '/downloads/mastella-nurseries-childcare-ma-2026.pdf', label: 'Download this report as a PDF' },
   content: `
-      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £800m of transactions across multiple sectors.</p>
+      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £1bn of transactions across multiple sectors.</p>
       <nav class="report-toc" aria-label="Contents"><p class="report-toc-label">Contents</p><ol><li><a href="#executive-summary">Executive summary</a></li><li><a href="#the-market-2024-to-2026">The market, 2024 to 2026</a></li><li><a href="#what-has-been-paid-the-valuation-evidence">What has been paid: the valuation evidence</a></li><li><a href="#what-buyers-pay-for">What buyers pay for</a></li><li><a href="#a-preparation-checklist-for-the-next-12-to-24-months">A preparation checklist for the next 12 to 24 months</a></li><li><a href="#faq">FAQ</a></li><li><a href="#where-to-start">Where to start</a></li><li><a href="#sources">Sources</a></li></ol></nav>
       <h2 id="executive-summary">Executive summary</h2>
       <p>Owners of day nurseries, pre-schools and childcare groups are selling into one of the most active small-business M&amp;A markets in the UK. We logged 105 UK nursery transactions since January 2024 and read the buyers' filed accounts, which give prices for 31 of them.</p>

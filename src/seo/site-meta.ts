@@ -67,7 +67,7 @@ export const ROUTES: RouteMeta[] = [
     path: '/team',
     title: 'Our Team: Senior M&A Advisers',
     description:
-      'Leo Meggitt, Managing Director of Mastella Advisory. 15 years in M&A, and has advised on over £800m of transactions across multiple sectors.',
+      'Leo Meggitt, Managing Director of Mastella Advisory. 15 years in M&A, and has advised on over £1bn of transactions across multiple sectors.',
     priority: 0.7,
     changefreq: 'monthly',
   },

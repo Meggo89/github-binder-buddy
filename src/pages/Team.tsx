@@ -25,7 +25,7 @@ const LEAD_ADVISOR = {
 
 const STATS = [
   { value: '15', label: 'Years in M&A' },
-  { value: '£800m+', label: 'Transaction value advised on' },
+  { value: '£1bn+', label: 'Transaction value advised on' },
   { value: '7', label: 'Sectors' },
 ];
 
@@ -103,7 +103,7 @@ export default function Team() {
     <PageLayout hero={<Hero />} heroTone="solid" mainClassName="">
       <SEO
         title="Leo Meggitt: Managing Director | Mastella Advisory"
-        description="Leo Meggitt, Managing Director of Mastella Advisory. 15 years in M&A, and has advised on over £800m of transactions across multiple sectors."
+        description="Leo Meggitt, Managing Director of Mastella Advisory. 15 years in M&A, and has advised on over £1bn of transactions across multiple sectors."
         canonical="https://mastellagroup.com/team/"
       />
       <StructuredData data={[personSchema, breadcrumb]} />
