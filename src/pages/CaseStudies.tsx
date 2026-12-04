@@ -78,7 +78,7 @@ export default function CaseStudies() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
               {[
                 { stat: '15', label: 'Years in M&A' },
-                { stat: '£800m+', label: 'Transaction value advised on' },
+                { stat: '£1bn+', label: 'Transaction value advised on' },
                 { stat: '6', label: 'Sectors covered' },
               ].map((item) => (
                 <div key={item.label} className="text-center">

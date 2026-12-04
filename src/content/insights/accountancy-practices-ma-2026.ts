@@ -11,7 +11,7 @@ const article: Article = {
   formNiches: ["Accountancy practice", "Tax practice", "Bookkeeping", "Payroll"],
   download: { href: '/downloads/mastella-accountancy-practices-ma-2026.pdf', label: 'Download this report as a PDF' },
   content: `
-      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £800m of transactions across multiple sectors.</p>
+      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £1bn of transactions across multiple sectors.</p>
       <nav class="report-toc" aria-label="Contents"><p class="report-toc-label">Contents</p><ol><li><a href="#executive-summary">Executive summary</a></li><li><a href="#section-a-the-market-2024-to-2026">Section A: The market, 2024 to 2026</a></li><li><a href="#section-c-summary-what-has-actually-been-sold">Section C summary: what has actually been sold</a></li><li><a href="#section-d-what-buyers-pay-up-for-and-what-they-discount">Section D: What buyers pay up for, and what they discount</a></li><li><a href="#faq">FAQ</a></li><li><a href="#where-to-start">Where to start</a></li><li><a href="#sources">Sources</a></li></ol></nav>
       <h2 id="executive-summary">Executive summary</h2>
       <p>Private equity-backed groups are now the most visible buyers of UK practices, and the evidence on what they pay is thinner than most owners assume. No price or multiple was disclosed for any of the 88 deals in the Mastella deal log between January 2024 and 6 November 2026. Every valuation range in this report is guidance from brokers, buyers and professional bodies, not a transaction record.</p>

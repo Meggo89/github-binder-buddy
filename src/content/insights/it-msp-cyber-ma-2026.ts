@@ -11,7 +11,7 @@ const article: Article = {
   formNiches: ["Managed service provider (MSP)", "Cyber security services", "Cloud services", "Education IT"],
   download: { href: '/downloads/mastella-it-msp-cyber-ma-2026.pdf', label: 'Download this report as a PDF' },
   content: `
-      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £800m of transactions across multiple sectors.</p>
+      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £1bn of transactions across multiple sectors.</p>
       <nav class="report-toc" aria-label="Contents"><p class="report-toc-label">Contents</p><ol><li><a href="#executive-summary">Executive summary</a></li><li><a href="#the-market-2024-to-2026">The market, 2024 to 2026</a></li><li><a href="#what-has-actually-been-sold">What has actually been sold</a></li><li><a href="#what-buyers-pay-up-for-and-what-they-discount">What buyers pay up for, and what they discount</a></li><li><a href="#faq">FAQ</a></li><li><a href="#next-step">Next step</a></li><li><a href="#sources">Sources</a></li></ol></nav>
       <h2 id="executive-summary">Executive summary</h2>
       <p>UK IT services M&amp;A was flat from 2024 to 2025 and fell in the third quarter of 2026. Moore Kingston Smith counted <strong>641 completed UK IT services deals in 2024 and 648 in 2025</strong>, then 164 in Q1 2026, 173 in Q2 2026 and 140 in Q3 2026, down 19% on Q2. Private equity backed buyers took 73% of 2025 deals but only 66% to 67% in the first half of 2026, so trade and overseas buyers are doing more of the buying than they were.</p>

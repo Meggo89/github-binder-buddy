@@ -11,7 +11,7 @@ const article: Article = {
   formNiches: ["Children's day nursery", "Training and apprenticeship provider", "E-learning", "SEN or alternative provision", "Independent school"],
   download: { href: '/downloads/mastella-education-training-ma-2026.pdf', label: 'Download this report as a PDF' },
   content: `
-      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £800m of transactions across multiple sectors.</p>
+      <p class="report-author"><em>By Leo Meggitt, Managing Director, Mastella Advisory</em><br />15 years in M&amp;A. Has advised on over £1bn of transactions across multiple sectors.</p>
       <nav class="report-toc" aria-label="Contents"><p class="report-toc-label">Contents</p><ol><li><a href="#executive-summary">Executive summary</a></li><li><a href="#section-a-the-market-2024-to-2026">Section A: The market, 2024 to 2026</a></li><li><a href="#section-c-summary-what-has-been-sold">Section C summary: What has been sold</a></li><li><a href="#section-d-what-buyers-pay-up-for-and-what-they-discount">Section D: What buyers pay up for, and what they discount</a></li><li><a href="#faq">FAQ</a></li><li><a href="#where-to-start">Where to start</a></li><li><a href="#sources">Sources</a></li></ol></nav>
       <h2 id="executive-summary">Executive summary</h2>
       <p>Nursery owners have the best published evidence, training provider owners have the most deal activity and school owners have the thinnest pricing evidence. Go straight to your part: nurseries (A1, D1), training and apprenticeship providers (A2, D2), and SEN, alternative provision and independent schools (A3, D3).</p>
