@@ -8,10 +8,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "container leasing",
     title: "Container Leasing M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK container leasing platform worth £5M to £100M? Senior-led, off-market M&A advisory. We have recently completed a container leasing exit.",
+      "Selling a UK container leasing platform worth £5M to £100M? Senior-led, confidential M&A advisory. We have recently completed a container leasing exit.",
     h1: "Selling a container leasing platform in the UK",
     intro:
-      "We advise UK owners of container leasing platforms on confidential sales. Senior-led, off-market, and we have recently completed a container leasing exit, so the buyer landscape is fresh.",
+      "We advise UK owners of container leasing platforms on confidential sales. Senior-led, and we have recently completed a container leasing exit, so the buyer landscape is fresh.",
     heroSubtitle:
       "We recently completed a container leasing exit: buyer landscape and diligence expectations are fresh.",
     faqs: [
@@ -93,10 +93,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "cold-chain logistics",
     title: "Cold-Chain Logistics M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK cold-chain logistics business worth £5M to £100M? Senior-led, off-market M&A advisory. We have recently completed a cold-chain exit.",
+      "Selling a UK cold-chain logistics business worth £5M to £100M? Senior-led, confidential M&A advisory. We have recently completed a cold-chain exit.",
     h1: "Selling a cold-chain logistics business in the UK",
     intro:
-      "We advise UK owners of cold-chain logistics businesses on confidential sales. Senior-led, off-market, and we have recently completed a cold-chain logistics exit, so the buyer landscape is fresh.",
+      "We advise UK owners of cold-chain logistics businesses on confidential sales. Senior-led, and we have recently completed a cold-chain logistics exit, so the buyer landscape is fresh.",
     heroSubtitle:
       "We recently completed a cold-chain logistics exit: buyer landscape and BRCGS diligence expectations are fresh.",
     faqs: [
@@ -182,7 +182,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "3PL",
     title: "3PL M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK third-party logistics (3PL) business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process.",
+      "Selling a UK third-party logistics (3PL) business worth £5M to £100M? Senior-led M&A advisory. Confidential process.",
     h1: "Selling a third-party logistics (3PL) business in the UK",
     intro:
       "We advise UK owners of third-party logistics businesses (contract logistics, e-commerce fulfilment, value-add 3PL) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -223,7 +223,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
       },
       {
         q: "Which 3PL M&A advisers work with UK lower mid-market owners?",
-        a: "The UK lower mid-market 3PL M&A landscape includes several specialist advisers alongside the sector teams of larger corporate finance firms. Mastella works in this segment specifically: £5M to £100M enterprise value, owner-led businesses, off-market process with senior-led delivery. Other advisers active in adjacent segments include the logistics teams at BDO, RSM, PKF Smith Cooper, Cavendish, Cortus Advisory and various specialist boutiques. What matters more than the shortlist is whether the adviser actually knows the current active buyer pool in your specific 3PL sub-segment (contract logistics, e-commerce fulfilment, cold-chain, freight) and can produce named buyer engagement, not just outreach volume.",
+        a: "The UK lower mid-market 3PL M&A landscape includes several specialist advisers alongside the sector teams of larger corporate finance firms. Mastella works in this segment specifically: £5M to £100M enterprise value, owner-led businesses, confidential process with senior-led delivery. Other advisers active in adjacent segments include the logistics teams at BDO, RSM, PKF Smith Cooper, Cavendish, Cortus Advisory and various specialist boutiques. What matters more than the shortlist is whether the adviser actually knows the current active buyer pool in your specific 3PL sub-segment (contract logistics, e-commerce fulfilment, cold-chain, freight) and can produce named buyer engagement, not just outreach volume.",
       },
       {
         q: "Who are the active UK 3PL consolidators right now?",
@@ -294,10 +294,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
         heading: "How do you sell a 3PL business?",
         cover: ["Cross-link /process"],
         body: [
-          "Selling a 3PL business runs through Mastella's senior-led [six-stage process](/process/), with operational diligence on a heavier calendar than commercial diligence, buyer mapping across UK and European strategic 3PL groups, PE consolidators and infrastructure-style investors, and off-market sourcing under NDA to protect customer relationships and the operations team.",
+          "Selling a 3PL business runs through Mastella's senior-led [six-stage process](/process/), with operational diligence on a heavier calendar than commercial diligence, buyer mapping across UK and European strategic 3PL groups, PE consolidators and infrastructure-style investors, and confidential sourcing under NDA to protect customer relationships and the operations team.",
           "Operational diligence is heavier than commercial diligence. Customer reference calls, site visits, technology audits, contract reviews, capex review. We design the process around this from the start.",
           "Buyer mapping is segmented across UK and European strategic 3PL groups, PE consolidators, and infrastructure-style investors. Specialist 3PL niches (cold-chain, pharma, hazmat, e-commerce, specialist food) attract additional sub-segment buyer pools. Our buyer mapping covers each, supported by our proprietary technology layer for surfacing acquirer signals.",
-          "Off-market sourcing protects what matters most in 3PL: customer relationships and the operations team. We approach a curated buyer list under NDA only. See [the logistics pillar](/sectors/logistics-and-distribution/) for context and [warehousing and distribution](/sectors/logistics-and-distribution/warehousing-and-distribution/) for the closest adjacent niche.",
+          "Confidential sourcing protects what matters most in 3PL: customer relationships and the operations team. We approach a curated buyer list under NDA only. See [the logistics pillar](/sectors/logistics-and-distribution/) for context and [warehousing and distribution](/sectors/logistics-and-distribution/warehousing-and-distribution/) for the closest adjacent niche.",
         ],
       },
     ],
@@ -312,7 +312,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "freight forwarding",
     title: "Freight Forwarding M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK freight forwarding business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process for owner-managed forwarders.",
+      "Selling a UK freight forwarding business worth £5M to £100M? Senior-led M&A advisory. Confidential sale process for owner-managed forwarders.",
     h1: "Selling a freight forwarding business in the UK",
     intro:
       "We advise UK owners of freight forwarding businesses (ocean, air, road, customs brokerage) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -395,7 +395,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "last-mile delivery",
     title: "Last-Mile Delivery M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK last-mile delivery business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process for owner-managed operators.",
+      "Selling a UK last-mile delivery business worth £5M to £100M? Senior-led M&A advisory. Confidential sale process for owner-managed operators.",
     h1: "Selling a last-mile delivery business in the UK",
     intro:
       "We advise UK owners of last-mile delivery businesses (e-commerce fulfilment, same-day, specialist final-mile) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -460,10 +460,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
         heading: "How do you sell a last-mile delivery business?",
         cover: ["Cross-link /process"],
         body: [
-          "Selling a last-mile delivery business runs through Mastella's senior-led [six-stage process](/process/), with employment-model diligence on a separate, heavier calendar than commercial diligence, buyer mapping across UK and European logistics groups, PE consolidators and overseas strategics, and off-market sourcing under NDA to protect customer relationships, the courier base and the operations team.",
+          "Selling a last-mile delivery business runs through Mastella's senior-led [six-stage process](/process/), with employment-model diligence on a separate, heavier calendar than commercial diligence, buyer mapping across UK and European logistics groups, PE consolidators and overseas strategics, and confidential sourcing under NDA to protect customer relationships, the courier base and the operations team.",
           "Employment-model diligence sits on a separate, heavier calendar than commercial diligence. We design the process around it from the start, building employment-related exposure analysis into the readiness phase so buyer diligence finds answers rather than open questions.",
           "Buyer mapping is segmented across UK and European logistics groups, PE consolidators in last-mile and e-commerce fulfilment, and overseas strategics looking for UK market entry. Specialist final-mile sub-segments (white-glove, healthcare, two-person) attract additional buyer pools. Our buyer mapping covers each, supported by our proprietary technology layer.",
-          "Off-market sourcing protects customer relationships, the courier base, and the operations team, all of which are reachable through trade channels and would not benefit from a public process. We approach a curated buyer list under NDA only. See [the logistics pillar](/sectors/logistics-and-distribution/) for context and [3PL](/sectors/logistics-and-distribution/third-party-logistics-3pl/) for the closest adjacent niche.",
+          "Confidential sourcing protects customer relationships, the courier base, and the operations team, all of which are reachable through trade channels and would not benefit from a public process. We approach a curated buyer list under NDA only. See [the logistics pillar](/sectors/logistics-and-distribution/) for context and [3PL](/sectors/logistics-and-distribution/third-party-logistics-3pl/) for the closest adjacent niche.",
         ],
       },
     ],
@@ -478,7 +478,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "warehousing and distribution",
     title: "Warehousing & Distribution M&A Adviser | Mastella Advisory",
     metaDescription:
-      "Selling a UK warehousing or distribution business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed operators.",
+      "Selling a UK warehousing or distribution business worth £5M to £100M? Senior-led M&A advisory. Confidential sale for owner-managed operators.",
     h1: "Selling a warehousing or distribution business in the UK",
     intro:
       "We advise UK owners of warehousing and distribution businesses (contract warehousing, multi-client distribution, specialist storage) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -559,7 +559,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "marine logistics",
     title: "Marine Logistics M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK marine logistics business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for specialist marine operators.",
+      "Selling a UK marine logistics business worth £5M to £100M? Senior-led M&A advisory. Confidential sale for specialist marine operators.",
     h1: "Selling a marine logistics business in the UK",
     intro:
       "We advise UK owners of marine logistics businesses (port services, shipping agency, specialist marine equipment) on confidential sales. Senior-led in the £5M to £100M EV segment.",

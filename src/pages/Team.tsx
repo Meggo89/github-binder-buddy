@@ -20,7 +20,7 @@ const LEAD_ADVISOR = {
   linkedin: 'https://www.linkedin.com/in/leomeggitt/',
   email: 'leo@mastellagroup.com',
   lead:
-    'I built Mastella to do M&A advisory the way owners actually need it done, senior-led from first call to completion, off-market wherever possible, with proprietary technology doing the work that used to take weeks of analyst time.',
+    'I built Mastella to do M&A advisory the way owners actually need it done, senior-led from first call to completion, confidential wherever possible, with proprietary technology doing the work that used to take weeks of analyst time.',
 };
 
 const STATS = [

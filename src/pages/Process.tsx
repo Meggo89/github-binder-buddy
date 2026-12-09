@@ -16,7 +16,7 @@ function Hero() {
         How the work actually gets done.
       </h1>
       <p className="text-body-lg text-sand-light max-w-2xl leading-relaxed">
-        Six stages from initial readiness assessment to completion. Senior-led throughout, with off-market buyer
+        Six stages from initial readiness assessment to completion. Senior-led throughout, with confidential buyer
         sourcing and confidential process management.
       </p>
     </div>

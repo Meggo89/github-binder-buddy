@@ -11,10 +11,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "dental",
     title: "Dental Practice M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK dental group or practice worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed dental groups.",
+      "Selling a UK dental group or practice worth £5M to £100M? Senior-led M&A advisory. Confidential sale for owner-managed dental groups.",
     h1: "Selling a dental practice or group in the UK",
     intro:
-      "We advise UK owners of single-site dental practices and multi-site groups on confidential sales. Senior-led, off-market, focused on the £5M to £100M EV segment.",
+      "We advise UK owners of single-site dental practices and multi-site groups on confidential sales. Senior-led, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "8 to 12 active UK dental consolidators. Single-site 7 to 10x EBITDA; multi-site 9 to 12x; specialist referral higher.",
     faqs: [
@@ -100,7 +100,7 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "veterinary",
     title: "Veterinary Practice M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK veterinary practice or group worth £5M to £100M? Senior-led, off-market M&A advisory across small animal, equine and mixed practice.",
+      "Selling a UK veterinary practice or group worth £5M to £100M? Senior-led, confidential M&A advisory across small animal, equine and mixed practice.",
     h1: "Selling a veterinary practice or group in the UK",
     intro:
       "We advise UK veterinary practice owners on confidential sales. Single-site practices and multi-site groups, small animal, equine and mixed. Senior-led in the £5M to £100M EV segment.",
@@ -237,10 +237,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "care home and domiciliary care",
     title: "Care Home & Domiciliary Care M&A Adviser | Mastella Advisory",
     metaDescription:
-      "Selling a UK care home group or domiciliary care business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sales process.",
+      "Selling a UK care home group or domiciliary care business worth £5M to £100M? Senior-led M&A advisory. Confidential sales process.",
     h1: "Selling a care home or domiciliary care business in the UK",
     intro:
-      "We advise UK owners of care home groups and domiciliary / live-in care businesses on confidential sales. Senior-led, off-market, in the £5M to £100M EV segment.",
+      "We advise UK owners of care home groups and domiciliary / live-in care businesses on confidential sales. Senior-led, in the £5M to £100M EV segment.",
     heroSubtitle:
       "OpCo/PropCo structuring is worth exploring for freehold-heavy portfolios, often produces stronger total outcomes than single-buyer sales.",
     faqs: [
@@ -411,10 +411,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "occupational health",
     title: "Occupational Health M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK occupational health business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed OH providers.",
+      "Selling a UK occupational health business worth £5M to £100M? Senior-led M&A advisory. Confidential process for owner-managed OH providers.",
     h1: "Selling an occupational health business in the UK",
     intro:
-      "We advise UK owners of occupational health providers on confidential sales. Senior-led, off-market, focused on the £5M to £100M EV segment.",
+      "We advise UK owners of occupational health providers on confidential sales. Senior-led, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "Corporate wellbeing consolidators, insurer-backed platforms, adjacent corporate-services strategics: three distinct pools.",
     faqs: [
@@ -475,10 +475,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
         heading: "How do you sell an occupational health business?",
         cover: ["Cross-link /process"],
         body: [
-          "An occupational health business is sold through Mastella's senior-led [six-stage process](/process/), shaped by three things: a buyer pool segmented across PE wellbeing consolidators, insurer-backed health platforms and strategic acquirers in adjacent corporate services, technology positioning in the IM narrative, and off-market sourcing under NDA.",
+          "An occupational health business is sold through Mastella's senior-led [six-stage process](/process/), shaped by three things: a buyer pool segmented across PE wellbeing consolidators, insurer-backed health platforms and strategic acquirers in adjacent corporate services, technology positioning in the IM narrative, and confidential sourcing under NDA.",
           "The buyer pool is segmented across PE wellbeing consolidators, insurer-backed health platforms, and strategic acquirers in adjacent corporate services. Each operates to different criteria. Our buyer mapping identifies which subset is deploying capital today, supported by our proprietary technology layer for surfacing acquirer signals.",
           "Technology positioning is a meaningful piece of the IM narrative for OH. We work with owners to articulate proprietary capability, integration depth and the platform story honestly, the right framing moves the business into the wider, more international tech-enabled health buyer pool rather than the narrower traditional OH buyer pool.",
-          "Off-market sourcing protects the corporate client base, which is reachable through trade channels and would not benefit from learning about the process via broker listings. We approach a curated buyer list under NDA only. See [the healthcare services pillar](/sectors/healthcare-services/) for context and [specialist clinics](/sectors/healthcare-services/specialist-clinics/) for an adjacent niche.",
+          "Confidential sourcing protects the corporate client base, which is reachable through trade channels and would not benefit from learning about the process via broker listings. We approach a curated buyer list under NDA only. See [the healthcare services pillar](/sectors/healthcare-services/) for context and [specialist clinics](/sectors/healthcare-services/specialist-clinics/) for an adjacent niche.",
         ],
       },
     ],

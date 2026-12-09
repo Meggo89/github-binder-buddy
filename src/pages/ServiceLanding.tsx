@@ -185,7 +185,7 @@ export default function ServiceLandingPage() {
         links={[
           { to: '/services/', label: 'All services', description: 'Sell-side, fundraising, exit readiness, executive search.' },
           { to: '/sectors/', label: 'Sectors we cover', description: 'Six sector pillars across 34 niches.' },
-          { to: '/process/', label: 'How we source buyers', description: 'Senior-led, off-market process.' },
+          { to: '/process/', label: 'How we source buyers', description: 'Senior-led, confidential process.' },
         ]}
       />
 

@@ -16,10 +16,10 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "specialist manufacturing",
     title: "Specialist Manufacturing M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK specialist manufacturing business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed manufacturers.",
+      "Selling a UK specialist manufacturing business worth £5M to £100M? Senior-led M&A advisory. Confidential process for owner-managed manufacturers.",
     h1: "Selling a specialist manufacturing business in the UK",
     intro:
-      "We advise UK owners of specialist manufacturing businesses on confidential sales. Senior-led, off-market, in the £5M to £100M EV segment.",
+      "We advise UK owners of specialist manufacturing businesses on confidential sales. Senior-led, in the £5M to £100M EV segment.",
     heroSubtitle:
       "German, US and Japanese strategic acquirers frequently pay premium for UK specialist manufacturing with defensible IP.",
     faqs: [
@@ -102,10 +102,10 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "plant hire and equipment rental",
     title: "Plant & Equipment Hire M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK plant hire or equipment rental business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process.",
+      "Selling a UK plant hire or equipment rental business worth £5M to £100M? Senior-led M&A advisory. Confidential process.",
     h1: "Selling a plant hire or equipment rental business in the UK",
     intro:
-      "We advise UK owners of plant hire and equipment rental businesses on confidential sales. Senior-led, off-market, focused on the £5M to £100M EV segment.",
+      "We advise UK owners of plant hire and equipment rental businesses on confidential sales. Senior-led, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "Fleet age, utilisation and freehold-yard strategy: OpCo/PropCo separation is worth exploring for freehold-heavy portfolios.",
     faqs: [
@@ -198,7 +198,7 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "engineering services",
     title: "Engineering Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK engineering services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed engineering firms.",
+      "Selling a UK engineering services business worth £5M to £100M? Senior-led M&A advisory. Confidential process for owner-managed engineering firms.",
     h1: "Selling an engineering services business in the UK",
     intro:
       "We advise UK owners of engineering services businesses (mechanical, electrical, controls, process) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -360,7 +360,7 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "industrial coatings and surface treatment",
     title: "Industrial Coatings M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK industrial coatings or surface treatment business worth £5M to £100M? Senior-led M&A advisory. Confidential off-market process.",
+      "Selling a UK industrial coatings or surface treatment business worth £5M to £100M? Senior-led M&A advisory. Confidential process.",
     h1: "Selling an industrial coatings or surface treatment business in the UK",
     intro:
       "We advise UK owners of industrial coatings, surface treatment and specialist finishing businesses on confidential sales. Senior-led in the £5M to £100M EV segment.",

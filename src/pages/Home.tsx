@@ -323,8 +323,8 @@ export default function Home() {
   return (
     <PageLayout hero={<Hero />} heroTone="solid" mainClassName="mh">
       <SEO
-        title="Off-market M&A for founder-led companies"
-        description="Off-market M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness."
+        title="Confidential M&A for founder-led companies"
+        description="Confidential M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness."
         canonical="https://mastellagroup.com/"
       />
 

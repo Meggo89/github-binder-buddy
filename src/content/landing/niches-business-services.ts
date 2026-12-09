@@ -8,7 +8,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "HR and payroll services",
     title: "HR & Payroll Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK HR or payroll services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed firms.",
+      "Selling a UK HR or payroll services business worth £5M to £100M? Senior-led M&A advisory. Confidential process for owner-managed firms.",
     h1: "Selling an HR or payroll services business in the UK",
     intro:
       "We advise UK owners of HR outsourcing, payroll bureau and HR consulting businesses on confidential sales. Senior-led across the £5M to £100M EV segment.",
@@ -37,7 +37,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
       },
       {
         q: "Will my clients find out we are running a process?",
-        a: "No. Our off-market approach contacts a curated buyer list under NDA. Clients learn at the point you choose to tell them, typically post-exchange.",
+        a: "No. Our confidential approach contacts a curated buyer list under NDA. Clients learn at the point you choose to tell them, typically post-exchange.",
       },
     ],
     contentTodos: [
@@ -76,10 +76,10 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
         heading: "How do you sell an HR or payroll services business?",
         cover: ["Cross-link /process", "HR/payroll-specific diligence notes"],
         body: [
-          "An HR or payroll services business is sold through Mastella's senior-led [six-stage process](/process/), shaped by three things: a concentrated pool of active consolidators, the SaaS or technology component of revenue, and off-market sourcing under NDA to protect client confidence.",
+          "An HR or payroll services business is sold through Mastella's senior-led [six-stage process](/process/), shaped by three things: a concentrated pool of active consolidators, the SaaS or technology component of revenue, and confidential sourcing under NDA to protect client confidence.",
           "The buyer pool is concentrated and active. Knowing which consolidators are deploying capital today, on what terms, and where each is in their buy-and-build cycle is the difference between a process that produces real competitive tension and one that drifts into a single bilateral conversation. Our buyer mapping covers this from day one, supported by our proprietary technology layer for surfacing acquirer signals from licensed market data.",
           "The SaaS or technology component is the highest-value piece of the narrative and the easiest to under-present. We work with owners pre-process to classify revenue lines properly so the right valuation methodology applies and the right buyer pool engages. Misclassifying recurring revenue as services revenue can cost you two turns of multiple at the headline.",
-          "Off-market sourcing protects what matters most in this sector. Clients value continuity and stability: they should not learn about a process from a broker network. We approach a curated buyer list under NDA only. See [the business services pillar](/sectors/business-services/) for the broader context, and [facilities management](/sectors/business-services/facilities-management/) and [recruitment agencies](/sectors/business-services/recruitment-agencies/) for sister sub-sectors.",
+          "Confidential sourcing protects what matters most in this sector. Clients value continuity and stability: they should not learn about a process from a broker network. We approach a curated buyer list under NDA only. See [the business services pillar](/sectors/business-services/) for the broader context, and [facilities management](/sectors/business-services/facilities-management/) and [recruitment agencies](/sectors/business-services/recruitment-agencies/) for sister sub-sectors.",
         ],
       },
     ],
@@ -99,7 +99,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
       "Selling a UK facilities management business worth £5M to £100M? Senior-led M&A advisory. Confidential sale processes for owner-managed FM firms.",
     h1: "Selling a facilities management business in the UK",
     intro:
-      "We advise UK owners of facilities management businesses (hard FM, soft FM, integrated FM) on confidential sales and capital raises. Senior-led, off-market, focused on the £5M to £100M EV segment.",
+      "We advise UK owners of facilities management businesses (hard FM, soft FM, integrated FM) on confidential sales and capital raises. Senior-led, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "Contract tail, TUPE position and engineer retention: the three things that move FM sale outcomes most.",
     faqs: [
@@ -182,10 +182,10 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "cleaning services",
     title: "Cleaning Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK commercial or specialist cleaning business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed firms.",
+      "Selling a UK commercial or specialist cleaning business worth £5M to £100M? Senior-led M&A advisory. Confidential process for owner-managed firms.",
     h1: "Selling a cleaning services business in the UK",
     intro:
-      "We advise UK owners of commercial cleaning, specialist cleaning and contract cleaning businesses on confidential sales. Senior-led, off-market, in the £5M to £100M EV segment.",
+      "We advise UK owners of commercial cleaning, specialist cleaning and contract cleaning businesses on confidential sales. Senior-led, in the £5M to £100M EV segment.",
     heroSubtitle:
       "8 to 12 active UK cleaning consolidators. Labour model and specialist accreditations drive the multiple within range.",
     faqs: [
@@ -252,10 +252,10 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
           "Sector-specific TUPE and contract diligence notes",
         ],
         body: [
-          "A cleaning services business is sold through Mastella's senior-led [six-stage process](/process/), shaped by three things: contract and TUPE diligence on a heavier calendar than financial diligence, buyer mapping split between commercial cleaning, specialist cleaning and strategic FM acquirers, and off-market sourcing under NDA.",
+          "A cleaning services business is sold through Mastella's senior-led [six-stage process](/process/), shaped by three things: contract and TUPE diligence on a heavier calendar than financial diligence, buyer mapping split between commercial cleaning, specialist cleaning and strategic FM acquirers, and confidential sourcing under NDA.",
           "Contract and TUPE diligence sits on a heavier calendar than headline financial diligence. Contract review across the top 20 clients, TUPE position mapping, customer reference calls, regulatory and accreditation audits where applicable. We build the process design around this from the start so the data room arrives complete.",
           "Buyer mapping is concentrated and segmented. The PE consolidators active in commercial cleaning operate to different criteria than those in specialist or technical cleaning. Strategic FM acquirers form a separate pool again. Knowing which subset is deploying capital today is the difference between a real competitive process and a default bilateral conversation. Our buyer mapping is supported by our proprietary technology layer for surfacing acquirer signals from licensed data.",
-          "Off-market sourcing matters disproportionately in this sector. Clients and supervisors are highly reachable through trade channels, and confidentiality leaks have material commercial consequences. We approach a curated buyer list under NDA only. See [the business services pillar](/sectors/business-services/) for the wider context and [facilities management](/sectors/business-services/facilities-management/) for the adjacent niche.",
+          "Confidential sourcing matters disproportionately in this sector. Clients and supervisors are highly reachable through trade channels, and confidentiality leaks have material commercial consequences. We approach a curated buyer list under NDA only. See [the business services pillar](/sectors/business-services/) for the wider context and [facilities management](/sectors/business-services/facilities-management/) for the adjacent niche.",
         ],
       },
     ],
@@ -270,7 +270,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "recruitment",
     title: "Recruitment Agency M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK recruitment agency worth £5M to £100M? Senior-led, off-market M&A advisory across tech, finance and specialist recruitment.",
+      "Selling a UK recruitment agency worth £5M to £100M? Senior-led, confidential M&A advisory across tech, finance and specialist recruitment.",
     h1: "Selling a recruitment agency in the UK",
     intro:
       "We advise UK owners of permanent, contract and executive search recruitment businesses on confidential sales. Senior-led in the £5M to £100M EV segment, including specialist tech recruitment and finance recruitment platforms.",
@@ -299,7 +299,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
       },
       {
         q: "Will my consultants and clients find out?",
-        a: "No. Off-market approach to a curated buyer list under NDA. We never list the business on databases.",
+        a: "No. Confidential approach to a curated buyer list under NDA. We never list the business on databases.",
       },
     ],
     contentTodos: [

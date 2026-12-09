@@ -9,9 +9,9 @@ import { SCORE_PAGE, SCORING_PAGE } from '../content/readiness/meta';
 export const SITE = {
   name: 'Mastella Advisory',
   domain: 'https://mastellagroup.com',
-  defaultTitle: 'Off-market M&A for founder-led businesses | Mastella Advisory',
+  defaultTitle: 'Confidential M&A for founder-led businesses | Mastella Advisory',
   defaultDescription:
-    "Off-market M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness.",
+    "Confidential M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness.",
   defaultOgImage: 'https://mastellagroup.com/og-image.png?v=3',
   locale: 'en_GB',
   lastmod: '2026-09-29',
@@ -33,9 +33,9 @@ export type RouteMeta = {
 export const ROUTES: RouteMeta[] = [
   {
     path: '/',
-    title: 'Off-market M&A for founder-led companies',
+    title: 'Confidential M&A for founder-led companies',
     description:
-      "Off-market M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness.",
+      "Confidential M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness.",
     priority: 1.0,
     changefreq: 'weekly',
   },
@@ -43,7 +43,7 @@ export const ROUTES: RouteMeta[] = [
     path: '/about',
     title: 'About Mastella Advisory | Founder-Led M&A, £5M to £100M',
     description:
-      'Off-market M&A advisory for founder-led businesses worth £5M to £100M. Confidential sell-side, fundraising and exit readiness, led by senior advisers.',
+      'Confidential M&A advisory for founder-led businesses worth £5M to £100M. Confidential sell-side, fundraising and exit readiness, led by senior advisers.',
     priority: 0.8,
     changefreq: 'monthly',
   },
@@ -75,7 +75,7 @@ export const ROUTES: RouteMeta[] = [
     path: '/case-studies',
     title: 'Our Work: Selected M&A Transactions',
     description:
-      'Exit advisory, M&A transactions, and capital raises delivered for founders across six sectors. Real outcomes from real transactions.',
+      'Exit advisory, M&A transactions, and capital raises delivered for founders across 12 sectors. Real outcomes from real transactions.',
     priority: 0.7,
     changefreq: 'monthly',
   },
