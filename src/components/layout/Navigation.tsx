@@ -6,7 +6,11 @@ import mastellaLogo from '../../assets/mastella-logo-mark.png';
 type NavLink = { to: string; label: string; children?: { to: string; label: string }[] };
 
 const NAV_LINKS: NavLink[] = [
-  { to: '/services/', label: 'Services' },
+  {
+    to: '/services/',
+    label: 'Services',
+    children: [{ to: '/services/acquisition-search/', label: 'Acquisition search' }],
+  },
   { to: '/sectors/', label: 'Sectors' },
   { to: '/case-studies/', label: 'Our Work' },
   { to: '/insights/', label: 'Insights' },

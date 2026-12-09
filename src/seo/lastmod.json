@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "8a676f2b928daeeb",
+    "hash": "cb9dafd21aa79df6",
     "lastmod": "2026-12-09"
   },
   "/about/": {
@@ -8,8 +8,8 @@
     "lastmod": "2026-11-23"
   },
   "/case-studies/": {
-    "hash": "6bc1af5b82132541",
-    "lastmod": "2026-12-04"
+    "hash": "a467b6bf1825da8a",
+    "lastmod": "2026-12-09"
   },
   "/contact/": {
     "hash": "d030a859778ef510",
@@ -448,20 +448,24 @@
     "lastmod": "2026-12-04"
   },
   "/services/": {
-    "hash": "cb0c8be06c9287e6",
-    "lastmod": "2026-11-23"
+    "hash": "90f44dee79ebbfb7",
+    "lastmod": "2026-12-09"
+  },
+  "/services/acquisition-search/": {
+    "hash": "dad0041fb931cd58",
+    "lastmod": "2026-12-09"
   },
   "/services/company-valuation-uk/": {
     "hash": "7712c7b63727f797",
     "lastmod": "2026-12-04"
   },
   "/services/exit-planning-advisor-uk/": {
-    "hash": "abb69790afd35b0b",
-    "lastmod": "2026-12-04"
+    "hash": "47f846a4361455d3",
+    "lastmod": "2026-12-09"
   },
   "/services/exit-readiness-assessment/": {
-    "hash": "3a822663130562f3",
-    "lastmod": "2026-12-04"
+    "hash": "ea4579625008998c",
+    "lastmod": "2026-12-09"
   },
   "/services/growth-capital-advisor-uk/": {
     "hash": "95daae1188b2fd30",

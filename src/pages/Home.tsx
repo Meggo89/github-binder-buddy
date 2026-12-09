@@ -180,7 +180,7 @@ function HowWeWork() {
   );
 }
 
-// Three service groups. Each lists the existing service pages it covers.
+// Four service groups. Each lists the existing service pages it covers.
 const SERVICE_GROUPS = [
   {
     title: 'Selling your business',
@@ -207,6 +207,11 @@ const SERVICE_GROUPS = [
       { to: '/services/exit-readiness-assessment/', label: 'Exit Readiness Assessment' },
     ],
   },
+  {
+    title: 'Buying a business',
+    body: 'Acquisition search for trade buyers, private equity-backed platforms and founder-led groups growing by acquisition.',
+    links: [{ to: '/services/acquisition-search/', label: 'Acquisition search and buy-side advisory' }],
+  },
 ];
 
 function Services() {
@@ -218,7 +223,7 @@ function Services() {
             What we do.
           </h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {SERVICE_GROUPS.map((g) => (
             <div key={g.title} className="flex flex-col rounded-xl border border-navy/10 bg-white p-7">
               <h3 className="font-serif text-xl text-navy leading-snug mb-3">{g.title}</h3>
