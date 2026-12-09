@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import mastellaLogo from '../../assets/mastella-logo-mark.png';
+import { SERVICE_LANDINGS } from '../../content/landing/services';
 
 type NavLink = { to: string; label: string; children?: { to: string; label: string }[] };
 
@@ -9,7 +10,8 @@ const NAV_LINKS: NavLink[] = [
   {
     to: '/services/',
     label: 'Services',
-    children: [{ to: '/services/acquisition-search/', label: 'Acquisition search' }],
+    // Every service page, in the order /services/ lists them.
+    children: SERVICE_LANDINGS.map((s) => ({ to: `/services/${s.slug}/`, label: s.name })),
   },
   { to: '/sectors/', label: 'Sectors' },
   { to: '/case-studies/', label: 'Our Work' },
@@ -134,7 +136,7 @@ export function Navigation() {
                   {link.label}
                   <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
                 </Link>
-                <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 hidden group-hover:block group-focus-within:block min-w-[10rem]">
+                <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 hidden group-hover:block group-focus-within:block min-w-[10rem] w-max max-w-[22rem]">
                   <ul className="rounded-[6px] border border-[#E6E0D6] bg-[#FFFFFF] py-2">
                     {link.children.map((c) => (
                       <li key={c.to}>

@@ -33,7 +33,7 @@ function Hero() {
       </h1>
       <p className="text-body-lg text-sand-light max-w-2xl leading-relaxed">
         Mastella is an M&amp;A advisory firm for founder-led businesses worth £5M to £100M. UK-focused with
-        cross-border capability. Off-market buyer sourcing, confidential processes, senior-led throughout.
+        cross-border capability. Confidential buyer sourcing and sale processes, senior-led throughout.
       </p>
     </div>
   );
@@ -44,7 +44,7 @@ export default function About() {
     <PageLayout hero={<Hero />} heroTone="solid" mainClassName="">
       <SEO
         title="About Mastella Advisory | Founder-Led M&A, £5M to £100M"
-        description="Off-market M&A advisory for founder-led businesses worth £5M to £100M. Confidential sell-side, fundraising and exit readiness, led by senior advisers."
+        description="Confidential M&A advisory for founder-led businesses worth £5M to £100M. Confidential sell-side, fundraising and exit readiness, led by senior advisers."
         canonical="https://mastellagroup.com/about/"
       />
       <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }]} />

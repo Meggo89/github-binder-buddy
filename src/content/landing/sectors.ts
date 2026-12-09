@@ -18,12 +18,12 @@ export const SECTORS: SectorPillar[] = [
     nameLower: "business services",
     title: "Business Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK business services company worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale processes for owner-managed firms.",
+      "Selling a UK business services company worth £5M to £100M? Senior-led M&A advisory. Confidential sale processes for owner-managed firms.",
     h1: "Selling a business services company in the UK",
     intro:
       "We advise UK owners of business services companies on confidential sales, MBOs and capital raises. Engagements are senior-led from first call to completion, focused on businesses worth £5M to £100M in enterprise value.",
     heroSubtitle:
-      "Off-market approach to the 15 to 25 active PE-backed consolidators across UK business services.",
+      "Confidential approach to the 15 to 25 active PE-backed consolidators across UK business services.",
     faqs: [
       {
         q: "What multiples do business services companies trade at in the UK?",
@@ -46,7 +46,7 @@ export const SECTORS: SectorPillar[] = [
         a: "Both. We advise on full sales, majority sales (founder retains a meaningful stake), management buyouts and minority growth-capital rounds. The structure follows the owner objective, not the other way round.",
       },
       {
-        q: 'What does "off-market" actually mean in practice?',
+        q: 'What does "confidential" actually mean in practice?',
         a: "It means we approach a curated set of strategic and PE buyers directly under NDA, rather than listing the business on broker networks or M&A databases. This protects confidentiality, prevents staff/customer leakage, and frequently uncovers buyers other advisers do not reach.",
       },
       {
@@ -65,7 +65,7 @@ export const SECTORS: SectorPillar[] = [
       body: [
         "You are a UK owner-manager who has spent ten, fifteen, sometimes twenty-five years building a business services firm. HR outsourcing, payroll, facilities management, contract cleaning, a specialist recruitment agency. Turnover is somewhere between £5M and £100M, EBITDA between £0.5M and £8M, and the question of what comes next has started to sit closer to the front of your mind than the back of it.",
         "Most conversations we have at this point start the same way. The phone has started ringing. A trade buyer. A PE-backed consolidator. Sometimes an unsolicited approach with a specific number attached. You are not sure whether the number is fair, whether the buyer is serious, or whether running a structured process would surface something materially better. That is the conversation we are designed for.",
-        "We typically engage 12 to 24 months before a target exit window, though shorter mandates are common. Single-shareholder businesses, founder-plus-MD setups, and two- or three-partner equity structures are all standard. What unites them is a wish to run the process confidentially, off-market, and with senior attention from the first conversation through to completion.",
+        "We typically engage 12 to 24 months before a target exit window, though shorter mandates are common. Single-shareholder businesses, founder-plus-MD setups, and two- or three-partner equity structures are all standard. What unites them is a wish to run the process confidentially and with senior attention from the first conversation through to completion.",
         "This is not the right fit if your business sits below the £5M EV threshold. At that scale, traditional broker networks generally serve owners well and we will happily refer you to one we trust. It is also not the right fit if you have already decided to accept a specific buyer's approach and want help signing the documents. Where Mastella adds material value is in the structured competitive dynamic, and the senior-led negotiation, that come from running a credible process across the whole strategic and PE buyer landscape. See [our process](/process/) for how that actually runs.",
       ],
     },
@@ -95,8 +95,8 @@ export const SECTORS: SectorPillar[] = [
         "What is different in this sector vs others",
       ],
       body: [
-        "Selling a business services company runs through Mastella's senior-led [six-stage process](/process/), with off-market approaches to a curated list of strategic and PE buyers under NDA and a deep pool of PE-backed consolidators to map. The process is built around three things that distinguish it from the traditional adviser model: off-market sourcing, senior-led delivery, and a modern toolset for surfacing buyers other advisers miss.",
-        "Off-market means we approach a curated list of strategic and PE buyers directly under NDA. We do not list your business on broker networks or M&A databases. For business services owners, where staff, customers and competitors are typically reachable through the same trade channels, this is the only credible way to run a genuinely confidential process.",
+        "Selling a business services company runs through Mastella's senior-led [six-stage process](/process/), with confidential approaches to a curated list of strategic and PE buyers under NDA and a deep pool of PE-backed consolidators to map. The process is built around three things that distinguish it from the traditional adviser model: confidential sourcing, senior-led delivery, and a modern toolset for surfacing buyers other advisers miss.",
+        "A confidential process means we approach a curated list of strategic and PE buyers directly under NDA. We do not list your business on broker networks or M&A databases. For business services owners, where staff, customers and competitors are typically reachable through the same trade channels, this is the only credible way to run a genuinely confidential process.",
         "Senior-led means Leo personally runs every conversation that matters. Buyer mapping, financial normalisation, data-room build and the readiness diagnostic are supported by a small in-house team and a proprietary technology layer that surfaces buyer signals from public and licensed data sources. The decisions, the calls, the negotiation, and the day-to-day client relationship sit with Leo from first conversation to completion.",
         "What is specific to business services: the buyer pool is unusually deep and concentrated. There are 15 to 25 active PE-backed consolidators across business services sub-sectors at any given time, each with distinct strategies on add-on size, geographic preference, and integration intensity. Knowing which subset is currently deploying capital, and on what terms, is the difference between running a generic auction and running a process that produces real competitive tension.",
       ],
@@ -118,9 +118,9 @@ export const SECTORS: SectorPillar[] = [
       "Selling a UK healthcare services business worth £5M to £100M? Senior-led, confidential M&A advisory across dental, vet, care, mental health and clinics.",
     h1: "Selling a healthcare services business in the UK",
     intro:
-      "We advise owners of UK healthcare services businesses on confidential exits and growth-capital rounds. From dental and veterinary groups to care homes, mental health services and specialist clinics, senior-led, off-market, focused on the £5M to £100M segment.",
+      "We advise owners of UK healthcare services businesses on confidential exits and growth-capital rounds. From dental and veterinary groups to care homes, mental health services and specialist clinics, senior-led, focused on the £5M to £100M segment.",
     heroSubtitle:
-      "Off-market process across the 8 to 15 active PE-backed dental, vet, care, mental-health and specialist-clinic consolidators.",
+      "Confidential process across the 8 to 15 active PE-backed dental, vet, care, mental-health and specialist-clinic consolidators.",
     faqs: [
       {
         q: "What multiples do UK healthcare services businesses trade at?",
@@ -140,7 +140,7 @@ export const SECTORS: SectorPillar[] = [
       },
       {
         q: "Will my staff and clients find out we are running a process?",
-        a: "Not from us. Our off-market approach means we contact a curated list of acquirers under NDA. We never list the business on databases or broker networks. Staff and clients learn about the transaction at the point you choose to tell them, typically post-exchange.",
+        a: "Not from us. Our confidential approach means we contact a curated list of acquirers under NDA. We never list the business on databases or broker networks. Staff and clients learn about the transaction at the point you choose to tell them, typically post-exchange.",
       },
       {
         q: "Do you handle single-site sales or only multi-site groups?",
@@ -215,7 +215,7 @@ export const SECTORS: SectorPillar[] = [
       "Selling a UK manufacturing or industrial business worth £5M to £100M? Senior-led M&A advisory for specialist manufacturing, plant hire and engineering owners.",
     h1: "Selling a manufacturing or industrial business in the UK",
     intro:
-      "We advise UK owners of specialist manufacturing, engineering and plant hire businesses on confidential sales and growth-capital rounds. Senior-led, off-market, focused on the £5M to £100M EV segment.",
+      "We advise UK owners of specialist manufacturing, engineering and plant hire businesses on confidential sales and growth-capital rounds. Senior-led, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "German, US and Japanese strategic acquirers pay differently for UK specialist industrials. We run those processes.",
     faqs: [
@@ -305,12 +305,12 @@ export const SECTORS: SectorPillar[] = [
     nameLower: "logistics and distribution",
     title: "Logistics & Distribution M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK logistics or distribution business worth £5M to £100M? Senior-led, off-market M&A advisory. 3PL, cold-chain, freight, last-mile.",
+      "Selling a UK logistics or distribution business worth £5M to £100M? Senior-led, confidential M&A advisory. 3PL, cold-chain, freight, last-mile.",
     h1: "Selling a logistics or distribution business in the UK",
     intro:
       "We advise UK owners of logistics and distribution businesses on confidential sales and growth-capital rounds. Senior-led across 3PL, cold-chain, freight forwarding, last-mile, warehousing and marine logistics. Focus on the £5M to £100M EV segment.",
     heroSubtitle:
-      "Off-market M&A across 3PL, cold-chain, freight and marine. Recent completed exit: cold-chain + container leasing.",
+      "Confidential M&A across 3PL, cold-chain, freight and marine. Recent completed exit: cold-chain + container leasing.",
     faqs: [
       {
         q: "What multiples do UK logistics and distribution businesses trade at?",
@@ -399,9 +399,9 @@ export const SECTORS: SectorPillar[] = [
       "Selling a UK professional services firm worth £5M to £100M? Senior-led M&A advisory for accountancy, legal, consulting, surveying and insolvency owners.",
     h1: "Selling a professional services firm in the UK",
     intro:
-      "We advise UK owners and partner groups of accountancy, legal, consulting, surveying and insolvency firms on confidential sales and merger transactions. Senior-led, off-market, focused on firms worth £5M to £100M in enterprise value.",
+      "We advise UK owners and partner groups of accountancy, legal, consulting, surveying and insolvency firms on confidential sales and merger transactions. Senior-led, focused on firms worth £5M to £100M in enterprise value.",
     heroSubtitle:
-      "Partner alignment, off-market buyer sourcing, senior-led: how accountancy, legal and consulting deals actually close.",
+      "Partner alignment, confidential buyer sourcing, senior-led: how accountancy, legal and consulting deals actually close.",
     faqs: [
       {
         q: "What multiples do UK professional services firms trade at?",
@@ -425,7 +425,7 @@ export const SECTORS: SectorPillar[] = [
       },
       {
         q: "Will my clients and team find out?",
-        a: "Not from us. Our off-market approach contacts a curated buyer set under NDA only. Clients and team learn about the transaction at the point you choose, typically post-exchange.",
+        a: "Not from us. Our confidential approach contacts a curated buyer set under NDA only. Clients and team learn about the transaction at the point you choose, typically post-exchange.",
       },
     ],
     whoWeWorkWith: {
@@ -467,7 +467,7 @@ export const SECTORS: SectorPillar[] = [
         "Sector-specific notes on partnership alignment, equity structuring, lock-ins",
       ],
       body: [
-        "Selling a professional services firm runs as Mastella's senior-led, off-market [six-stage process](/process/), shaped by three things: partnership alignment built into the readiness stage, buyer mapping specific to your sub-sector, and senior-led handling of conversations that are commercial, structural and behavioural at the same time.",
+        "Selling a professional services firm runs as Mastella's senior-led, confidential [six-stage process](/process/), shaped by three things: partnership alignment built into the readiness stage, buyer mapping specific to your sub-sector, and senior-led handling of conversations that are commercial, structural and behavioural at the same time.",
         "Partnership alignment is built into the readiness stage, not bolted on later. Where the partner group has not yet aligned on objectives, structure, proceeds split, lock-ins and post-sale roles, the readiness work covers it explicitly. The single fastest way to derail a professional services sale is to arrive at exchange with the partner group still working through these questions in real time.",
         "Buyer mapping is sub-sector specific. PE-backed consolidators in accountancy operate to different criteria than those in legal, surveying or insolvency. Strategic firms expanding by capability or geography look for very different things again. Our buyer mapping identifies the active consolidators in your specific sub-sector, where each is in their cycle, and which fit the partner group's objectives, supported by our proprietary technology layer for surfacing acquirer signals from licensed market data.",
         "Senior-led delivery matters disproportionately in this sector because the conversations buyers want to have are commercial, structural and behavioural at the same time. Generic process management does not produce the trust required to walk a partner group through to completion at premium pricing. Every meaningful conversation runs through Leo. See [our team](/team/) for the model.",
@@ -489,7 +489,7 @@ export const SECTORS: SectorPillar[] = [
       "Selling a UK tech-enabled services business worth £5M to £100M? Senior-led M&A advisory across SaaS, MSP, digital, data, cyber and AI services.",
     h1: "Selling a tech-enabled services business in the UK",
     intro:
-      "We advise UK owners of tech-enabled services businesses (vertical SaaS, MSPs, digital agencies, data, cybersecurity and AI services) on confidential sales and capital rounds. Senior-led, off-market, focused on the £5M to £100M EV segment.",
+      "We advise UK owners of tech-enabled services businesses (vertical SaaS, MSPs, digital agencies, data, cybersecurity and AI services) on confidential sales and capital rounds. Senior-led, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "SaaS, MSP, digital, cyber, AI: buyer pool and valuation methodology are different for each. We run those processes.",
     faqs: [

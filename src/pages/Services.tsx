@@ -1,4 +1,4 @@
-import { ArrowRight, Handshake, Banknote, ClipboardCheck, UserSearch, Cpu, User } from 'lucide-react';
+import { ArrowRight, Handshake, Banknote, ClipboardCheck, UserSearch, Search, Cpu, User } from 'lucide-react';
 import { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { SEO } from '../components/SEO';
@@ -13,9 +13,10 @@ type Service = {
   icon: ReactNode;
   title: string;
   lead: string;
-  aiLayer: string;
-  humanLayer: string;
-  outcome: string;
+  // The human-led, AI-enabled and outcome panels are optional; a card without them shows the lead and links only.
+  aiLayer?: string;
+  humanLayer?: string;
+  outcome?: string;
   links?: { to: string; label: string }[];
 };
 
@@ -64,6 +65,12 @@ const services: Service[] = [
       'Approach and attraction of senior candidates. Judgment on fit. Onboarding and early-impact support.',
     outcome: 'A leadership team that makes the business more valuable to acquirers.',
   },
+  {
+    icon: <Search className="h-6 w-6 text-accent" />,
+    title: 'Acquisition Search',
+    lead: 'We find privately owned businesses that fit your criteria, approach the owners in confidence, and take you through valuation, terms and diligence to completion.',
+    links: [{ to: '/services/acquisition-search/', label: 'Acquisition search and buy-side advisory' }],
+  },
 ];
 
 function Hero() {
@@ -71,7 +78,7 @@ function Hero() {
     <div className="max-w-3xl">
       <p className="eyebrow mb-6">What we do</p>
       <h1 className="font-serif text-display-lg text-white leading-[1.05] mb-6 text-balance">
-        Four services. Senior-led throughout.
+        Five services. Senior-led throughout.
       </h1>
       <p className="text-lg md:text-2xl text-accent leading-snug mb-10 max-w-2xl text-balance">
         Every engagement is led by a senior adviser matched to your sector and deal type.
@@ -150,6 +157,7 @@ export default function Services() {
                     )}
                   </div>
 
+                  {service.humanLayer && service.aiLayer && service.outcome && (
                   <div className="md:col-span-7 space-y-5">
                     <div className="rounded-xl border border-navy/10 bg-white p-6">
                       <div className="flex items-center gap-2 mb-3">
@@ -175,6 +183,7 @@ export default function Services() {
                       </p>
                     </div>
                   </div>
+                  )}
                 </div>
               </StaggerItem>
             ))}

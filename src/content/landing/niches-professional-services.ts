@@ -11,7 +11,7 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "specialist accounting",
     title: "Accountancy Firm M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK accountancy firm worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process for partner-led practices.",
+      "Selling a UK accountancy firm worth £5M to £100M? Senior-led M&A advisory. Confidential sale process for partner-led practices.",
     h1: "Selling an accountancy firm in the UK",
     intro:
       "We advise UK partner-led accountancy firms (including specialist tax, audit, advisory and outsourced finance practices) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -183,7 +183,7 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "consulting",
     title: "Consulting Firm M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK consulting firm worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for specialist consulting practice owners.",
+      "Selling a UK consulting firm worth £5M to £100M? Senior-led M&A advisory. Confidential sale for specialist consulting practice owners.",
     h1: "Selling a consulting firm in the UK",
     intro:
       "We advise UK owners of specialist consulting firms (strategy, management, technology, specialist sector) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -267,7 +267,7 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "surveying and property advisory",
     title: "Surveying & Property Firm M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK surveying or property advisory firm worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for partner-led practices.",
+      "Selling a UK surveying or property advisory firm worth £5M to £100M? Senior-led M&A advisory. Confidential sale for partner-led practices.",
     h1: "Selling a surveying or property advisory firm in the UK",
     intro:
       "We advise UK partner-led surveying and property advisory firms, residential and commercial, on confidential sales and mergers. Senior-led in the £5M to £100M EV segment.",
@@ -332,10 +332,10 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
         heading: "How do you sell a surveying firm?",
         cover: ["Cross-link /process"],
         body: [
-          "Selling a surveying firm runs through Mastella's senior-led [six-stage process](/process/), with partnership alignment built into the readiness phase, buyer mapping across international property advisory groups, PE consolidators in defined surveying niches and trade buyers in adjacent professional services, and off-market sourcing under NDA to protect the client base and senior team.",
+          "Selling a surveying firm runs through Mastella's senior-led [six-stage process](/process/), with partnership alignment built into the readiness phase, buyer mapping across international property advisory groups, PE consolidators in defined surveying niches and trade buyers in adjacent professional services, and confidential sourcing under NDA to protect the client base and senior team.",
           "Partnership alignment is built into the readiness phase. Where multiple partners hold equity, alignment on objectives, lock-ins and proceeds split happens before buyer engagement.",
           "Buyer mapping is segmented across international property advisory groups, PE consolidators in defined surveying niches, and trade buyers in adjacent professional services. Our buyer mapping covers each, supported by our proprietary technology layer.",
-          "Off-market sourcing protects the client base and senior team, both of which are reachable through trade channels. We approach a curated buyer list under NDA only. See [the professional services pillar](/sectors/professional-services/) for context and [legal practices](/sectors/professional-services/legal-practices/) for an adjacent niche.",
+          "Confidential sourcing protects the client base and senior team, both of which are reachable through trade channels. We approach a curated buyer list under NDA only. See [the professional services pillar](/sectors/professional-services/) for context and [legal practices](/sectors/professional-services/legal-practices/) for an adjacent niche.",
         ],
       },
     ],
@@ -347,7 +347,7 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "insolvency and restructuring",
     title: "Insolvency & Restructuring M&A Adviser | Mastella Advisory",
     metaDescription:
-      "Selling a UK insolvency or restructuring practice worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process.",
+      "Selling a UK insolvency or restructuring practice worth £5M to £100M? Senior-led M&A advisory. Confidential sale process.",
     h1: "Selling an insolvency or restructuring practice in the UK",
     intro:
       "We advise UK owners of insolvency and restructuring practices on confidential sales. Senior-led in the £5M to £100M EV segment.",

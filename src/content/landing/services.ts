@@ -92,7 +92,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     name: "How to sell a business",
     title: "How to Sell a Business in the UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK business worth £5M to £100M? A senior-led, off-market guide to how the sale process actually works. Confidential M&A advisory.",
+      "Selling a UK business worth £5M to £100M? A senior-led guide to how the sale process actually works. Confidential M&A advisory.",
     h1: "How to sell a business in the UK",
     intro:
       "Selling a UK business worth £5M to £100M is a 6 to 9 month process that follows a clear sequence, and a single owner-led decision tree at each stage. Here is what actually happens and where owners typically get the wrong advice.",
@@ -105,7 +105,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
       },
       {
         q: "Should I use a broker or an M&A adviser?",
-        a: "Brokers typically suit businesses worth under £3M and use database-listing models. M&A advisers run off-market processes for businesses worth £5M+, contacting curated buyer sets under NDA. The two approaches produce very different outcomes. See our resource on this.",
+        a: "Brokers typically suit businesses worth under £3M and use database-listing models. M&A advisers run confidential processes for businesses worth £5M+, contacting curated buyer sets under NDA. The two approaches produce very different outcomes. See our resource on this.",
       },
       {
         q: "How is my business going to be valued?",
@@ -113,7 +113,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
       },
       {
         q: "How do I keep the sale confidential?",
-        a: "Use an off-market process: direct approaches to a curated buyer list under NDA, no public listings. This is the default approach for Mastella mandates.",
+        a: "Use a confidential process: direct approaches to a curated buyer list under NDA, no public listings. This is the default approach for Mastella mandates.",
       },
       {
         q: "What is an earn-out and should I accept one?",
@@ -136,7 +136,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
           "Selling a UK business worth £5M to £100M is a structured six-stage process: readiness assessment, preparation, the marketed approach, competitive bidding, selection and diligence, and legal documentation and exchange. The stages run in a predictable sequence. The order matters; trying to compress or skip stages is what produces poor outcomes. We walk through this in more depth on [our process page](/process/), but the short version below is what every owner should expect.",
           "Stage one is readiness assessment. A clear diagnostic of where the business is against what buyers will actually diligence. Financial reporting hygiene, EBITDA quality, customer concentration, management depth, contract position, IP ownership, tax structure. If the readiness work has not been done already as part of an exit planning engagement, this stage identifies the items that need attention before going to market.",
           "Stage two is preparation. Financial normalisation and EBITDA bridge build-out. Information Memorandum drafting. Buyer mapping across strategic, PE and specialist buyer pools. Data room build. Tax structuring. This stage typically runs six to ten weeks.",
-          "Stage three is the marketed approach. Off-market, under NDA. A curated list of 40 to 80 strategic acquirers, PE consolidators and (where relevant) search funds is approached directly with a teaser. Interested buyers are then admitted to the data room and the IM under NDA. This stage runs four to eight weeks. The three buyer types behave differently on price, timeline, deal structure and post-sale involvement; our decision framework compares them: [Search Fund vs Private Equity vs Strategic Buyer](/insights/search-fund-vs-private-equity-vs-strategic/).",
+          "Stage three is the marketed approach. Confidential, under NDA. A curated list of 40 to 80 strategic acquirers, PE consolidators and (where relevant) search funds is approached directly with a teaser. Interested buyers are then admitted to the data room and the IM under NDA. This stage runs four to eight weeks. The three buyer types behave differently on price, timeline, deal structure and post-sale involvement; our decision framework compares them: [Search Fund vs Private Equity vs Strategic Buyer](/insights/search-fund-vs-private-equity-vs-strategic/).",
           "Stage four is competitive bidding. Indicative offers are received, evaluated, and a shortlist is selected. Selected buyers are admitted to deeper diligence and management meetings. Final binding offers are received. This stage runs four to eight weeks.",
           "Stage five is selection and diligence. The preferred buyer is selected and exclusivity is granted (usually with structuring discipline to protect the seller's position). Full diligence runs across commercial, financial, tax, legal, technical and (where applicable) operational and regulatory threads. Six to ten weeks.",
           "Stage six is legal documentation and exchange. The Share Purchase Agreement and ancillary documents are negotiated. Completion mechanics are agreed (working capital, completion accounts, earn-out where applicable). Exchange happens, sometimes simultaneously with completion, sometimes with a delay where regulatory or consent steps require it. Four to eight weeks.",
@@ -165,7 +165,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
         body: [
           "Owners selling a business most often make four mistakes: going too early, going to broker networks at the £5M+ level, granting exclusivity to a single bidder too early, and under-valuing terms against price. We see the same set consistently across owners we meet for the first time. The honest version is below.",
           "Going too early. Running a process without readiness work consistently costs owners value and certainty. The marketed process amplifies whatever the business is on the day. Cleaning up the things that will be diligenced before they are diligenced costs less than re-trading at completion or losing the deal.",
-          "Going to broker networks at the £5M+ level. Brokers serve real value for businesses worth under £3M. For businesses worth £5M and above, broker network listings reach a smaller and lower-quality buyer pool than a structured off-market process across strategic and PE buyers reachable directly under NDA. The outcome gap is material. See [business broker vs M&A adviser](/resources/business-broker-vs-m-a-advisor/) for the detail.",
+          "Going to broker networks at the £5M+ level. Brokers serve real value for businesses worth under £3M. For businesses worth £5M and above, broker network listings reach a smaller and lower-quality buyer pool than a structured confidential process across strategic and PE buyers reachable directly under NDA. The outcome gap is material. See [business broker vs M&A adviser](/resources/business-broker-vs-m-a-advisor/) for the detail.",
           "Granting exclusivity to a single bidder too early. The most common single mistake. Exclusivity transfers all negotiating leverage to the buyer. Granted in the wrong sequence or without sufficient process structure underneath it, it costs owners both price and terms. Structured exclusivity granted at the right point, after competitive bidding and with disciplined milestones, preserves the seller's position.",
           "Under-valuing terms vs price. Owners typically focus on headline price and under-weight the structuring of earn-out, working capital mechanism, indemnity caps, rollover equity and tax efficiency. The structuring elements consistently affect realised net proceeds by more than the headline multiple. Rollover in particular is one of the most misunderstood elements of UK lower mid-market deal structure; our practical guide covers the mechanics, current tax treatment and where the traps sit: [Rollover Equity Explained](/insights/rollover-equity-explained/).",
           "If you are thinking about a sale and want a senior-led view of what a process should look like for your business specifically, [arrange a confidential conversation](/contact/). Forty-five minutes, no obligation.",
@@ -437,10 +437,10 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     name: "M&A adviser (UK)",
     title: "M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "UK M&A adviser for SME owners worth £5M to £100M. Senior-led, off-market sell-side, buy-side, MBO and capital advisory. Confidential.",
+      "UK M&A adviser for SME owners worth £5M to £100M. Senior-led sell-side, buy-side, MBO and capital advisory. Confidential.",
     h1: "M&A adviser for UK SME owners",
     intro:
-      "We are a senior-led M&A adviser for UK owner-managed businesses worth £5M to £100M. Confidential, off-market sell-side, buy-side, MBO and growth-capital work, focused on owners who want senior attention from first call to completion.",
+      "We are a senior-led M&A adviser for UK owner-managed businesses worth £5M to £100M. Confidential sell-side, buy-side, MBO and growth-capital work, focused on owners who want senior attention from first call to completion.",
     heroSubtitle:
       "Every conversation runs through Leo: the senior-led model traditional firms rebrand but don't actually deliver.",
     faqs: [
@@ -450,7 +450,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
       },
       {
         q: "How is an M&A adviser different from a broker?",
-        a: "Brokers typically operate database-driven listings models and target businesses worth under £3M. M&A advisers run off-market processes for businesses worth £5M+, contacting curated buyer sets under NDA and managing competitive dynamics through negotiation.",
+        a: "Brokers typically operate database-driven listings models and target businesses worth under £3M. M&A advisers run confidential processes for businesses worth £5M+, contacting curated buyer sets under NDA and managing competitive dynamics through negotiation.",
       },
       {
         q: "What size businesses do you work with?",
@@ -486,7 +486,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
       },
       {
         q: "What is the difference between an M&A adviser and a business broker?",
-        a: "Brokers run database-driven listings and typically serve businesses worth under £3M: the buyer pool is individual owner-operators, small acquirers and search-fund searchers, reachable through broker networks. M&A advisers run off-market processes for businesses worth £5M+: the buyer pool is PE-backed consolidators, strategic acquirers and direct PE houses, reached through curated direct approaches under NDA. The two models attract different buyers, use different fee structures, and produce different outcomes. See [our resource comparing the two](/resources/business-broker-vs-m-a-advisor/) for the full comparison.",
+        a: "Brokers run database-driven listings and typically serve businesses worth under £3M: the buyer pool is individual owner-operators, small acquirers and search-fund searchers, reachable through broker networks. M&A advisers run confidential processes for businesses worth £5M+: the buyer pool is PE-backed consolidators, strategic acquirers and direct PE houses, reached through curated direct approaches under NDA. The two models attract different buyers, use different fee structures, and produce different outcomes. See [our resource comparing the two](/resources/business-broker-vs-m-a-advisor/) for the full comparison.",
       },
       {
         q: "How long does a UK SME M&A process take?",
@@ -502,7 +502,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
         heading: "What does Mastella Advisory do?",
         cover: ["Cross-link /services", "Cross-link /process"],
         body: [
-          "Mastella is a senior-led M&A adviser for UK owner-managed businesses worth £5M to £100M in enterprise value. We work on confidential, off-market sell-side mandates, management buyouts, growth-capital rounds, and selective buy-side work for clients running active acquisition programmes. The full service detail is on [the services page](/services/) and the stage-by-stage process on [the process page](/process/).",
+          "Mastella is a senior-led M&A adviser for UK owner-managed businesses worth £5M to £100M in enterprise value. We work on confidential sell-side mandates, management buyouts, growth-capital rounds, and selective buy-side work for clients running active acquisition programmes. The full service detail is on [the services page](/services/) and the stage-by-stage process on [the process page](/process/).",
           "Valuation and readiness are different questions. A multiple estimates what a business like yours is worth; readiness decides how much of that a buyer pays in cash at completion and how much is deferred, tied to an earn-out or held back against warranties. The measures buyers test, and the thresholds for the core ones, are set out on [how we score exit readiness](/resources/exit-readiness-scoring/), and you can score your own business with the free [Exit Readiness Score](/exit-readiness-score/).",
           "Within sell-side, we handle full sales, majority sales, minority sales, and structured transitions including dual-track processes that combine MBO and trade-sale tracks. Within growth capital, we work on minority rounds with PE and family office investors, majority rounds, and pre-exit funding designed to support a value-creation push before a planned sale.",
           "Within buy-side, we typically work with established acquirers on specific targeted acquisitions rather than open-ended buy-side mandates. We have run buy-side mandates for boards executing buy-and-build strategies in defined sub-sectors.",

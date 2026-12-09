@@ -54,7 +54,7 @@ function Hero() {
         Real outcomes for real founders.
       </h1>
       <p className="text-body-lg text-sand-light max-w-2xl leading-relaxed">
-        From seed raises to full exits across six sectors. A selection of transactions we have led or are currently
+        From seed raises to full exits across nine sectors. A selection of transactions we have led or are currently
         leading.
       </p>
     </div>
@@ -66,7 +66,7 @@ export default function CaseStudies() {
     <PageLayout hero={<Hero />} heroTone="solid" mainClassName="">
       <SEO
         title="Our Work: Selected M&A Transactions"
-        description="Real outcomes for real founders. Exit advisory, M&A transactions, and capital raises led by Mastella Advisory across six sectors."
+        description="Real outcomes for real founders. Exit advisory, M&A transactions, and capital raises led by Mastella Advisory across nine sectors."
         canonical="https://mastellagroup.com/case-studies/"
       />
       <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'Case studies', path: '/case-studies' }]} />
@@ -79,7 +79,7 @@ export default function CaseStudies() {
               {[
                 { stat: '15', label: 'Years in M&A' },
                 { stat: '£1bn+', label: 'Transaction value advised on' },
-                { stat: '6', label: 'Sectors covered' },
+                { stat: '9', label: 'Sectors covered' },
               ].map((item) => (
                 <div key={item.label} className="text-center">
                   <p className="font-serif text-4xl md:text-5xl text-navy mb-2 tracking-tight">{item.stat}</p>

@@ -11,7 +11,7 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "vertical SaaS",
     title: "Vertical SaaS M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK vertical SaaS business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed SaaS founders.",
+      "Selling a UK vertical SaaS business worth £5M to £100M? Senior-led M&A advisory. Confidential process for owner-managed SaaS founders.",
     h1: "Selling a vertical SaaS business in the UK",
     intro:
       "We advise UK owners of vertical SaaS businesses on confidential sales and growth-capital rounds. Senior-led in the £5M to £100M EV segment.",
@@ -96,7 +96,7 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "IT MSP",
     title: "IT MSP M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK IT MSP worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed managed service providers.",
+      "Selling a UK IT MSP worth £5M to £100M? Senior-led M&A advisory. Confidential sale for owner-managed managed service providers.",
     h1: "Selling an IT MSP in the UK",
     intro:
       "We advise UK owners of IT managed service providers (fully-managed MSPs, MSSP, cloud-focused MSPs) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -182,7 +182,7 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "digital agency",
     title: "Digital Agency M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK digital agency worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for performance, brand and product agency owners.",
+      "Selling a UK digital agency worth £5M to £100M? Senior-led M&A advisory. Confidential sale for performance, brand and product agency owners.",
     h1: "Selling a digital agency in the UK",
     intro:
       "We advise UK owners of digital agencies (performance, brand, product, specialist tech) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -262,7 +262,7 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "data and analytics services",
     title: "Data & Analytics M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK data or analytics services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process.",
+      "Selling a UK data or analytics services business worth £5M to £100M? Senior-led M&A advisory. Confidential sale process.",
     h1: "Selling a data or analytics services business in the UK",
     intro:
       "We advise UK owners of data and analytics services businesses (data engineering, analytics consulting, BI / visualisation, data science) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -392,7 +392,7 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "cybersecurity services",
     title: "Cybersecurity Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK cybersecurity services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed cyber firms.",
+      "Selling a UK cybersecurity services business worth £5M to £100M? Senior-led M&A advisory. Confidential sale for owner-managed cyber firms.",
     h1: "Selling a cybersecurity services business in the UK",
     intro:
       "We advise UK owners of cybersecurity services businesses (MSSP, consulting, GRC, penetration testing, SOC) on confidential sales. Senior-led in the £5M to £100M EV segment.",
@@ -472,7 +472,7 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "AI and ML services",
     title: "AI & ML Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK AI or machine learning services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process.",
+      "Selling a UK AI or machine learning services business worth £5M to £100M? Senior-led M&A advisory. Confidential sale process.",
     h1: "Selling an AI or ML services business in the UK",
     intro:
       "We advise UK owners of AI and machine learning services businesses (applied AI consulting, ML engineering, AI product / platform) on confidential sales. Senior-led in the £5M to £100M EV segment.",

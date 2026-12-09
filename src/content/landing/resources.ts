@@ -9,11 +9,11 @@ export const RESOURCES: ResourceLanding[] = [
       "Business broker or M&A adviser? Senior-led explainer for UK owners worth £5M to £100M. Models, fees, buyer pools and outcomes compared honestly.",
     h1: "Business broker vs M&A adviser: what is the difference?",
     intro:
-      "A business broker lists businesses worth roughly £200,000 to £3M on broker networks and handles incoming enquiries, while an M&A adviser runs an off-market process for businesses worth roughly £5M to £100M+, approaching a curated list of strategic and PE buyers individually under NDA. Which one fits depends almost entirely on what your business is worth, and the gap in outcomes is bigger than most owners realise.",
+      "A business broker lists businesses worth roughly £200,000 to £3M on broker networks and handles incoming enquiries, while an M&A adviser runs a confidential process for businesses worth roughly £5M to £100M+, approaching a curated list of strategic and PE buyers individually under NDA. Which one fits depends almost entirely on what your business is worth, and the gap in outcomes is bigger than most owners realise.",
     faqs: [
       {
         q: "What is the headline difference between a broker and an M&A adviser?",
-        a: "Brokers run database-driven listings. They post your business (anonymised) on broker networks, take incoming enquiries, and earn a commission on completion. M&A advisers run off-market processes: direct approaches to a curated list of strategic and PE buyers under NDA, with active management of competitive dynamics. The two models attract different buyer pools and produce different outcomes.",
+        a: "Brokers run database-driven listings. They post your business (anonymised) on broker networks, take incoming enquiries, and earn a commission on completion. M&A advisers run confidential processes: direct approaches to a curated list of strategic and PE buyers under NDA, with active management of competitive dynamics. The two models attract different buyer pools and produce different outcomes.",
       },
       {
         q: "Which model is right for my business?",
@@ -29,7 +29,7 @@ export const RESOURCES: ResourceLanding[] = [
       },
       {
         q: "How does confidentiality differ between the two models?",
-        a: "Broker listings are anonymised, but enough detail typically appears (sector, location, revenue band) that staff or competitors can sometimes identify the business. Off-market M&A adviser processes contact buyers individually under NDA: no public listing, far stronger confidentiality.",
+        a: "Broker listings are anonymised, but enough detail typically appears (sector, location, revenue band) that staff or competitors can sometimes identify the business. Confidential M&A adviser processes contact buyers individually under NDA: no public listing, far stronger confidentiality.",
       },
       {
         q: "Why do M&A adviser outcomes typically come out higher?",
@@ -50,7 +50,7 @@ export const RESOURCES: ResourceLanding[] = [
             ["Typical business size", "Roughly £200,000 to £3M", "Roughly £5M to £100M+ in enterprise value"],
             ["Typical buyers", "Owner-operator individuals, smaller acquirers, search-fund searchers and family operators", "PE-backed consolidators, larger strategic acquirers and, for larger deals, direct PE houses"],
             ["How buyers are reached", "Listings on broker networks, with incoming enquiries managed", "Direct approaches to a curated list of buyers, each individually under NDA"],
-            ["Confidentiality", "Anonymised listings, though staff or competitors can sometimes identify the business", "Off-market, with no public listing"],
+            ["Confidentiality", "Anonymised listings, though staff or competitors can sometimes identify the business", "Confidential, with no public listing"],
             ["Fee structure", "Commission on completion, often success fee alone", "Monthly retainer during the process, with the bulk of the fee weighted to a successful outcome"],
             ["Who handles structuring", "Typically the lawyers, after a headline price is agreed", "Done as core work by the adviser"],
           ],
@@ -69,7 +69,7 @@ export const RESOURCES: ResourceLanding[] = [
       {
         heading: "When is an M&A adviser the right choice?",
         cover: [
-          "Off-market process explanation",
+          "Confidential process explanation",
           "Buyer pool quality",
           "Structuring depth",
         ],
@@ -78,7 +78,7 @@ export const RESOURCES: ResourceLanding[] = [
           "The buyer pool. At £5M+ EV, the buyers who pay properly are typically PE-backed consolidators executing buy-and-build strategies, larger strategic acquirers seeking capability or geographic expansion, and (for larger deals) direct PE houses pursuing platform investments. Few of these buyers source from broker listings. They source from adviser relationships, sector data, market intelligence, and direct approaches under NDA. The broker network simply does not reach them. We typically contact 40 to 80 curated buyers across these pools for a sell-side mandate, each individually under NDA, with structured competitive process management thereafter.",
           "The competitive process. Brokers manage incoming enquiries; M&A advisers manage outgoing competitive dynamics. The difference matters substantially. A genuine competitive process (multiple interested buyers, structured bidding, disciplined exclusivity granted at the right point) consistently produces materially better outcomes than the strongest single bilateral negotiation. The headline price difference is typically meaningful and the structuring difference (working capital mechanism, earn-out terms, indemnity caps) is often larger than the headline.",
           "Structuring depth. At the £5M+ level the structuring of the deal is comparable in commercial importance to the headline price. Tax structuring (often started 12 months before sale), earn-out design, working capital normalisation, completion accounts mechanics, indemnity caps, restrictive covenants. Each can materially affect realised net proceeds. M&A advisers at this scale do structuring as core work; brokers typically rely on the lawyers to handle structuring after a broker has agreed a headline price, which is the wrong sequence.",
-          "Off-market process means we do not list your business on broker networks or M&A databases. We approach the curated buyer list directly under NDA. For owner-managed businesses where staff, customers and competitors are typically reachable through the same trade channels, this is the only credible way to run a genuinely confidential process.",
+          "A confidential process means we do not list your business on broker networks or M&A databases. We approach the curated buyer list directly under NDA. For owner-managed businesses where staff, customers and competitors are typically reachable through the same trade channels, this is the only credible way to run a genuinely confidential process.",
         ],
       },
       {
@@ -102,12 +102,12 @@ export const RESOURCES: ResourceLanding[] = [
         heading: "How does Mastella Advisory work?",
         cover: [
           "Senior-led delivery",
-          "Off-market by default",
+          "Confidential by default",
         ],
         body: [
-          "Mastella is a senior-led, off-market M&A adviser. It is structured around two things that distinguish our model from both the broker model and the traditional UK lower mid-market M&A adviser model.",
+          "Mastella is a senior-led, confidential M&A adviser. It is structured around two things that distinguish our model from both the broker model and the traditional UK lower mid-market M&A adviser model.",
           "Senior-led delivery. Every conversation that matters runs through Leo Meggitt. Buyer mapping, financial normalisation, IM drafting, the negotiation, completion mechanics. None of these are delegated. A small in-house team and a proprietary technology layer for surfacing acquirer signals from licensed market data support the senior delivery rather than substitute for it.",
-          "Off-market by default. We do not list businesses on broker networks or M&A databases. Every sell-side mandate runs as a structured approach to a curated list of strategic and PE buyers individually under NDA. For owner-managed businesses where confidentiality is commercially important (which is almost always), this is the only credible model.",
+          "Confidential by default. We do not list businesses on broker networks or M&A databases. Every sell-side mandate runs as a structured approach to a curated list of strategic and PE buyers individually under NDA. For owner-managed businesses where confidentiality is commercially important (which is almost always), this is the only credible model.",
           "We work with UK businesses worth £5M to £100M in enterprise value across six sectors: [business services](/sectors/business-services/), [healthcare services](/sectors/healthcare-services/), [manufacturing and industrials](/sectors/light-industrials/), [logistics and distribution](/sectors/logistics-and-distribution/), [professional services](/sectors/professional-services/), and [tech-enabled services](/sectors/tech-enabled-services/). For businesses below £5M EV we will happily refer you to a small set of brokers we trust rather than take a mandate that is not the right fit.",
           "If you are weighing up which model fits your situation, [arrange a confidential conversation](/contact/). Forty-five minutes, no obligation. We will be straight about whether what you want to achieve fits Mastella's model or fits a different one, and either way you will leave with a clearer view of how to think about it.",
         ],
