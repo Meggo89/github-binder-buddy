@@ -22,7 +22,7 @@ The current copy is generic and CV-flavoured. It tells an owner what Leo *has do
 
 For: team cards (Home + Team), footer credits, LinkedIn re-shares, press queries.
 
-> If you are thinking about selling a business you have built, you should talk to the person who will actually run your process. Leo founded Mastella to do M&A advisory that way — senior-led from first call to completion, off-market wherever possible, with proprietary technology doing the work that used to take weeks of analyst time. {{ TRACK RECORD: 20+ years across UK lower mid-market M&A, fundraising and executive search; insert completed deal count and headline sectors }}.
+> If you are thinking about selling a business you have built, you should talk to the person who will actually run your process. Leo founded Mastella to do M&A advisory that way — senior-led from first call to completion, confidential wherever possible, with proprietary technology doing the work that used to take weeks of analyst time. {{ TRACK RECORD: 20+ years across UK lower mid-market M&A, fundraising and executive search; insert completed deal count and headline sectors }}.
 
 Word count with placeholder filled: roughly 85–95 words depending on the track-record clause.
 

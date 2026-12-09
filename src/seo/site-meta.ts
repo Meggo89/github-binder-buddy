@@ -75,7 +75,7 @@ export const ROUTES: RouteMeta[] = [
     path: '/case-studies',
     title: 'Our Work: Selected M&A Transactions',
     description:
-      'Exit advisory, M&A transactions, and capital raises delivered for founders across 12 sectors. Real outcomes from real transactions.',
+      'Exit advisory, M&A transactions, and capital raises delivered for founders across nine sectors. Real outcomes from real transactions.',
     priority: 0.7,
     changefreq: 'monthly',
   },

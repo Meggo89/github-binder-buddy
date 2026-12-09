@@ -185,7 +185,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
       "Selling a UK commercial or specialist cleaning business worth £5M to £100M? Senior-led M&A advisory. Confidential process for owner-managed firms.",
     h1: "Selling a cleaning services business in the UK",
     intro:
-      "We advise UK owners of commercial cleaning, specialist cleaning and contract cleaning businesses on confidential sales. Senior-led, in the £5M to £100M EV segment.",
+      "We advise UK owners of commercial cleaning, specialist cleaning and contract cleaning businesses on confidential sales. Senior-led M&A advisory for businesses worth £5M to £100M.",
     heroSubtitle:
       "8 to 12 active UK cleaning consolidators. Labour model and specialist accreditations drive the multiple within range.",
     faqs: [

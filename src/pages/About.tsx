@@ -33,7 +33,7 @@ function Hero() {
       </h1>
       <p className="text-body-lg text-sand-light max-w-2xl leading-relaxed">
         Mastella is an M&amp;A advisory firm for founder-led businesses worth £5M to £100M. UK-focused with
-        cross-border capability. Confidential buyer sourcing and processes, senior-led throughout.
+        cross-border capability. Confidential buyer sourcing and sale processes, senior-led throughout.
       </p>
     </div>
   );

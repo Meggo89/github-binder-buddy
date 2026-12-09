@@ -240,7 +240,7 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
       "Selling a UK care home group or domiciliary care business worth £5M to £100M? Senior-led M&A advisory. Confidential sales process.",
     h1: "Selling a care home or domiciliary care business in the UK",
     intro:
-      "We advise UK owners of care home groups and domiciliary / live-in care businesses on confidential sales. Senior-led, in the £5M to £100M EV segment.",
+      "We advise UK owners of care home groups and domiciliary / live-in care businesses on confidential sales. Senior-led M&A advisory for businesses worth £5M to £100M.",
     heroSubtitle:
       "OpCo/PropCo structuring is worth exploring for freehold-heavy portfolios, often produces stronger total outcomes than single-buyer sales.",
     faqs: [

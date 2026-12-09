@@ -19,7 +19,7 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
       "Selling a UK specialist manufacturing business worth £5M to £100M? Senior-led M&A advisory. Confidential process for owner-managed manufacturers.",
     h1: "Selling a specialist manufacturing business in the UK",
     intro:
-      "We advise UK owners of specialist manufacturing businesses on confidential sales. Senior-led, in the £5M to £100M EV segment.",
+      "We advise UK owners of specialist manufacturing businesses on confidential sales. Senior-led M&A advisory for businesses worth £5M to £100M.",
     heroSubtitle:
       "German, US and Japanese strategic acquirers frequently pay premium for UK specialist manufacturing with defensible IP.",
     faqs: [

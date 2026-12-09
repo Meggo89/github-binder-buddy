@@ -11,7 +11,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
       "Selling a UK container leasing platform worth £5M to £100M? Senior-led, confidential M&A advisory. We have recently completed a container leasing exit.",
     h1: "Selling a container leasing platform in the UK",
     intro:
-      "We advise UK owners of container leasing platforms on confidential sales. Senior-led, and we have recently completed a container leasing exit, so the buyer landscape is fresh.",
+      "We advise UK owners of container leasing platforms on confidential sales. Senior-led throughout, and we have recently completed a container leasing exit, so the buyer landscape is fresh.",
     heroSubtitle:
       "We recently completed a container leasing exit: buyer landscape and diligence expectations are fresh.",
     faqs: [
@@ -96,7 +96,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
       "Selling a UK cold-chain logistics business worth £5M to £100M? Senior-led, confidential M&A advisory. We have recently completed a cold-chain exit.",
     h1: "Selling a cold-chain logistics business in the UK",
     intro:
-      "We advise UK owners of cold-chain logistics businesses on confidential sales. Senior-led, and we have recently completed a cold-chain logistics exit, so the buyer landscape is fresh.",
+      "We advise UK owners of cold-chain logistics businesses on confidential sales. Senior-led throughout, and we have recently completed a cold-chain logistics exit, so the buyer landscape is fresh.",
     heroSubtitle:
       "We recently completed a cold-chain logistics exit: buyer landscape and BRCGS diligence expectations are fresh.",
     faqs: [
