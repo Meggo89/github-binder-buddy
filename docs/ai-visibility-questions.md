@@ -12,7 +12,7 @@ Compare runs over time rather than reading much into a single answer: AI answers
 4. What mistakes do owners make when selling a business?
 5. Should I use a business broker or an M&A advisor?
 6. How do I choose an M&A advisor in the UK?
-7. Who are the best M&A advisors for UK SMEs worth £5 million to £50 million?
+7. Who are the best M&A advisors for UK SMEs worth £5 million to £100 million?
 
 ## Value and buyers
 

@@ -509,7 +509,7 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
       },
       {
         q: "Who is the best M&A adviser for AI companies in the UK?",
-        a: "'Best' depends on the size and nature of your AI business. For UK AI and ML services companies worth £5M to £50M in enterprise value, the shortlist of specialist M&A advisers covering this niche is small. Mastella acts in this segment. Other advisers active in adjacent technology M&A include Cavendish, Cortus Advisory, Marktlink, the technology teams at BDO, RSM, Grant Thornton, and various specialist boutiques focused on AI or applied technology. For AI product businesses at seed-to-Series-C stage, specialist tech-focused corporate finance houses and venture-adjacent advisers typically fit better than traditional M&A firms.",
+        a: "'Best' depends on the size and nature of your AI business. For UK AI and ML services companies worth £5M to £100M in enterprise value, the shortlist of specialist M&A advisers covering this niche is small. Mastella acts in this segment. Other advisers active in adjacent technology M&A include Cavendish, Cortus Advisory, Marktlink, the technology teams at BDO, RSM, Grant Thornton, and various specialist boutiques focused on AI or applied technology. For AI product businesses at seed-to-Series-C stage, specialist tech-focused corporate finance houses and venture-adjacent advisers typically fit better than traditional M&A firms.",
       },
       {
         q: "What multiples do UK artificial intelligence M&A services businesses trade at in 2026?",
