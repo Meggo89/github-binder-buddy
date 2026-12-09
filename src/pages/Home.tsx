@@ -86,7 +86,7 @@ function Hero() {
         Selling your business, led by a senior adviser from first conversation to completion.
       </h1>
       <p className="text-lg md:text-xl text-[#4A4E54] max-w-2xl mb-10 leading-relaxed">
-        Mastella advises owners of UK businesses worth £5m to £50m on sales, management buyouts and raising capital,
+        Mastella advises owners of UK businesses worth £5m to £100m on sales, management buyouts and raising capital,
         in confidence from day one.
       </p>
       <div className="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8">
@@ -184,7 +184,7 @@ function HowWeWork() {
 const SERVICE_GROUPS = [
   {
     title: 'Selling your business',
-    body: 'A full sale process for owners of businesses worth £5m to £50m, from preparation to completion.',
+    body: 'A full sale process for owners of businesses worth £5m to £100m, from preparation to completion.',
     links: [
       { to: '/services/m-and-a-advisor-uk/', label: 'M&A adviser for UK founder-led businesses' },
       { to: '/services/how-to-sell-a-business/', label: 'How to sell a business in the UK' },
@@ -261,7 +261,7 @@ const HOME_FAQ: FAQItem[] = [
   {
     question: 'What size of business do you work with?',
     answer:
-      "Founder-led businesses worth £5M to £50M. Family-owned companies, founder-managed firms, and PE-backed businesses seeking an exit or capital raise. Most of our work is UK lower mid-market, with cross-border transactions where a founder's buyer universe is international, including Spanish and Portuguese deals.",
+      "Founder-led businesses worth £5M to £100M. Family-owned companies, founder-managed firms, and PE-backed businesses seeking an exit or capital raise. Most of our work is UK lower mid-market, with cross-border transactions where a founder's buyer universe is international, including Spanish and Portuguese deals.",
   },
   {
     question: 'How long does a typical exit take?',
@@ -324,7 +324,7 @@ export default function Home() {
     <PageLayout hero={<Hero />} heroTone="solid" mainClassName="mh">
       <SEO
         title="Off-market M&A for founder-led companies"
-        description="Off-market M&A for founder-led businesses worth £5M to £50M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness."
+        description="Off-market M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness."
         canonical="https://mastellagroup.com/"
       />
 

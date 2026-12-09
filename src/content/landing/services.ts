@@ -9,7 +9,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     name: "Exit planning adviser (UK)",
     title: "Exit Planning Adviser UK | Mastella Advisory",
     metaDescription:
-      "UK exit planning adviser for SME owners worth £5M to £50M. Senior-led readiness work 12 to 24 months pre-sale. Confidential, owner-aligned advisory.",
+      "UK exit planning adviser for SME owners worth £5M to £100M. Senior-led readiness work 12 to 24 months pre-sale. Confidential, owner-aligned advisory.",
     h1: "Exit planning adviser for UK SME owners",
     intro:
       "Most exits leave value on the table because the planning starts too late. We work with UK owners 12 to 24 months before a sale to diagnose the gaps that cost value at diligence and fix them while time is on your side.",
@@ -92,10 +92,10 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     name: "How to sell a business",
     title: "How to Sell a Business in the UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK business worth £5M to £50M? A senior-led, off-market guide to how the sale process actually works. Confidential M&A advisory.",
+      "Selling a UK business worth £5M to £100M? A senior-led, off-market guide to how the sale process actually works. Confidential M&A advisory.",
     h1: "How to sell a business in the UK",
     intro:
-      "Selling a UK business worth £5M to £50M is a 6 to 9 month process that follows a clear sequence, and a single owner-led decision tree at each stage. Here is what actually happens and where owners typically get the wrong advice.",
+      "Selling a UK business worth £5M to £100M is a 6 to 9 month process that follows a clear sequence, and a single owner-led decision tree at each stage. Here is what actually happens and where owners typically get the wrong advice.",
     heroSubtitle:
       "The six-stage process, the honest owner mistakes, and what to do 12 months before going to market.",
     faqs: [
@@ -133,7 +133,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
         heading: "What are the stages of selling a business?",
         cover: ["Walk through each stage", "Cross-link to /process"],
         body: [
-          "Selling a UK business worth £5M to £50M is a structured six-stage process: readiness assessment, preparation, the marketed approach, competitive bidding, selection and diligence, and legal documentation and exchange. The stages run in a predictable sequence. The order matters; trying to compress or skip stages is what produces poor outcomes. We walk through this in more depth on [our process page](/process/), but the short version below is what every owner should expect.",
+          "Selling a UK business worth £5M to £100M is a structured six-stage process: readiness assessment, preparation, the marketed approach, competitive bidding, selection and diligence, and legal documentation and exchange. The stages run in a predictable sequence. The order matters; trying to compress or skip stages is what produces poor outcomes. We walk through this in more depth on [our process page](/process/), but the short version below is what every owner should expect.",
           "Stage one is readiness assessment. A clear diagnostic of where the business is against what buyers will actually diligence. Financial reporting hygiene, EBITDA quality, customer concentration, management depth, contract position, IP ownership, tax structure. If the readiness work has not been done already as part of an exit planning engagement, this stage identifies the items that need attention before going to market.",
           "Stage two is preparation. Financial normalisation and EBITDA bridge build-out. Information Memorandum drafting. Buyer mapping across strategic, PE and specialist buyer pools. Data room build. Tax structuring. This stage typically runs six to ten weeks.",
           "Stage three is the marketed approach. Off-market, under NDA. A curated list of 40 to 80 strategic acquirers, PE consolidators and (where relevant) search funds is approached directly with a teaser. Interested buyers are then admitted to the data room and the IM under NDA. This stage runs four to eight weeks. The three buyer types behave differently on price, timeline, deal structure and post-sale involvement; our decision framework compares them: [Search Fund vs Private Equity vs Strategic Buyer](/insights/search-fund-vs-private-equity-vs-strategic/).",
@@ -178,10 +178,10 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     name: "Management buyout adviser (UK)",
     title: "Management Buyout Adviser UK | Mastella Advisory",
     metaDescription:
-      "UK management buyout adviser for owners worth £5M to £50M. Senior-led MBO structuring, debt and equity sourcing, owner-aligned advisory.",
+      "UK management buyout adviser for owners worth £5M to £100M. Senior-led MBO structuring, debt and equity sourcing, owner-aligned advisory.",
     h1: "Management buyout adviser for UK owners",
     intro:
-      "We advise UK owners on management buyouts and management-led transactions. Senior-led structuring, debt and equity sourcing, and negotiation on both sides where required. Focus on the £5M to £50M EV segment.",
+      "We advise UK owners on management buyouts and management-led transactions. Senior-led structuring, debt and equity sourcing, and negotiation on both sides where required. Focus on the £5M to £100M EV segment.",
     heroSubtitle:
       "MBOs, VIMBOs and dual-track processes: structured to protect both seller consideration and management equity.",
     faqs: [
@@ -263,10 +263,10 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     name: "Growth capital adviser (UK)",
     title: "Growth Capital Adviser UK | Mastella Advisory",
     metaDescription:
-      "UK growth capital adviser for SME owners worth £5M to £50M. Senior-led minority and majority growth-capital rounds with strategic and PE investors.",
+      "UK growth capital adviser for SME owners worth £5M to £100M. Senior-led minority and majority growth-capital rounds with strategic and PE investors.",
     h1: "Growth capital adviser for UK SME owners",
     intro:
-      "We advise UK SME owners on growth-capital rounds: minority, majority and pre-exit funding. Senior-led, focused on owners who want capital alongside a partner rather than a full exit. £5M to £50M EV segment.",
+      "We advise UK SME owners on growth-capital rounds: minority, majority and pre-exit funding. Senior-led, focused on owners who want capital alongside a partner rather than a full exit. £5M to £100M EV segment.",
     heroSubtitle:
       "Minority, majority or pre-exit: the right structure depends on your objectives, not the market's defaults.",
     faqs: [
@@ -352,7 +352,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     name: "Company valuation (UK)",
     title: "Company Valuation UK | Mastella Advisory",
     metaDescription:
-      "UK company valuation for SME owners worth £5M to £50M. Indicative and exit-ready valuation work from a senior-led M&A adviser.",
+      "UK company valuation for SME owners worth £5M to £100M. Indicative and exit-ready valuation work from a senior-led M&A adviser.",
     h1: "Company valuation for UK SME owners",
     intro:
       "Most owner-managed UK businesses are worth materially more than their accountant's asset-based valuation. We provide indicative and exit-ready valuation work grounded in current transaction multiples, sector benchmarks and buyer behaviour, not abstract methodology.",
@@ -437,10 +437,10 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
     name: "M&A adviser (UK)",
     title: "M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "UK M&A adviser for SME owners worth £5M to £50M. Senior-led, off-market sell-side, buy-side, MBO and capital advisory. Confidential.",
+      "UK M&A adviser for SME owners worth £5M to £100M. Senior-led, off-market sell-side, buy-side, MBO and capital advisory. Confidential.",
     h1: "M&A adviser for UK SME owners",
     intro:
-      "We are a senior-led M&A adviser for UK owner-managed businesses worth £5M to £50M. Confidential, off-market sell-side, buy-side, MBO and growth-capital work, focused on owners who want senior attention from first call to completion.",
+      "We are a senior-led M&A adviser for UK owner-managed businesses worth £5M to £100M. Confidential, off-market sell-side, buy-side, MBO and growth-capital work, focused on owners who want senior attention from first call to completion.",
     heroSubtitle:
       "Every conversation runs through Leo: the senior-led model traditional firms rebrand but don't actually deliver.",
     faqs: [
@@ -454,7 +454,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
       },
       {
         q: "What size businesses do you work with?",
-        a: "Mastella works with UK businesses worth £5M to £50M in enterprise value. Below £5M we typically refer to a small set of brokers we trust rather than take a mandate we cannot deliver senior-led.",
+        a: "Mastella works with UK businesses worth £5M to £100M in enterprise value. Below £5M we typically refer to a small set of brokers we trust rather than take a mandate we cannot deliver senior-led.",
       },
       {
         q: "How are your fees structured?",
@@ -470,11 +470,11 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
       },
       {
         q: "Who is the best boutique M&A adviser for UK SMEs?",
-        a: "'Best' depends on your sector, deal size and priorities. For UK owner-managed businesses worth £5M to £50M in enterprise value, the useful shortlist is the small group of boutique advisers who genuinely deliver senior-led work throughout the mandate rather than delegating to juniors after the sales meeting. Mastella works in this segment. Other UK boutique M&A advisers active in the lower mid-market include Cavendish, Cortus Advisory, Marktlink UK, Beer & Partners, Clearwater International (lower mid-market team), and the corporate finance teams at BDO, RSM, Grant Thornton and Kroll for the £15M+ end. What matters more than the shortlist is which firm actually knows the current active buyer pool in your specific sub-sector.",
+        a: "'Best' depends on your sector, deal size and priorities. For UK owner-managed businesses worth £5M to £100M in enterprise value, the useful shortlist is the small group of boutique advisers who genuinely deliver senior-led work throughout the mandate rather than delegating to juniors after the sales meeting. Mastella works in this segment. Other UK boutique M&A advisers active in the lower mid-market include Cavendish, Cortus Advisory, Marktlink UK, Beer & Partners, Clearwater International (lower mid-market team), and the corporate finance teams at BDO, RSM, Grant Thornton and Kroll for the £15M+ end. What matters more than the shortlist is which firm actually knows the current active buyer pool in your specific sub-sector.",
       },
       {
         q: "What is a boutique M&A adviser and how are they different from big firms?",
-        a: "A boutique M&A adviser is a specialist independent firm, usually 5 to 50 people, that focuses on M&A advisory in a defined market segment (e.g. UK lower mid-market, or a specific sector). Boutiques compete with the mid-market corporate finance teams at BDO, RSM, Grant Thornton, Kroll and the Big Four on senior attention per deal, sector depth and speed. Larger firms compete on brand, cross-firm reach, and full-service adjacencies (tax, audit, legal). For owner-managed £5M to £50M deals, boutique advisers typically produce a materially different client experience: the person who wins the mandate is the person who runs the mandate.",
+        a: "A boutique M&A adviser is a specialist independent firm, usually 5 to 50 people, that focuses on M&A advisory in a defined market segment (e.g. UK lower mid-market, or a specific sector). Boutiques compete with the mid-market corporate finance teams at BDO, RSM, Grant Thornton, Kroll and the Big Four on senior attention per deal, sector depth and speed. Larger firms compete on brand, cross-firm reach, and full-service adjacencies (tax, audit, legal). For owner-managed £5M to £100M deals, boutique advisers typically produce a materially different client experience: the person who wins the mandate is the person who runs the mandate.",
       },
       {
         q: "How do I choose the best M&A adviser for my UK SME?",
@@ -502,7 +502,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
         heading: "What does Mastella Advisory do?",
         cover: ["Cross-link /services", "Cross-link /process"],
         body: [
-          "Mastella is a senior-led M&A adviser for UK owner-managed businesses worth £5M to £50M in enterprise value. We work on confidential, off-market sell-side mandates, management buyouts, growth-capital rounds, and selective buy-side work for clients running active acquisition programmes. The full service detail is on [the services page](/services/) and the stage-by-stage process on [the process page](/process/).",
+          "Mastella is a senior-led M&A adviser for UK owner-managed businesses worth £5M to £100M in enterprise value. We work on confidential, off-market sell-side mandates, management buyouts, growth-capital rounds, and selective buy-side work for clients running active acquisition programmes. The full service detail is on [the services page](/services/) and the stage-by-stage process on [the process page](/process/).",
           "Valuation and readiness are different questions. A multiple estimates what a business like yours is worth; readiness decides how much of that a buyer pays in cash at completion and how much is deferred, tied to an earn-out or held back against warranties. The measures buyers test, and the thresholds for the core ones, are set out on [how we score exit readiness](/resources/exit-readiness-scoring/), and you can score your own business with the free [Exit Readiness Score](/exit-readiness-score/).",
           "Within sell-side, we handle full sales, majority sales, minority sales, and structured transitions including dual-track processes that combine MBO and trade-sale tracks. Within growth capital, we work on minority rounds with PE and family office investors, majority rounds, and pre-exit funding designed to support a value-creation push before a planned sale.",
           "Within buy-side, we typically work with established acquirers on specific targeted acquisitions rather than open-ended buy-side mandates. We have run buy-side mandates for boards executing buy-and-build strategies in defined sub-sectors.",
@@ -511,9 +511,9 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
       },
       {
         heading: "Who does Mastella Advisory work with?",
-        cover: ["£5M to £50M EV range", "Owner-managed", "Sector coverage"],
+        cover: ["£5M to £100M EV range", "Owner-managed", "Sector coverage"],
         body: [
-          "We work with owner-managed UK businesses worth between £5M and £50M in enterprise value, across six sectors: business services, healthcare services, manufacturing and industrials, logistics and distribution, professional services, and tech-enabled services. See [the sectors hub](/sectors/) for the detailed sub-sector coverage.",
+          "We work with owner-managed UK businesses worth between £5M and £100M in enterprise value, across six sectors: business services, healthcare services, manufacturing and industrials, logistics and distribution, professional services, and tech-enabled services. See [the sectors hub](/sectors/) for the detailed sub-sector coverage.",
           "Our typical client is a founder or partner group 12 to 24 months from a target exit, growth-capital round or capital event. The financials are real, the team is credible, and the business has reached the point where a structured competitive process across the right buyer pool will materially outperform either inbound approaches or a single-buyer negotiation.",
           "We do not work with businesses below £5M EV. At that scale, a quality broker network typically serves owners better than a senior-led firm can. We do not run mandates where the owner is committed to accepting a specific approach already on the table; that is execution support, which fits a different mandate type and a different fee profile.",
           "We do work hard to be straight in the first conversation. Forty-five minutes, no obligation, with an honest view on whether what you want to achieve is realistic and whether Mastella's model fits your situation.",

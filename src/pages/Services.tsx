@@ -109,7 +109,7 @@ export default function Services() {
     <PageLayout hero={<Hero />} heroTone="ink" mainClassName="">
       <SEO
         title="M&A Services for Founder-Led Businesses"
-        description="M&A services for founder-led businesses worth £5M to £50M: sell-side, fundraising, exit readiness and executive search. Confidential and senior-led."
+        description="M&A services for founder-led businesses worth £5M to £100M: sell-side, fundraising, exit readiness and executive search. Confidential and senior-led."
         canonical="https://mastellagroup.com/services/"
       />
       <StructuredData data={[...serviceSchemas, breadcrumb]} />

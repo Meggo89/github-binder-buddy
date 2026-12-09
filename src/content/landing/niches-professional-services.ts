@@ -11,10 +11,10 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "specialist accounting",
     title: "Accountancy Firm M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK accountancy firm worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale process for partner-led practices.",
+      "Selling a UK accountancy firm worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process for partner-led practices.",
     h1: "Selling an accountancy firm in the UK",
     intro:
-      "We advise UK partner-led accountancy firms (including specialist tax, audit, advisory and outsourced finance practices) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK partner-led accountancy firms (including specialist tax, audit, advisory and outsourced finance practices) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "PE-backed accountancy consolidators have re-rated multiples: 6 to 10x EBITDA is now standard for partner-led firms.",
     faqs: [
@@ -47,11 +47,11 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
       {
         heading: "Which specialist accounting firms does Mastella Advisory advise?",
         cover: [
-          "Partner-led accountancy firms £5M to £50M EV",
+          "Partner-led accountancy firms £5M to £100M EV",
           "Specialist tax, audit, advisory, outsourced finance",
         ],
         body: [
-          "You are a partner or equity-holder in a UK accountancy firm worth between £5M and £50M in enterprise value. A full-service firm with a mix of audit, tax, advisory and outsourced finance work. A specialist tax practice (transaction tax, private client, international tax). A specialist audit firm. An outsourced finance / virtual CFO platform. Most likely between two and twelve equity partners, a senior management layer behind that, and 50 to 250 fee earners.",
+          "You are a partner or equity-holder in a UK accountancy firm worth between £5M and £100M in enterprise value. A full-service firm with a mix of audit, tax, advisory and outsourced finance work. A specialist tax practice (transaction tax, private client, international tax). A specialist audit firm. An outsourced finance / virtual CFO platform. Most likely between two and twelve equity partners, a senior management layer behind that, and 50 to 250 fee earners.",
           "The accountancy M&A market in the UK has been one of the most active professional services sub-sectors in recent years. PE-backed consolidators have driven a meaningful re-rating of multiples and have widened the buyer pool well beyond the traditional accountancy-to-accountancy merger. Strategic firms expanding by capability or geography form a second pool. A smaller number of overseas firms entering or expanding in the UK form a third.",
           "We engage 12 to 24 months before a target exit. The longer window matters in accountancy specifically because partnership alignment work (agreeing objectives, vesting, proceeds split, lock-ins and post-sale roles) takes time. Firms that go to market without alignment consistently stall at the negotiation phase.",
           "This is not the right fit if your firm is below £5M EV. It is also not the right fit if the partner group is not yet aligned on whether to run a process at all. In the latter case we are happy to spend an exploratory conversation helping the partner group reach a position rather than taking a mandate that is not ready to deliver against.",
@@ -100,10 +100,10 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "legal",
     title: "Law Firm M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK law firm worth £5M to £50M? Senior-led M&A advisory. Confidential merger and sale processes for partner-led practices.",
+      "Selling a UK law firm worth £5M to £100M? Senior-led M&A advisory. Confidential merger and sale processes for partner-led practices.",
     h1: "Selling a law firm in the UK",
     intro:
-      "We advise UK partner-led law firms on confidential sales, mergers and capital transactions (including ABS structures). Senior-led in the £5M to £50M EV segment.",
+      "We advise UK partner-led law firms on confidential sales, mergers and capital transactions (including ABS structures). Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "ABS-permitted PE consolidators, larger strategic firms, overseas entrants: three distinct buyer pools per practice area.",
     faqs: [
@@ -135,9 +135,9 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which law firms does Mastella Advisory advise?",
-        cover: ["Partner-led UK law firms £5M to £50M EV"],
+        cover: ["Partner-led UK law firms £5M to £100M EV"],
         body: [
-          "You are a partner or equity-holder in a UK law firm worth between £5M and £50M in enterprise value. A specialist commercial firm. A regional full-service firm with strong corporate, property and private client practices. A specialist litigation, insurance or financial regulation practice. A volume firm in conveyancing, personal injury or family. Most likely an LLP partnership structure with three to twenty equity partners.",
+          "You are a partner or equity-holder in a UK law firm worth between £5M and £100M in enterprise value. A specialist commercial firm. A regional full-service firm with strong corporate, property and private client practices. A specialist litigation, insurance or financial regulation practice. A volume firm in conveyancing, personal injury or family. Most likely an LLP partnership structure with three to twenty equity partners.",
           "The buyer pool has materially widened over the last decade with the growth of ABS-permitted ownership. PE-backed consolidators (ABS structures) have been very active in volume segments (conveyancing, PI, will-writing, claims handling) and increasingly active in specialist commercial. Larger strategic firms expanding by capability or geography form a second pool. ABS-vehicle acquirers (insurer-backed, IPO platforms) form a third. A smaller number of overseas firms entering or expanding in the UK form a fourth.",
           "We engage 12 to 24 months before a target exit. The longer window matters in legal specifically because partnership alignment and SRA-related steps take time. Firms that go to market without alignment on equity, lock-ins and proceeds split routinely stall at negotiation.",
           "This is not the right fit if your firm is below £5M EV, or if the partnership has not aligned on whether to run a process at all. In the latter case we will spend an exploratory conversation with the partner group helping you reach a position rather than taking a mandate that is not yet ready.",
@@ -183,10 +183,10 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "consulting",
     title: "Consulting Firm M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK consulting firm worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale for specialist consulting practice owners.",
+      "Selling a UK consulting firm worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for specialist consulting practice owners.",
     h1: "Selling a consulting firm in the UK",
     intro:
-      "We advise UK owners of specialist consulting firms (strategy, management, technology, specialist sector) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of specialist consulting firms (strategy, management, technology, specialist sector) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Retainer revenue and defensible methodology drive multiples: 5 to 9x EBITDA with premium at the top end.",
     faqs: [
@@ -218,9 +218,9 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which consulting firms does Mastella Advisory advise?",
-        cover: ["Specialist consulting firm owners £5M to £50M EV"],
+        cover: ["Specialist consulting firm owners £5M to £100M EV"],
         body: [
-          "You own a UK consulting firm worth between £5M and £50M in enterprise value. A specialist strategy or management consulting practice. A technology consulting firm with deep methodology. A specialist sector consulting business (financial services, healthcare, public sector, energy). A specialist functional consulting firm (digital, transformation, operations, change). Most likely a mix of project revenue and retainer / programmatic revenue with a recognised client book.",
+          "You own a UK consulting firm worth between £5M and £100M in enterprise value. A specialist strategy or management consulting practice. A technology consulting firm with deep methodology. A specialist sector consulting business (financial services, healthcare, public sector, energy). A specialist functional consulting firm (digital, transformation, operations, change). Most likely a mix of project revenue and retainer / programmatic revenue with a recognised client book.",
           "The buyer pool sits across larger strategic consulting groups acquiring for capability or sector depth, PE consolidators in defined consulting niches, technology services groups acquiring tech-adjacent consulting capability, and overseas firms expanding UK footprint. Specialist niches (financial regulation, specialist technology, deep sector expertise) attract premium pricing and a wider buyer pool than generalist consulting at the same revenue.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in consulting (surfacing retainer / recurring revenue cleanly, addressing top-consultant retention, documenting IP and methodology, and demonstrating sustainable margin through the cycle) takes time.",
           "This is not the right fit if your firm is below £5M EV, or if more than 40% of revenue depends on one or two senior consultants without engaged lock-in arrangements. In the latter case the readiness phase is the place to start.",
@@ -267,10 +267,10 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "surveying and property advisory",
     title: "Surveying & Property Firm M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK surveying or property advisory firm worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale for partner-led practices.",
+      "Selling a UK surveying or property advisory firm worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for partner-led practices.",
     h1: "Selling a surveying or property advisory firm in the UK",
     intro:
-      "We advise UK partner-led surveying and property advisory firms, residential and commercial, on confidential sales and mergers. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK partner-led surveying and property advisory firms, residential and commercial, on confidential sales and mergers. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Panel positions, framework agreements and institutional-client tenure, the differentiators that command premium.",
     faqs: [
@@ -302,9 +302,9 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which surveying and property advisory firms does Mastella Advisory advise?",
-        cover: ["Surveying and property advisory firms £5M to £50M EV"],
+        cover: ["Surveying and property advisory firms £5M to £100M EV"],
         body: [
-          "You are a partner or equity-holder in a UK surveying and property advisory firm worth between £5M and £50M in enterprise value. A commercial property advisory firm with valuation, transaction and management capability. A specialist building surveying or project monitoring practice. A planning or development advisory firm. A residential surveying business at scale. Most likely a partnership or LLP structure with two to twelve equity partners and a recognised client book.",
+          "You are a partner or equity-holder in a UK surveying and property advisory firm worth between £5M and £100M in enterprise value. A commercial property advisory firm with valuation, transaction and management capability. A specialist building surveying or project monitoring practice. A planning or development advisory firm. A residential surveying business at scale. Most likely a partnership or LLP structure with two to twelve equity partners and a recognised client book.",
           "The buyer pool sits across larger international property advisory groups acquiring for capability or geographic fill-in, PE consolidators in defined specialist niches (commercial valuation, building surveying, planning), and trade buyers in adjacent professional services. Specialist niches command premium multiples and access wider buyer pools than generalist surveying at the same revenue.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in surveying (strengthening recurring advisory revenue, addressing surveyor retention, documenting client retention and concentration, and aligning the partner group) takes time.",
           "This is not the right fit if your firm is below £5M EV. It is also not the right fit if the partner group has not aligned on whether to run a process at all; we will spend an exploratory conversation helping you reach a position before taking a mandate.",
@@ -347,10 +347,10 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "insolvency and restructuring",
     title: "Insolvency & Restructuring M&A Adviser | Mastella Advisory",
     metaDescription:
-      "Selling a UK insolvency or restructuring practice worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale process.",
+      "Selling a UK insolvency or restructuring practice worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process.",
     h1: "Selling an insolvency or restructuring practice in the UK",
     intro:
-      "We advise UK owners of insolvency and restructuring practices on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of insolvency and restructuring practices on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "PE consolidators have emerged in insolvency over the last 24 months: buyer pool composition has changed materially.",
     faqs: [
@@ -382,9 +382,9 @@ export const PROFESSIONAL_SERVICES_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which insolvency and restructuring practices does Mastella Advisory advise?",
-        cover: ["Insolvency and restructuring practices £5M to £50M EV"],
+        cover: ["Insolvency and restructuring practices £5M to £100M EV"],
         body: [
-          "You are an owner or equity-holder in a UK insolvency and restructuring practice worth between £5M and £50M in enterprise value. A specialist corporate insolvency firm. A combined restructuring and turnaround advisory practice. A personal insolvency specialist. A practice combining insolvency with broader advisory and forensic accounting capability. Most likely two to twelve insolvency practitioners (IPs) holding licences, supported by a wider professional team.",
+          "You are an owner or equity-holder in a UK insolvency and restructuring practice worth between £5M and £100M in enterprise value. A specialist corporate insolvency firm. A combined restructuring and turnaround advisory practice. A personal insolvency specialist. A practice combining insolvency with broader advisory and forensic accounting capability. Most likely two to twelve insolvency practitioners (IPs) holding licences, supported by a wider professional team.",
           "The buyer pool sits across PE consolidators (increasingly active in this segment as the sector has consolidated), larger strategic insolvency groups acquiring for capability or geographic fill-in, and accountancy firms expanding into restructuring. The market has tightened and the buyer pool has become more sophisticated.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in insolvency (addressing IP and senior team retention, diversifying the referral book, documenting case pipeline cleanly, and demonstrating sustainable margin through the cycle) takes time.",
           "This is not the right fit if your practice is below £5M EV, or if more than 50% of referrals come from one or two sources without engaged retention arrangements. In the latter case the readiness phase is the place to start.",

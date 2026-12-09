@@ -11,7 +11,7 @@ export const SITE = {
   domain: 'https://mastellagroup.com',
   defaultTitle: 'Off-market M&A for founder-led businesses | Mastella Advisory',
   defaultDescription:
-    "Off-market M&A for founder-led businesses worth £5M to £50M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness.",
+    "Off-market M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness.",
   defaultOgImage: 'https://mastellagroup.com/og-image.png?v=3',
   locale: 'en_GB',
   lastmod: '2026-09-29',
@@ -35,15 +35,15 @@ export const ROUTES: RouteMeta[] = [
     path: '/',
     title: 'Off-market M&A for founder-led companies',
     description:
-      "Off-market M&A for founder-led businesses worth £5M to £50M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness.",
+      "Off-market M&A for founder-led businesses worth £5M to £100M. We find buyers other advisers don't reach. Confidential sell-side, fundraising and exit readiness.",
     priority: 1.0,
     changefreq: 'weekly',
   },
   {
     path: '/about',
-    title: 'About Mastella Advisory | Founder-Led M&A, £5M to £50M',
+    title: 'About Mastella Advisory | Founder-Led M&A, £5M to £100M',
     description:
-      'Off-market M&A advisory for founder-led businesses worth £5M to £50M. Confidential sell-side, fundraising and exit readiness, led by senior advisers.',
+      'Off-market M&A advisory for founder-led businesses worth £5M to £100M. Confidential sell-side, fundraising and exit readiness, led by senior advisers.',
     priority: 0.8,
     changefreq: 'monthly',
   },
@@ -51,7 +51,7 @@ export const ROUTES: RouteMeta[] = [
     path: '/services',
     title: 'M&A Services for Founder-Led Businesses',
     description:
-      'M&A services for founder-led businesses worth £5M to £50M: sell-side, fundraising, exit readiness and executive search. Confidential and senior-led.',
+      'M&A services for founder-led businesses worth £5M to £100M: sell-side, fundraising, exit readiness and executive search. Confidential and senior-led.',
     priority: 0.8,
     changefreq: 'monthly',
   },
@@ -59,7 +59,7 @@ export const ROUTES: RouteMeta[] = [
     path: '/process',
     title: 'How We Source Buyers',
     description:
-      "How we source buyers other advisers don't reach. Six-stage senior-led M&A process for founder-led businesses worth £5M to £50M in the UK and internationally.",
+      "How we source buyers other advisers don't reach. Six-stage senior-led M&A process for founder-led businesses worth £5M to £100M in the UK and internationally.",
     priority: 0.8,
     changefreq: 'monthly',
   },

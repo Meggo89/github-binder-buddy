@@ -16,10 +16,10 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "specialist manufacturing",
     title: "Specialist Manufacturing M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK specialist manufacturing business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential process for owner-managed manufacturers.",
+      "Selling a UK specialist manufacturing business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed manufacturers.",
     h1: "Selling a specialist manufacturing business in the UK",
     intro:
-      "We advise UK owners of specialist manufacturing businesses on confidential sales. Senior-led, off-market, in the £5M to £50M EV segment.",
+      "We advise UK owners of specialist manufacturing businesses on confidential sales. Senior-led, off-market, in the £5M to £100M EV segment.",
     heroSubtitle:
       "German, US and Japanese strategic acquirers frequently pay premium for UK specialist manufacturing with defensible IP.",
     faqs: [
@@ -51,9 +51,9 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which specialist manufacturing businesses does Mastella Advisory advise?",
-        cover: ["UK specialist manufacturers £5M to £50M EV"],
+        cover: ["UK specialist manufacturers £5M to £100M EV"],
         body: [
-          "You own a UK specialist manufacturing business worth between £5M and £50M in enterprise value. A precision engineering manufacturer serving aerospace, defence, medical or automotive. A specialist plastics, electronics or metals manufacturer with defensible technical capability. A bespoke industrial equipment maker. An export-led manufacturer with a recognised UK origin advantage in the customer base.",
+          "You own a UK specialist manufacturing business worth between £5M and £100M in enterprise value. A precision engineering manufacturer serving aerospace, defence, medical or automotive. A specialist plastics, electronics or metals manufacturer with defensible technical capability. A bespoke industrial equipment maker. An export-led manufacturer with a recognised UK origin advantage in the customer base.",
           "The buyer pool for UK specialist manufacturing is international and well-funded. German, US and Japanese strategic acquirers are frequent buyers of UK specialist manufacturing businesses with differentiated technical capability. PE consolidators executing buy-and-build across defined manufacturing niches form a deep secondary pool. Direct PE houses look for platform investments at the upper end of our EV segment.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in specialist manufacturing (documenting IP cleanly, building a defensible capex normalisation, addressing customer concentration with proper relationship depth documentation, and presenting export revenue and structural margin clearly) takes time to do credibly.",
           "This is not the right fit if your business is below £5M EV, or if your reported EBITDA depends on capex deferrals that will not survive operational diligence. In both cases the readiness phase is the place to start, with a clean three-year capex bridge as a non-negotiable.",
@@ -102,10 +102,10 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "plant hire and equipment rental",
     title: "Plant & Equipment Hire M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK plant hire or equipment rental business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential process.",
+      "Selling a UK plant hire or equipment rental business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process.",
     h1: "Selling a plant hire or equipment rental business in the UK",
     intro:
-      "We advise UK owners of plant hire and equipment rental businesses on confidential sales. Senior-led, off-market, focused on the £5M to £50M EV segment.",
+      "We advise UK owners of plant hire and equipment rental businesses on confidential sales. Senior-led, off-market, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "Fleet age, utilisation and freehold-yard strategy: OpCo/PropCo separation is worth exploring for freehold-heavy portfolios.",
     faqs: [
@@ -137,9 +137,9 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which plant hire and equipment rental businesses does Mastella Advisory advise?",
-        cover: ["Plant hire and equipment rental owners £5M to £50M EV"],
+        cover: ["Plant hire and equipment rental owners £5M to £100M EV"],
         body: [
-          "You own a UK plant hire or equipment rental business worth between £5M and £50M in enterprise value. A general plant hire platform serving construction. A specialist equipment rental business (access, lifting, temporary power, climate, tooling, scaffolding, traffic management). A specialist heavy-equipment rental business serving infrastructure or oil and gas. Most likely combined with a yard footprint, owned or leased, that has value of its own.",
+          "You own a UK plant hire or equipment rental business worth between £5M and £100M in enterprise value. A general plant hire platform serving construction. A specialist equipment rental business (access, lifting, temporary power, climate, tooling, scaffolding, traffic management). A specialist heavy-equipment rental business serving infrastructure or oil and gas. Most likely combined with a yard footprint, owned or leased, that has value of its own.",
           "The buyer pool is segmented. Larger UK strategic plant hire groups acquire across plant categories and geographies. European strategic groups acquire UK specialist platforms for fill-in or capability. PE consolidators execute buy-and-build in defined specialist segments. Infrastructure-style investors target the asset-heavy long-life fleet platforms for predictable yield. Each pool values different things.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in plant hire (building a clean capex normalisation, addressing fleet age profile and replacement schedule, documenting utilisation by asset class, and (for freehold-heavy businesses) deciding the property strategy) takes time to do properly.",
           "This is not the right fit if your business is below £5M EV, or if your reported EBITDA materially depends on capex deferrals. We will be straight about both. It is also not the right fit if you are committed to a specific approach already on the table.",
@@ -198,10 +198,10 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "engineering services",
     title: "Engineering Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK engineering services business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential process for owner-managed engineering firms.",
+      "Selling a UK engineering services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed engineering firms.",
     h1: "Selling an engineering services business in the UK",
     intro:
-      "We advise UK owners of engineering services businesses (mechanical, electrical, controls, process) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of engineering services businesses (mechanical, electrical, controls, process) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Service and maintenance revenue trades at a meaningful premium to project revenue, often underplayed in early process design.",
     faqs: [
@@ -234,11 +234,11 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
       {
         heading: "Which engineering services businesses does Mastella Advisory advise?",
         cover: [
-          "Engineering services owners £5M to £50M EV",
+          "Engineering services owners £5M to £100M EV",
           "Mechanical, electrical, controls, process",
         ],
         body: [
-          "You own a UK engineering services business worth between £5M and £50M in enterprise value. A mechanical and electrical (M&E) contractor with a strong technical reputation. A building services engineering firm. A specialist controls and instrumentation business. A process engineering specialist serving food, pharma or industrial clients. Most likely a mix of project revenue (design and build) and recurring service / maintenance income.",
+          "You own a UK engineering services business worth between £5M and £100M in enterprise value. A mechanical and electrical (M&E) contractor with a strong technical reputation. A building services engineering firm. A specialist controls and instrumentation business. A process engineering specialist serving food, pharma or industrial clients. Most likely a mix of project revenue (design and build) and recurring service / maintenance income.",
           "The buyer pool sits across larger strategic engineering groups acquiring for capability or geographic fill-in, PE consolidators executing buy-and-build in M&E and building services, and trade buyers in adjacent specialisms (FM groups expanding technical capability, larger engineering platforms adding sub-sector depth). Specialist process engineering attracts a separate, more international buyer pool again.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in engineering services (surfacing the recurring service component cleanly, addressing engineer retention and senior team depth, documenting blue-chip client relationships, and cleaning up WIP) takes time.",
           "This is not the right fit if your business is below £5M EV, or if more than 60% of revenue depends on one major contract without long forward visibility. In the latter case the readiness phase is the place to start, before any process. It is also not the right fit if you have already decided to accept a specific buyer's approach.",
@@ -281,10 +281,10 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "process engineering",
     title: "Process Engineering M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK process engineering business worth £5M to £50M? Senior-led M&A advisory for specialist process engineering owners.",
+      "Selling a UK process engineering business worth £5M to £100M? Senior-led M&A advisory for specialist process engineering owners.",
     h1: "Selling a process engineering business in the UK",
     intro:
-      "We advise UK owners of specialist process engineering businesses (design, build, commissioning, automation) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of specialist process engineering businesses (design, build, commissioning, automation) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Pharma, food processing and hydrogen exposure command materially stronger multiples than legacy industrial exposure.",
     faqs: [
@@ -316,9 +316,9 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which process engineering businesses does Mastella Advisory advise?",
-        cover: ["Process engineering owners £5M to £50M EV"],
+        cover: ["Process engineering owners £5M to £100M EV"],
         body: [
-          "You own a UK process engineering business worth between £5M and £50M in enterprise value. A specialist process design, build and commissioning business serving food and beverage processors. A pharma process engineering specialist. A hydrogen, carbon capture or energy-transition specialist. A semiconductor or specialist materials process engineering firm. Most likely a mix of long-cycle project revenue, ongoing service and maintenance income, and a backlog of contracted work that took years to build.",
+          "You own a UK process engineering business worth between £5M and £100M in enterprise value. A specialist process design, build and commissioning business serving food and beverage processors. A pharma process engineering specialist. A hydrogen, carbon capture or energy-transition specialist. A semiconductor or specialist materials process engineering firm. Most likely a mix of long-cycle project revenue, ongoing service and maintenance income, and a backlog of contracted work that took years to build.",
           "The buyer pool is more international than for general engineering services. Strategic UK and overseas engineering groups acquire process engineering businesses for end-market exposure or technical capability. PE consolidators execute buy-and-build in defined process engineering segments. Trade buyers in food, pharma, and energy-transition end-markets buy capability that strengthens their own delivery position. End-market exposure shapes the buyer composition significantly.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in process engineering (documenting IP and design ownership cleanly, surfacing end-market exposure trajectory, presenting the project backlog and conversion history transparently, and addressing senior engineering retention) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if the project pipeline lacks contracted forward visibility: buyers want to see backlog, not just historic revenue. In that case the readiness phase is the place to start.",
@@ -360,10 +360,10 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     nameLower: "industrial coatings and surface treatment",
     title: "Industrial Coatings M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK industrial coatings or surface treatment business worth £5M to £50M? Senior-led M&A advisory. Confidential off-market process.",
+      "Selling a UK industrial coatings or surface treatment business worth £5M to £100M? Senior-led M&A advisory. Confidential off-market process.",
     h1: "Selling an industrial coatings or surface treatment business in the UK",
     intro:
-      "We advise UK owners of industrial coatings, surface treatment and specialist finishing businesses on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of industrial coatings, surface treatment and specialist finishing businesses on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "NADCAP and aerospace accreditations are the barriers to entry that command a meaningful multiple premium.",
     faqs: [
@@ -395,9 +395,9 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which industrial coatings and surface treatment businesses does Mastella Advisory advise?",
-        cover: ["Industrial coatings and surface treatment owners £5M to £50M EV"],
+        cover: ["Industrial coatings and surface treatment owners £5M to £100M EV"],
         body: [
-          "You own a UK industrial coatings, surface treatment or specialist finishing business worth between £5M and £50M in enterprise value. A specialist coatings business serving aerospace, defence or rail. A surface treatment platform with sector accreditations. A specialist powder coater or industrial painter. An anodising, electroplating or chemical conversion specialist. Most likely operating from owned freehold land with environmental controls that took years to put in place.",
+          "You own a UK industrial coatings, surface treatment or specialist finishing business worth between £5M and £100M in enterprise value. A specialist coatings business serving aerospace, defence or rail. A surface treatment platform with sector accreditations. A specialist powder coater or industrial painter. An anodising, electroplating or chemical conversion specialist. Most likely operating from owned freehold land with environmental controls that took years to put in place.",
           "The buyer pool is more international than the sector's UK-centric customer base suggests. Larger UK and European coatings groups acquire for capability or geographic fill-in. PE consolidators execute buy-and-build in defined coatings and treatment niches. Trade buyers in adjacent technical service sectors look for capability that strengthens their delivery to shared customers. Specialist aerospace-accredited businesses attract a deeper international buyer pool again.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in industrial coatings (documenting accreditation history cleanly, addressing environmental compliance positions, surfacing the customer concentration story properly, and (for freehold-heavy sites) deciding the property strategy) takes time.",
           "This is not the right fit if your business is below £5M EV, or if environmental compliance positions are unresolved at a material site. In both cases the readiness phase is the place to start. Equally if you have decided to accept a specific approach already, that is a different mandate.",

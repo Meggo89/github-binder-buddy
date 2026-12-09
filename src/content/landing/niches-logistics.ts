@@ -8,7 +8,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "container leasing",
     title: "Container Leasing M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK container leasing platform worth £5M to £50M? Senior-led, off-market M&A advisory. We have recently completed a container leasing exit.",
+      "Selling a UK container leasing platform worth £5M to £100M? Senior-led, off-market M&A advisory. We have recently completed a container leasing exit.",
     h1: "Selling a container leasing platform in the UK",
     intro:
       "We advise UK owners of container leasing platforms on confidential sales. Senior-led, off-market, and we have recently completed a container leasing exit, so the buyer landscape is fresh.",
@@ -43,9 +43,9 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which container leasing businesses does Mastella Advisory advise?",
-        cover: ["UK container leasing owners £5M to £50M EV"],
+        cover: ["UK container leasing owners £5M to £100M EV"],
         body: [
-          "You own a UK container leasing platform worth between £5M and £50M in enterprise value. A specialist container leasing operator (dry van, refrigerated, specialist tank or ISO container). A combined leasing and modification platform. A leasing operation built within or alongside a logistics or refrigerated transport business. Most likely a fleet of contracted-out units across a recognisable customer base, with a mix of long-lease and short-cycle revenue.",
+          "You own a UK container leasing platform worth between £5M and £100M in enterprise value. A specialist container leasing operator (dry van, refrigerated, specialist tank or ISO container). A combined leasing and modification platform. A leasing operation built within or alongside a logistics or refrigerated transport business. Most likely a fleet of contracted-out units across a recognisable customer base, with a mix of long-lease and short-cycle revenue.",
           "The buyer pool is international and well-funded. Larger international container leasing groups acquire platforms for capability or geographic fill-in. Refrigerated logistics groups acquire container leasing capability to integrate it operationally with their fleet and cold-chain network. Infrastructure-style investors target long-tenor leasing income as predictable yield. We have recently completed a container leasing exit ourselves, so the buyer landscape is fresh and the diligence experience is live. See [our work](/case-studies/).",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in container leasing (strengthening the contracted lease tail position, addressing fleet age and replacement capex normalisation, and (where the operation sits within a broader logistics business) deciding whether to sell as an integrated platform or separately) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if your fleet is heavily aged with deferred capex that will not survive operational diligence; that position is better addressed in the readiness phase, before any process.",
@@ -93,7 +93,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "cold-chain logistics",
     title: "Cold-Chain Logistics M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK cold-chain logistics business worth £5M to £50M? Senior-led, off-market M&A advisory. We have recently completed a cold-chain exit.",
+      "Selling a UK cold-chain logistics business worth £5M to £100M? Senior-led, off-market M&A advisory. We have recently completed a cold-chain exit.",
     h1: "Selling a cold-chain logistics business in the UK",
     intro:
       "We advise UK owners of cold-chain logistics businesses on confidential sales. Senior-led, off-market, and we have recently completed a cold-chain logistics exit, so the buyer landscape is fresh.",
@@ -128,9 +128,9 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which cold-chain logistics businesses does Mastella Advisory advise?",
-        cover: ["Cold-chain logistics owners £5M to £50M EV"],
+        cover: ["Cold-chain logistics owners £5M to £100M EV"],
         body: [
-          "You own a UK cold-chain logistics business worth between £5M and £50M in enterprise value. A specialist refrigerated transport operator. An integrated cold storage and distribution platform. A multi-temperature 3PL serving food, pharma, or specialist sectors. A specialist cold-chain operator with refrigerated container capability. Most likely a mix of contract logistics revenue, cold storage income, and (in some cases) value-add services like packing, labelling or order assembly.",
+          "You own a UK cold-chain logistics business worth between £5M and £100M in enterprise value. A specialist refrigerated transport operator. An integrated cold storage and distribution platform. A multi-temperature 3PL serving food, pharma, or specialist sectors. A specialist cold-chain operator with refrigerated container capability. Most likely a mix of contract logistics revenue, cold storage income, and (in some cases) value-add services like packing, labelling or order assembly.",
           "The buyer pool is international and well-funded. Larger UK and European cold-chain platforms acquire for capability or geographic fill-in. PE-backed consolidators execute buy-and-build in defined cold-chain niches. Infrastructure-style investors target long-tenor cold storage income as predictable yield. Overseas strategics (particularly Dutch, German, French and US) acquire UK cold-chain platforms for UK and European footprint. We have recently completed a cold-chain logistics exit ourselves, so the live buyer landscape is fresh. See [our work](/case-studies/).",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in cold-chain (strengthening accreditation hygiene, addressing fleet age and capex normalisation, documenting customer contract tail and integration depth, and (for freehold-heavy cold storage assets) deciding the property strategy) takes time.",
           "This is not the right fit if your business is below £5M EV, or if accreditation positions are in active remediation. In both cases the readiness phase is the place to start. Equally if you have decided to accept a specific approach, that is a different mandate.",
@@ -182,10 +182,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "3PL",
     title: "3PL M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK third-party logistics (3PL) business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential process.",
+      "Selling a UK third-party logistics (3PL) business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process.",
     h1: "Selling a third-party logistics (3PL) business in the UK",
     intro:
-      "We advise UK owners of third-party logistics businesses (contract logistics, e-commerce fulfilment, value-add 3PL) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of third-party logistics businesses (contract logistics, e-commerce fulfilment, value-add 3PL) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Wincanton/GXO, Culina, DHL Supply Chain, and PE consolidators (Endless, LDC, HgCapital), the active UK 3PL acquirer pool.",
     faqs: [
@@ -215,7 +215,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
       },
       {
         q: "Are you a 3PL consultancy firm?",
-        a: "No. We are an M&A adviser for owners of UK third-party logistics businesses worth £5M to £50M in enterprise value. If you are looking for a 3PL strategy consultant to help you design your operations, choose a WMS or optimise your network, that is a different type of firm: well-known 3PL consultants in the UK space include Gideon Hillman Consulting, Establish, Davies & Robson, and the logistics practices of larger consulting groups. Mastella advises 3PL owners on selling the business, raising growth capital, or acquiring competitors. Where an owner needs both, we regularly refer to specialist 3PL operational consultants and coordinate alongside their work.",
+        a: "No. We are an M&A adviser for owners of UK third-party logistics businesses worth £5M to £100M in enterprise value. If you are looking for a 3PL strategy consultant to help you design your operations, choose a WMS or optimise your network, that is a different type of firm: well-known 3PL consultants in the UK space include Gideon Hillman Consulting, Establish, Davies & Robson, and the logistics practices of larger consulting groups. Mastella advises 3PL owners on selling the business, raising growth capital, or acquiring competitors. Where an owner needs both, we regularly refer to specialist 3PL operational consultants and coordinate alongside their work.",
       },
       {
         q: "Which 3PL strategy consultants do you recommend for operational work?",
@@ -223,7 +223,7 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
       },
       {
         q: "Which 3PL M&A advisers work with UK lower mid-market owners?",
-        a: "The UK lower mid-market 3PL M&A landscape includes several specialist advisers alongside the sector teams of larger corporate finance firms. Mastella works in this segment specifically: £5M to £50M enterprise value, owner-led businesses, off-market process with senior-led delivery. Other advisers active in adjacent segments include the logistics teams at BDO, RSM, PKF Smith Cooper, Cavendish, Cortus Advisory and various specialist boutiques. What matters more than the shortlist is whether the adviser actually knows the current active buyer pool in your specific 3PL sub-segment (contract logistics, e-commerce fulfilment, cold-chain, freight) and can produce named buyer engagement, not just outreach volume.",
+        a: "The UK lower mid-market 3PL M&A landscape includes several specialist advisers alongside the sector teams of larger corporate finance firms. Mastella works in this segment specifically: £5M to £100M enterprise value, owner-led businesses, off-market process with senior-led delivery. Other advisers active in adjacent segments include the logistics teams at BDO, RSM, PKF Smith Cooper, Cavendish, Cortus Advisory and various specialist boutiques. What matters more than the shortlist is whether the adviser actually knows the current active buyer pool in your specific 3PL sub-segment (contract logistics, e-commerce fulfilment, cold-chain, freight) and can produce named buyer engagement, not just outreach volume.",
       },
       {
         q: "Who are the active UK 3PL consolidators right now?",
@@ -245,9 +245,9 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which 3PL businesses does Mastella Advisory advise?",
-        cover: ["3PL owners £5M to £50M EV"],
+        cover: ["3PL owners £5M to £100M EV"],
         body: [
-          "You own a UK third-party logistics business worth between £5M and £50M in enterprise value. A specialist contract logistics operator serving food, pharma, retail or industrial clients. An e-commerce fulfilment platform with multi-client capability. A value-add 3PL providing packing, labelling, kitting, returns processing or specialist storage. Most likely a mix of dedicated contract logistics revenue and multi-client shared services.",
+          "You own a UK third-party logistics business worth between £5M and £100M in enterprise value. A specialist contract logistics operator serving food, pharma, retail or industrial clients. An e-commerce fulfilment platform with multi-client capability. A value-add 3PL providing packing, labelling, kitting, returns processing or specialist storage. Most likely a mix of dedicated contract logistics revenue and multi-client shared services.",
           "The buyer pool is concentrated and active. Larger UK and European strategic 3PL groups acquire for capability or geographic fill-in. PE-backed 3PL consolidators have been particularly active in the lower mid-market over the last three years. Infrastructure-style investors target long-tenor contracted logistics income.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in 3PL (addressing anchor customer contract tail, surfacing technology and integration depth, documenting margin per contract, and addressing warehouse lease positions) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if more than 50% of revenue depends on one customer with a rolling 12-month contract; that is a real diligence flag and is better addressed in the readiness phase.",
@@ -312,10 +312,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "freight forwarding",
     title: "Freight Forwarding M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK freight forwarding business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale process for owner-managed forwarders.",
+      "Selling a UK freight forwarding business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process for owner-managed forwarders.",
     h1: "Selling a freight forwarding business in the UK",
     intro:
-      "We advise UK owners of freight forwarding businesses (ocean, air, road, customs brokerage) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of freight forwarding businesses (ocean, air, road, customs brokerage) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Post-Brexit UK customs brokerage capability is a meaningful value driver in freight forwarder sales.",
     faqs: [
@@ -348,11 +348,11 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
       {
         heading: "Which freight forwarding businesses does Mastella Advisory advise?",
         cover: [
-          "Freight forwarding owners £5M to £50M EV",
+          "Freight forwarding owners £5M to £100M EV",
           "Ocean, air, road, customs",
         ],
         body: [
-          "You own a UK freight forwarding business worth between £5M and £50M in enterprise value. An ocean and air freight specialist serving mid-market UK importers and exporters. A road freight forwarder with European reach. A specialist forwarder in a defined commodity or sector (project cargo, hazardous, perishable, specialist industrial). A combined forwarding and customs brokerage business benefiting from post-Brexit volume.",
+          "You own a UK freight forwarding business worth between £5M and £100M in enterprise value. An ocean and air freight specialist serving mid-market UK importers and exporters. A road freight forwarder with European reach. A specialist forwarder in a defined commodity or sector (project cargo, hazardous, perishable, specialist industrial). A combined forwarding and customs brokerage business benefiting from post-Brexit volume.",
           "The buyer pool is unusually international for the UK lower mid-market. US, European, Middle Eastern and Asian strategic forwarding groups acquire UK forwarders for UK footprint, sub-sector capability or specific lane strength. PE consolidators in forwarding are active across the UK and European markets. Trade buyers in adjacent logistics (3PL, specialist transport) acquire forwarding capability to extend their delivery model.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in forwarding (strengthening GP per shipment discipline, addressing customer concentration with relationship depth documentation, surfacing customs brokerage capability properly, and documenting senior consultant retention) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if GP per shipment has been declining despite revenue growth; that needs to be addressed in the readiness phase before any process.",
@@ -395,10 +395,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "last-mile delivery",
     title: "Last-Mile Delivery M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK last-mile delivery business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale process for owner-managed operators.",
+      "Selling a UK last-mile delivery business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process for owner-managed operators.",
     h1: "Selling a last-mile delivery business in the UK",
     intro:
-      "We advise UK owners of last-mile delivery businesses (e-commerce fulfilment, same-day, specialist final-mile) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of last-mile delivery businesses (e-commerce fulfilment, same-day, specialist final-mile) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Courier employment model, tech stack and route economics, the three items that move last-mile outcomes.",
     faqs: [
@@ -430,9 +430,9 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which last-mile delivery businesses does Mastella Advisory advise?",
-        cover: ["Last-mile delivery owners £5M to £50M EV"],
+        cover: ["Last-mile delivery owners £5M to £100M EV"],
         body: [
-          "You own a UK last-mile delivery business worth between £5M and £50M in enterprise value. An e-commerce fulfilment platform with last-mile capability. A same-day or premium courier business. A specialist final-mile operator (white-glove, two-person, premium goods, healthcare-related). A regional or national last-mile network serving multiple shippers.",
+          "You own a UK last-mile delivery business worth between £5M and £100M in enterprise value. An e-commerce fulfilment platform with last-mile capability. A same-day or premium courier business. A specialist final-mile operator (white-glove, two-person, premium goods, healthcare-related). A regional or national last-mile network serving multiple shippers.",
           "The buyer pool is concentrated. Larger UK and European logistics groups acquire for last-mile capability or geographic coverage. PE consolidators in last-mile and e-commerce fulfilment are active. A small number of overseas strategics, particularly US and European, acquire UK platforms for UK market entry. Specialist final-mile operators (white-glove, healthcare) attract additional sub-segment buyer pools.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in last-mile (addressing the courier employment model honestly, documenting customer integration depth, strengthening the technology layer, and surfacing route economics cleanly) takes time. Employment-model exposure in particular is fixable but only with proper preparation.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if the courier employment model has unresolved exposure (IR35, employment tribunal, worker-status); that is fixable but needs to be addressed in the readiness phase, not during diligence.",
@@ -478,10 +478,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "warehousing and distribution",
     title: "Warehousing & Distribution M&A Adviser | Mastella Advisory",
     metaDescription:
-      "Selling a UK warehousing or distribution business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed operators.",
+      "Selling a UK warehousing or distribution business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed operators.",
     h1: "Selling a warehousing or distribution business in the UK",
     intro:
-      "We advise UK owners of warehousing and distribution businesses (contract warehousing, multi-client distribution, specialist storage) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of warehousing and distribution businesses (contract warehousing, multi-client distribution, specialist storage) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "OpCo/PropCo structuring is worth exploring for freehold-heavy portfolios, often produces stronger total outcomes than single-buyer sales.",
     faqs: [
@@ -513,9 +513,9 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which warehousing and distribution businesses does Mastella Advisory advise?",
-        cover: ["Warehousing and distribution owners £5M to £50M EV"],
+        cover: ["Warehousing and distribution owners £5M to £100M EV"],
         body: [
-          "You own a UK warehousing and distribution business worth between £5M and £50M in enterprise value. A contract warehousing operator serving food, pharma, retail or industrial clients. A multi-client distribution platform with regional or national footprint. A specialist storage operator (bonded, hazardous, temperature-controlled, high-value, document storage). Most likely a mix of freehold and leased sites, with value tied up in both the operating business and the property.",
+          "You own a UK warehousing and distribution business worth between £5M and £100M in enterprise value. A contract warehousing operator serving food, pharma, retail or industrial clients. A multi-client distribution platform with regional or national footprint. A specialist storage operator (bonded, hazardous, temperature-controlled, high-value, document storage). Most likely a mix of freehold and leased sites, with value tied up in both the operating business and the property.",
           "The buyer pool is segmented. Larger 3PL platforms acquire warehousing and distribution businesses for capability or geographic fill-in. PE consolidators are active across contract warehousing and specialist storage segments. Infrastructure-style investors target long-tenor warehousing income as predictable yield, particularly for freehold-heavy portfolios. The right process design surfaces interest from all three.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in warehousing and distribution (strengthening anchor contract positions, surfacing technology and integration depth, addressing operative retention, and (for freehold-heavy businesses) deciding the property strategy) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if more than 60% of revenue depends on one anchor contract with limited forward visibility; that diligence position is best addressed in the readiness phase, before any process.",
@@ -559,10 +559,10 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     nameLower: "marine logistics",
     title: "Marine Logistics M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK marine logistics business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale for specialist marine operators.",
+      "Selling a UK marine logistics business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for specialist marine operators.",
     h1: "Selling a marine logistics business in the UK",
     intro:
-      "We advise UK owners of marine logistics businesses (port services, shipping agency, specialist marine equipment) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of marine logistics businesses (port services, shipping agency, specialist marine equipment) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "International buyer pool: Dutch, Norwegian, German and US strategics for UK marine, port and offshore services.",
     faqs: [
@@ -594,9 +594,9 @@ export const LOGISTICS_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which marine logistics businesses does Mastella Advisory advise?",
-        cover: ["Marine logistics owners £5M to £50M EV"],
+        cover: ["Marine logistics owners £5M to £100M EV"],
         body: [
-          "You own a UK marine logistics business worth between £5M and £50M in enterprise value. A port services operator (stevedoring, terminal services, cargo handling). A shipping agency business. A specialist marine equipment leasing platform. A specialist offshore services operator serving energy, infrastructure or defence. A specialist marine survey, towage or workboat business.",
+          "You own a UK marine logistics business worth between £5M and £100M in enterprise value. A port services operator (stevedoring, terminal services, cargo handling). A shipping agency business. A specialist marine equipment leasing platform. A specialist offshore services operator serving energy, infrastructure or defence. A specialist marine survey, towage or workboat business.",
           "The buyer pool is international. Larger UK and European marine groups acquire for capability or geographic fill-in. PE consolidators are active in defined specialist marine niches. Infrastructure-style investors target asset-heavy long-life platforms (specialist marine equipment leasing, port services) for predictable yield. Overseas strategics (particularly Dutch, Norwegian, German) acquire UK marine platforms for UK and European capability.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in marine logistics (addressing fleet condition and survey position, documenting Maritime & Coastguard compliance, surfacing international revenue cleanly, and (for asset-heavy businesses) deciding the asset strategy) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if Maritime & Coastguard regulatory positions or survey items are unresolved at material assets; those need to be addressed in the readiness phase.",

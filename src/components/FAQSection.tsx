@@ -16,7 +16,7 @@ const DEFAULT_FAQ: FAQItem[] = [
   {
     question: 'What size of business do you work with?',
     answer:
-      "Founder-led businesses worth £5M to £50M. Family-owned companies, founder-managed firms, and PE-backed businesses seeking an exit or capital raise. Most of our work is UK lower mid-market, with cross-border transactions where a founder's buyer universe is international, including Spanish and Portuguese deals.",
+      "Founder-led businesses worth £5M to £100M. Family-owned companies, founder-managed firms, and PE-backed businesses seeking an exit or capital raise. Most of our work is UK lower mid-market, with cross-border transactions where a founder's buyer universe is international, including Spanish and Portuguese deals.",
   },
   {
     question: 'How long does a typical exit take?',

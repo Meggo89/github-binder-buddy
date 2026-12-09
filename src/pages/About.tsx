@@ -19,8 +19,8 @@ const principles = [
     body: 'When the machinable parts of a process actually get machined, the hours add up differently. Our fee structures reflect that. We publish them, we do not hide behind them.',
   },
   {
-    title: '£5M to £50M, not everything',
-    body: "We work with founder-led businesses worth £5M to £50M, mostly UK, with cross-border work where a founder's buyer universe is international. Outside that range other advisers are better placed. Saying what we are not is part of saying what we are.",
+    title: '£5M to £100M, not everything',
+    body: "We work with founder-led businesses worth £5M to £100M, mostly UK, with cross-border work where a founder's buyer universe is international. Outside that range other advisers are better placed. Saying what we are not is part of saying what we are.",
   },
 ];
 
@@ -32,7 +32,7 @@ function Hero() {
         We find buyers other advisers don&apos;t reach.
       </h1>
       <p className="text-body-lg text-sand-light max-w-2xl leading-relaxed">
-        Mastella is an M&amp;A advisory firm for founder-led businesses worth £5M to £50M. UK-focused with
+        Mastella is an M&amp;A advisory firm for founder-led businesses worth £5M to £100M. UK-focused with
         cross-border capability. Off-market buyer sourcing, confidential processes, senior-led throughout.
       </p>
     </div>
@@ -43,8 +43,8 @@ export default function About() {
   return (
     <PageLayout hero={<Hero />} heroTone="solid" mainClassName="">
       <SEO
-        title="About Mastella Advisory | Founder-Led M&A, £5M to £50M"
-        description="Off-market M&A advisory for founder-led businesses worth £5M to £50M. Confidential sell-side, fundraising and exit readiness, led by senior advisers."
+        title="About Mastella Advisory | Founder-Led M&A, £5M to £100M"
+        description="Off-market M&A advisory for founder-led businesses worth £5M to £100M. Confidential sell-side, fundraising and exit readiness, led by senior advisers."
         canonical="https://mastellagroup.com/about/"
       />
       <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }]} />
@@ -177,7 +177,7 @@ export default function About() {
             <div className="md:col-span-7 space-y-6 text-body-lg text-sand-light leading-relaxed">
               <FadeIn delay={0.1}>
                 <p>
-                  Founder-led businesses worth £5M to £50M. Family-owned, founder-managed, or PE-backed. Planning an exit
+                  Founder-led businesses worth £5M to £100M. Family-owned, founder-managed, or PE-backed. Planning an exit
                   in the next 6 to 24 months, running a current capital raise, or simply wanting to know what their
                   business is actually worth and what the path would look like.
                 </p>
