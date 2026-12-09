@@ -53,7 +53,7 @@ function FullAssessment({ dark = false, full = false }: { dark?: boolean; full?:
                 We run the Exit Readiness Assessment on Scalexit, the platform we co-founded. It scores your business
                 the way a buyer would across five areas: financial health, operational maturity, strategic position and
                 growth, market attractiveness and diligence readiness. The scoring is built on our own research into
-                what UK buyers have paid across 35 sectors, and on 15 years of seeing what they pay for and what they
+                what UK buyers have paid across 42 sectors, and on 15 years of seeing what they pay for and what they
                 mark down.
               </p>
               <p className="text-body-lg text-navy-light leading-relaxed mb-4">
@@ -70,7 +70,7 @@ function FullAssessment({ dark = false, full = false }: { dark?: boolean; full?:
           ) : (
             <p className="text-body-lg text-navy-light leading-relaxed mb-8">
               We run full assessments on Scalexit, the platform we co-founded. The scoring is built on our own research
-              into what UK buyers have paid across 35 sectors, and on 15 years of seeing what they pay for and what
+              into what UK buyers have paid across 42 sectors, and on 15 years of seeing what they pay for and what
               they mark down. You get a score, the gaps ranked by what each could cost you on price, and a senior
               adviser to take you through it. The same platform lets us line up vetted buyers under a codename before
               you are ready to sell.

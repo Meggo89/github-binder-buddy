@@ -562,6 +562,53 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
       },
     ],
   },
+  {
+    slug: "acquisition-search",
+    name: "Acquisition search and buy-side advisory",
+    title: "Acquisition Search and Buy-Side Advisory | Mastella Advisory",
+    metaDescription:
+      "Acquisition search and buy-side advisory for trade buyers, private equity-backed platforms and founder-led groups growing by acquisition.",
+    h1: "Acquisition search and buy-side advisory",
+    intro:
+      "We work for trade buyers, private equity-backed platforms and founder-led groups that are growing by acquisition. We find privately owned businesses that fit, approach their owners in confidence, and support the deal through to completion.",
+    heroSubtitle:
+      "Target lists built from filed accounts and the register of company owners, and direct, confidential approaches to owners on your behalf.",
+    faqs: [],
+    contentTodos: [
+      {
+        heading: "Who it is for",
+        cover: [],
+        body: [
+          "Acquisition search is for trade buyers, private equity-backed platforms and founder-led groups growing by acquisition.",
+        ],
+      },
+      {
+        heading: "How we find targets",
+        cover: [],
+        body: [
+          "We build target lists from filed accounts and the register of company owners. The lists focus on privately owned businesses we have not seen advertised for sale.",
+          "Each list is screened by size, ownership, activity and the age of the controlling owners, and each company is checked against its own website.",
+          "We then approach owners directly and in confidence on your behalf.",
+        ],
+      },
+      {
+        heading: "What follows",
+        cover: [],
+        body: [
+          "When an owner is ready to talk, we support you on valuation, deal structure, managing diligence and getting to completion.",
+        ],
+      },
+      {
+        heading: "Our research and our work",
+        cover: [],
+        body: [
+          "Our [sector reports](/insights/sector-reports/) set out the research we draw on: who is buying in each sector and what has been paid.",
+          "Two of our buy-side mandates, Agricultural Group and Home Care Buy-and-Build, are described on [our work](/case-studies/).",
+          "If you are planning acquisitions, [arrange a confidential conversation](/contact/).",
+        ],
+      },
+    ],
+  },
 ];
 
 export const SERVICE_LANDINGS_BY_SLUG = new Map(

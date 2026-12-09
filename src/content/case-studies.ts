@@ -13,6 +13,40 @@ export type CaseStudy = {
 
 const ALL: CaseStudy[] = [
   {
+    tag: 'Buy-side Advisory',
+    status: 'Ongoing',
+    title: 'Home Care Buy-and-Build',
+    sector: 'Healthcare Services',
+    challenge:
+      'A founder-led home care group wanted to grow by acquisition, buying care homes with EBITDA of £0.5m to £3m. It needed a steady flow of owners willing to talk, without relying on businesses already advertised for sale.',
+    approach:
+      "We built a target list from filed accounts and the register of company owners, screened by size, ownership and inspection rating, then approached owners directly and in confidence on the client's behalf. Each conversation was qualified before it was introduced, and we support the client on valuation, terms and diligence.",
+    outcome:
+      'Ongoing. Target screening and owner approaches continue, with qualified introductions made to the client.',
+  },
+  {
+    tag: 'Majority Sale',
+    title: 'Recruitment Business',
+    sector: 'Recruitment & Staffing',
+    challenge:
+      'An owner-managed recruitment business with turnover of about £30m, mainly permanent placement with a contract book alongside. The shareholders wanted to realise value while keeping a stake in the business.',
+    approach:
+      'We prepared the business for sale, separating permanent fee income and contract margin so buyers could value each on its own terms. We then ran a confidential process with selected buyers and negotiated the structure of the deal.',
+    outcome:
+      'Completed a majority sale, with the shareholders retaining a minority stake.',
+  },
+  {
+    tag: 'Majority Sale',
+    title: 'HR Technology SaaS Business',
+    sector: 'Technology',
+    challenge:
+      'A founder-led software business selling HR technology on subscription, whose shareholders wanted to sell a majority stake.',
+    approach:
+      'We set out the recurring revenue measures buyers look for, including annual recurring revenue, retention and customer concentration, approached strategic software buyers and investors, and managed the process through diligence.',
+    outcome:
+      'Completed a majority sale.',
+  },
+  {
     tag: 'Full Sale',
     title: 'Cold-chain Logistics & Container Leasing Operator',
     sector: 'Logistics & Transport',
@@ -147,11 +181,14 @@ const byTitle = (title: string): CaseStudy => {
   return found;
 };
 
-// Display order on /case-studies/: sales first, then buy-side, then capital raising.
+// Display order on /case-studies/: the newest three first, then sales, then buy-side, then capital raising.
 export const CASE_STUDY_GROUPS: { heading: string; studies: CaseStudy[] }[] = [
   {
     heading: 'Sales and acquisitions',
     studies: [
+      byTitle('Home Care Buy-and-Build'),
+      byTitle('Recruitment Business'),
+      byTitle('HR Technology SaaS Business'),
       byTitle('Cold-chain Logistics & Container Leasing Operator'),
       byTitle('Institutional Asset Manager'),
       byTitle('DFM Platform'),

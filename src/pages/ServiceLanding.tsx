@@ -178,7 +178,7 @@ export default function ServiceLandingPage() {
 
       <MidPageCta heading="Want to talk about your situation?" />
 
-      <FaqSection faqs={service.faqs} heading={`${service.name}: FAQs`} />
+      {service.faqs.length > 0 && <FaqSection faqs={service.faqs} heading={`${service.name}: FAQs`} />}
 
       <RelatedLinks
         heading="Related"
