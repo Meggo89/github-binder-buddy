@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "7135ba25cf6f4ca5",
-    "lastmod": "2026-12-04"
+    "hash": "8a676f2b928daeeb",
+    "lastmod": "2026-12-09"
   },
   "/about/": {
     "hash": "5016e53550f07507",
@@ -24,8 +24,8 @@
     "lastmod": "2026-11-26"
   },
   "/insights/": {
-    "hash": "a51f8aba224bf19b",
-    "lastmod": "2026-11-26"
+    "hash": "70d57d51bade2f87",
+    "lastmod": "2026-12-09"
   },
   "/insights/12-months-before-you-sell/": {
     "hash": "ce046e487bc77bba",
@@ -55,6 +55,10 @@
     "hash": "06647e2240975f26",
     "lastmod": "2026-12-04"
   },
+  "/insights/coach-bus-passenger-transport-ma-2026/": {
+    "hash": "39aaf911882ba3a9",
+    "lastmod": "2026-12-09"
+  },
   "/insights/commercial-insurance-brokers-ma-2026/": {
     "hash": "08b6aa71489a48e2",
     "lastmod": "2026-12-04"
@@ -67,6 +71,10 @@
     "hash": "3042a0e0335310e4",
     "lastmod": "2026-12-04"
   },
+  "/insights/defence-aerospace-supply-chain-ma-2026/": {
+    "hash": "673374208bccb87d",
+    "lastmod": "2026-12-09"
+  },
   "/insights/earn-outs-explained-uk/": {
     "hash": "56911575151ba56c",
     "lastmod": "2026-11-26"
@@ -78,6 +86,10 @@
   "/insights/education-training-ma-2026/": {
     "hash": "b5b685d96530b14d",
     "lastmod": "2026-12-04"
+  },
+  "/insights/electronics-photonics-semiconductors-ma-2026/": {
+    "hash": "88472c4323b2be02",
+    "lastmod": "2026-12-09"
   },
   "/insights/energy-services-renewables-ma-2026/": {
     "hash": "63d1ead360daf30c",
@@ -147,6 +159,10 @@
     "hash": "5a467f8debe55ef7",
     "lastmod": "2026-12-04"
   },
+  "/insights/medical-devices-healthcare-distribution-ma-2026/": {
+    "hash": "8e629bf915071c5c",
+    "lastmod": "2026-12-09"
+  },
   "/insights/nurseries-childcare-ma-2026/": {
     "hash": "f7049b3dc0b295d1",
     "lastmod": "2026-12-04"
@@ -166,6 +182,10 @@
   "/insights/plant-hire-equipment-rental-ma-2026/": {
     "hash": "8f3dcc53966fe984",
     "lastmod": "2026-12-04"
+  },
+  "/insights/plastics-rubber-composites-ma-2026/": {
+    "hash": "61e034063a375e7c",
+    "lastmod": "2026-12-09"
   },
   "/insights/post-merger-integration-success/": {
     "hash": "b4f79065fbfb5849",
@@ -188,8 +208,8 @@
     "lastmod": "2026-11-26"
   },
   "/insights/sector-reports/": {
-    "hash": "e377aede70d649c7",
-    "lastmod": "2026-11-26"
+    "hash": "76dfe9a13e842967",
+    "lastmod": "2026-12-09"
   },
   "/insights/sme-valuations-key-considerations/": {
     "hash": "7a75554b7c57fb01",
@@ -207,6 +227,10 @@
     "hash": "ceb6f620e4edbd12",
     "lastmod": "2026-12-04"
   },
+  "/insights/surveying-architecture-property-consultancy-ma-2026/": {
+    "hash": "7ab18e2ac1f9de8f",
+    "lastmod": "2026-12-09"
+  },
   "/insights/telecoms-unified-comms-ma-2026/": {
     "hash": "3c51f3e409d04382",
     "lastmod": "2026-12-04"
@@ -222,6 +246,10 @@
   "/insights/uk-search-funds-explained/": {
     "hash": "54a3bd3078c03957",
     "lastmod": "2026-11-26"
+  },
+  "/insights/utilities-infrastructure-contractors-ma-2026/": {
+    "hash": "00b77860ab5ae582",
+    "lastmod": "2026-12-09"
   },
   "/insights/vehicle-fleet-automotive-ma-2026/": {
     "hash": "a57753ffb7bd8d8e",
@@ -264,8 +292,8 @@
     "lastmod": "2026-12-04"
   },
   "/sectors/business-services/": {
-    "hash": "0abf99923309365b",
-    "lastmod": "2026-12-04"
+    "hash": "3294a60419704ec8",
+    "lastmod": "2026-12-09"
   },
   "/sectors/business-services/cleaning-services/": {
     "hash": "6d223b738deadf01",
@@ -284,8 +312,8 @@
     "lastmod": "2026-12-04"
   },
   "/sectors/healthcare-services/": {
-    "hash": "6176e4217a599693",
-    "lastmod": "2026-12-04"
+    "hash": "3c6d5891ef6d4ff1",
+    "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/care-homes-and-domiciliary-care/": {
     "hash": "87940b25c77b2a0b",
@@ -312,12 +340,12 @@
     "lastmod": "2026-12-04"
   },
   "/sectors/light-industrials/": {
-    "hash": "21f54f345ba7b62d",
-    "lastmod": "2026-12-04"
+    "hash": "a89bcf6df37b90b8",
+    "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/engineering-services/": {
-    "hash": "5f28ef3d70a2ed07",
-    "lastmod": "2026-12-04"
+    "hash": "76002c8d3b140993",
+    "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/industrial-coatings-and-surface-treatment/": {
     "hash": "d4cbe5ef5aad3e7a",
@@ -332,12 +360,12 @@
     "lastmod": "2026-12-04"
   },
   "/sectors/light-industrials/specialist-manufacturing/": {
-    "hash": "81bfe643bfe1338f",
-    "lastmod": "2026-12-04"
+    "hash": "5bea967156bf4360",
+    "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/": {
-    "hash": "7a99c94e9ed884ec",
-    "lastmod": "2026-12-04"
+    "hash": "6ecdf5622355f72d",
+    "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/cold-chain-logistics/": {
     "hash": "d45c125ff6516848",
@@ -388,8 +416,8 @@
     "lastmod": "2026-12-04"
   },
   "/sectors/professional-services/surveying-and-property-advisory/": {
-    "hash": "fe0017c65bec907f",
-    "lastmod": "2026-12-04"
+    "hash": "b6d4ce5dfdd02a7b",
+    "lastmod": "2026-12-09"
   },
   "/sectors/tech-enabled-services/": {
     "hash": "44f2d4bc0f9422c4",
