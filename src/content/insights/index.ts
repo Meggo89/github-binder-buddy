@@ -1,3 +1,10 @@
+import reportUtilitiesInfrastructureContractors from './utilities-infrastructure-contractors-ma-2026';
+import reportCoachBusPassengerTransport from './coach-bus-passenger-transport-ma-2026';
+import reportElectronicsPhotonicsSemiconductors from './electronics-photonics-semiconductors-ma-2026';
+import reportPlasticsRubberComposites from './plastics-rubber-composites-ma-2026';
+import reportMedicalDevicesHealthcareDistribution from './medical-devices-healthcare-distribution-ma-2026';
+import reportSurveyingArchitecturePropertyConsultancy from './surveying-architecture-property-consultancy-ma-2026';
+import reportDefenceAerospaceSupplyChain from './defence-aerospace-supply-chain-ma-2026';
 import reportTelecomsUnifiedComms from './telecoms-unified-comms-ma-2026';
 import reportBuildingServicesCompliance from './building-services-compliance-ma-2026';
 import reportEnergyServicesRenewables from './energy-services-renewables-ma-2026';
@@ -55,12 +62,20 @@ import type { Article } from './types';
 export type { Article };
 export { INSIGHT_LINKS } from './related';
 
-// Display order: newest first. The fourteen sector reports of 26 November 2026 lead, then the five
+// Display order: newest first. The seven sector reports of 9 December 2026 lead, then the fourteen
+// sector reports of 26 November 2026, then the five
 // sector reports of 23 November 2026, then the fifteen
 // sector reports of 16 November 2026, then the six
 // articles published earlier in November 2026, then the five pillar articles from August 2026,
 // then the earlier long-form pieces.
 export const articles: Article[] = [
+  reportUtilitiesInfrastructureContractors,
+  reportCoachBusPassengerTransport,
+  reportElectronicsPhotonicsSemiconductors,
+  reportPlasticsRubberComposites,
+  reportMedicalDevicesHealthcareDistribution,
+  reportSurveyingArchitecturePropertyConsultancy,
+  reportDefenceAerospaceSupplyChain,
   reportTelecomsUnifiedComms,
   reportBuildingServicesCompliance,
   reportEnergyServicesRenewables,

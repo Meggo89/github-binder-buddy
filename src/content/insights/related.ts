@@ -8,6 +8,34 @@ export type InsightLinks = {
 };
 
 export const INSIGHT_LINKS: Record<string, InsightLinks> = {
+  'utilities-infrastructure-contractors-ma-2026': {
+    pillarSlug: 'light-industrials',
+    related: ['building-services-compliance-ma-2026', 'construction-products-specialist-contractors-ma-2026', 'energy-services-renewables-ma-2026'],
+  },
+  'coach-bus-passenger-transport-ma-2026': {
+    pillarSlug: 'logistics-and-distribution',
+    related: ['logistics-distribution-ma-2026', 'vehicle-fleet-automotive-ma-2026', 'travel-tour-operators-ma-2026'],
+  },
+  'electronics-photonics-semiconductors-ma-2026': {
+    pillarSlug: 'light-industrials',
+    related: ['test-measurement-instruments-ma-2026', 'specialist-manufacturing-ma-2026', 'defence-aerospace-supply-chain-ma-2026'],
+  },
+  'plastics-rubber-composites-ma-2026': {
+    pillarSlug: 'light-industrials',
+    related: ['packaging-ma-2026', 'specialist-manufacturing-ma-2026', 'electronics-photonics-semiconductors-ma-2026'],
+  },
+  'medical-devices-healthcare-distribution-ma-2026': {
+    pillarSlug: 'healthcare-services',
+    related: ['healthcare-services-ma-2026', 'test-measurement-instruments-ma-2026', 'electronics-photonics-semiconductors-ma-2026'],
+  },
+  'surveying-architecture-property-consultancy-ma-2026': {
+    pillarSlug: 'professional-services',
+    related: ['engineering-technical-services-ma-2026', 'estate-agency-lettings-property-ma-2026', 'construction-products-specialist-contractors-ma-2026'],
+  },
+  'defence-aerospace-supply-chain-ma-2026': {
+    pillarSlug: 'light-industrials',
+    related: ['engineering-technical-services-ma-2026', 'specialist-manufacturing-ma-2026', 'test-measurement-instruments-ma-2026'],
+  },
   'software-tech-enabled-ma-2026': {
     pillarSlug: 'business-services',
     related: ['it-msp-cyber-ma-2026', 'telecoms-unified-comms-ma-2026', 'marketing-digital-agencies-ma-2026'],
