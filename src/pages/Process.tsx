@@ -28,7 +28,7 @@ export default function Process() {
     <PageLayout hero={<Hero />} heroTone="ink" mainClassName="">
       <SEO
         title="How We Source Buyers"
-        description="How we source buyers other advisers don't reach. Six-stage senior-led M&A process for founder-led businesses worth £5M to £50M in the UK and internationally."
+        description="How we source buyers other advisers don't reach. Six-stage senior-led M&A process for founder-led businesses worth £5M to £100M in the UK and internationally."
         canonical="https://mastellagroup.com/process/"
       />
       <BreadcrumbSchema items={[{ name: 'Home', path: '/' }, { name: 'Our process', path: '/process' }]} />

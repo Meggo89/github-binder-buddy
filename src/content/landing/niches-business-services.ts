@@ -8,10 +8,10 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "HR and payroll services",
     title: "HR & Payroll Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK HR or payroll services business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential process for owner-managed firms.",
+      "Selling a UK HR or payroll services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed firms.",
     h1: "Selling an HR or payroll services business in the UK",
     intro:
-      "We advise UK owners of HR outsourcing, payroll bureau and HR consulting businesses on confidential sales. Senior-led across the £5M to £50M EV segment.",
+      "We advise UK owners of HR outsourcing, payroll bureau and HR consulting businesses on confidential sales. Senior-led across the £5M to £100M EV segment.",
     heroSubtitle:
       "6 to 10 active UK PE-backed payroll consolidators are acquiring right now: we approach the right subset for you.",
     faqs: [
@@ -49,7 +49,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
           "Single-bureau vs platform clients",
         ],
         body: [
-          "You are the owner of a UK payroll bureau or HR outsourcing business worth between £5M and £50M in enterprise value. A multi-client payroll platform serving small and mid-sized employers. An outsourced HR provider with an embedded technology layer. A specialist consulting practice with retainer revenue from corporate clients. Annual client retention sits north of 90%; EBITDA somewhere between £0.5M and £5M.",
+          "You are the owner of a UK payroll bureau or HR outsourcing business worth between £5M and £100M in enterprise value. A multi-client payroll platform serving small and mid-sized employers. An outsourced HR provider with an embedded technology layer. A specialist consulting practice with retainer revenue from corporate clients. Annual client retention sits north of 90%; EBITDA somewhere between £0.5M and £5M.",
           "The phone has likely been ringing. There are 6 to 10 active PE-backed payroll consolidators acquiring in the UK at any given time, plus strategic acquirers in HR technology and accountancy looking to add payroll capability. The question is rarely whether to sell: it is whether the approach you have received reflects what the market would actually pay.",
           "We engage 12 to 24 months before a planned exit. The longer window matters because the highest-return preparation work in payroll (surfacing the SaaS or technology-enabled component of revenue, strengthening retention data, and addressing key-person dependency on the founder for major client relationships) takes time to do honestly.",
           "This is not the right fit if your business is below £5M EV, or if your retention story relies on numbers you cannot reproduce from the underlying systems. The readiness phase is the place to address both, before any process. See [exit planning](/services/exit-planning-advisor-uk/) for how that runs.",
@@ -96,10 +96,10 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "facilities management",
     title: "Facilities Management M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK facilities management business worth £5M to £50M? Senior-led M&A advisory. Confidential sale processes for owner-managed FM firms.",
+      "Selling a UK facilities management business worth £5M to £100M? Senior-led M&A advisory. Confidential sale processes for owner-managed FM firms.",
     h1: "Selling a facilities management business in the UK",
     intro:
-      "We advise UK owners of facilities management businesses (hard FM, soft FM, integrated FM) on confidential sales and capital raises. Senior-led, off-market, focused on the £5M to £50M EV segment.",
+      "We advise UK owners of facilities management businesses (hard FM, soft FM, integrated FM) on confidential sales and capital raises. Senior-led, off-market, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "Contract tail, TUPE position and engineer retention: the three things that move FM sale outcomes most.",
     faqs: [
@@ -132,11 +132,11 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
       {
         heading: "Which facilities management businesses does Mastella Advisory advise?",
         cover: [
-          "FM owners £5M to £50M EV",
+          "FM owners £5M to £100M EV",
           "Hard FM, soft FM, integrated FM, technical specialist",
         ],
         body: [
-          "You own a UK facilities management business worth between £5M and £50M in enterprise value. Hard FM (M&E, building services, specialist technical). Soft FM (cleaning, security, catering, grounds). Integrated FM across both. Or a single-service specialist with deep technical capability: fire and security, BMS, specialist cleaning, energy management.",
+          "You own a UK facilities management business worth between £5M and £100M in enterprise value. Hard FM (M&E, building services, specialist technical). Soft FM (cleaning, security, catering, grounds). Integrated FM across both. Or a single-service specialist with deep technical capability: fire and security, BMS, specialist cleaning, energy management.",
           "Our FM clients have spent 10 to 25 years building contracts, accreditations, and an engineer or operative base that took longer to build than it will take any buyer to value properly without help. The buyer pool is real but tiered: PE consolidators executing buy-and-build, larger strategic FM groups buying capability or geographic fill-in, and infrastructure-style investors targeting long-contracted FM cashflow.",
           "We typically engage 12 to 24 months before a target exit. The longer window matters because the highest-return work in FM (addressing contract tail, mapping TUPE positions cleanly, and documenting the technical depth that separates premium FM from commodity FM) takes time. Owners who address these honestly before going to market consistently print at the top of the multiple range.",
           "This is not the right fit if your business sits below £5M EV, or if your contract book is heavily concentrated in one or two clients with rolling 12-month terms. In the latter case the readiness phase comes first. It is also not the right fit if you are committed to a specific approach already on the table; that is a different mandate.",
@@ -182,10 +182,10 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "cleaning services",
     title: "Cleaning Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK commercial or specialist cleaning business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential process for owner-managed firms.",
+      "Selling a UK commercial or specialist cleaning business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed firms.",
     h1: "Selling a cleaning services business in the UK",
     intro:
-      "We advise UK owners of commercial cleaning, specialist cleaning and contract cleaning businesses on confidential sales. Senior-led, off-market, in the £5M to £50M EV segment.",
+      "We advise UK owners of commercial cleaning, specialist cleaning and contract cleaning businesses on confidential sales. Senior-led, off-market, in the £5M to £100M EV segment.",
     heroSubtitle:
       "8 to 12 active UK cleaning consolidators. Labour model and specialist accreditations drive the multiple within range.",
     faqs: [
@@ -218,10 +218,10 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
       {
         heading: "Which cleaning services businesses does Mastella Advisory advise?",
         cover: [
-          "Commercial, specialist, technical, contract cleaning owners £5M to £50M EV",
+          "Commercial, specialist, technical, contract cleaning owners £5M to £100M EV",
         ],
         body: [
-          "You own a UK cleaning services business worth between £5M and £50M in enterprise value. Commercial contract cleaning serving offices, retail, education or healthcare. Specialist cleaning: technical, regulated, high-rise, hazmat, post-construction. A franchise or multi-site cleaning group with master franchise IP. Some of you build the books client by client; some have grown by acquisition and integration.",
+          "You own a UK cleaning services business worth between £5M and £100M in enterprise value. Commercial contract cleaning serving offices, retail, education or healthcare. Specialist cleaning: technical, regulated, high-rise, hazmat, post-construction. A franchise or multi-site cleaning group with master franchise IP. Some of you build the books client by client; some have grown by acquisition and integration.",
           "The buyer pool in UK cleaning is dominated by PE-backed consolidators. There are 8 to 12 active acquirers across commercial and specialist cleaning at any given time, with strategic acquirers (larger UK and European FM groups) providing a second pool for the more specialised mandates. Owners typically come to us after at least one approach, with the question of whether to test the market more widely.",
           "We engage 12 to 24 months before a target exit. The longer window matters in this sector specifically because the wage and labour story is what determines whether your business prints at the bottom or the top of the multiple range. Addressing the labour model honestly (supervisor ratios, training depth, wage discipline) takes time to do credibly.",
           "This is not the right fit if your business is below £5M EV, or if the labour model relies on practices that will not survive serious diligence. In both cases we will be straight about why and refer where appropriate. Equally if you have decided to accept a specific approach, that is a different mandate.",
@@ -270,10 +270,10 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
     nameLower: "recruitment",
     title: "Recruitment Agency M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK recruitment agency worth £5M to £50M? Senior-led, off-market M&A advisory across tech, finance and specialist recruitment.",
+      "Selling a UK recruitment agency worth £5M to £100M? Senior-led, off-market M&A advisory across tech, finance and specialist recruitment.",
     h1: "Selling a recruitment agency in the UK",
     intro:
-      "We advise UK owners of permanent, contract and executive search recruitment businesses on confidential sales. Senior-led in the £5M to £50M EV segment, including specialist tech recruitment and finance recruitment platforms.",
+      "We advise UK owners of permanent, contract and executive search recruitment businesses on confidential sales. Senior-led in the £5M to £100M EV segment, including specialist tech recruitment and finance recruitment platforms.",
     heroSubtitle:
       "Perm vs contract mix, top-biller retention, earn-out structuring: the levers that move recruitment sale outcomes.",
     faqs: [
@@ -306,11 +306,11 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
       {
         heading: "Which recruitment agencies does Mastella Advisory advise?",
         cover: [
-          "Owner-managed UK recruitment agencies £5M to £50M EV",
+          "Owner-managed UK recruitment agencies £5M to £100M EV",
           "Specialist permanent, contract, temp, executive search",
         ],
         body: [
-          "You own a UK recruitment agency worth between £5M and £50M in enterprise value. A specialist permanent agency in a defined sector. A contract or temp recruitment platform with a strong NFI book. A blended perm-and-contract business. A specialist executive search firm with retained mandates. You have a brand, a database, a consultant team, and, most likely, a top biller or two who carry a disproportionate share of revenue.",
+          "You own a UK recruitment agency worth between £5M and £100M in enterprise value. A specialist permanent agency in a defined sector. A contract or temp recruitment platform with a strong NFI book. A blended perm-and-contract business. A specialist executive search firm with retained mandates. You have a brand, a database, a consultant team, and, most likely, a top biller or two who carry a disproportionate share of revenue.",
           "The buyer pool in UK recruitment is segmented and active. PE consolidators rolling up specialist niches (tech, finance, life sciences, energy, construction). Larger international staffing groups buying for capability or geography. Trade buyers in adjacent specialisms looking for cross-sell. Buyer composition for a specialist tech agency looks very different from a specialist healthcare agency, which looks different again from a generalist multi-sector business.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in recruitment (building out consultant retention arrangements, addressing top-biller concentration, surfacing NFI quality cleanly, and demonstrating sustainable margin through the cycle) takes time. Owners who address these honestly before going to market consistently outperform.",
           "This is not the right fit if your business is below £5M EV, or if more than 40% of revenue depends on one or two consultants who have not been engaged with the transaction story. The latter is fixable but takes time and is best addressed before, not during, a process.",

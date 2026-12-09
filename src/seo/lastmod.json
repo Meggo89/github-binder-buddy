@@ -1,11 +1,11 @@
 {
   "/": {
-    "hash": "cb9dafd21aa79df6",
+    "hash": "fb628aa6405a9f0a",
     "lastmod": "2026-12-09"
   },
   "/about/": {
-    "hash": "5016e53550f07507",
-    "lastmod": "2026-11-23"
+    "hash": "7a2af6921dc4c668",
+    "lastmod": "2026-12-09"
   },
   "/case-studies/": {
     "hash": "a467b6bf1825da8a",
@@ -244,8 +244,8 @@
     "lastmod": "2026-12-04"
   },
   "/insights/uk-search-funds-explained/": {
-    "hash": "54a3bd3078c03957",
-    "lastmod": "2026-11-26"
+    "hash": "5795cb47d134b374",
+    "lastmod": "2026-12-09"
   },
   "/insights/utilities-infrastructure-contractors-ma-2026/": {
     "hash": "00b77860ab5ae582",
@@ -280,172 +280,172 @@
     "lastmod": "2026-11-23"
   },
   "/resources/business-broker-vs-m-a-advisor/": {
-    "hash": "e91a522c13b3c6ee",
-    "lastmod": "2026-12-04"
+    "hash": "da1d96956b717a22",
+    "lastmod": "2026-12-09"
   },
   "/resources/exit-readiness-scoring/": {
     "hash": "8c20d8cc57bf8f31",
     "lastmod": "2026-11-26"
   },
   "/sectors/": {
-    "hash": "17701c71ae63f0f5",
-    "lastmod": "2026-12-04"
+    "hash": "3344f1c57daa5294",
+    "lastmod": "2026-12-09"
   },
   "/sectors/business-services/": {
-    "hash": "3294a60419704ec8",
+    "hash": "8324b7303956fe88",
     "lastmod": "2026-12-09"
   },
   "/sectors/business-services/cleaning-services/": {
-    "hash": "6d223b738deadf01",
-    "lastmod": "2026-12-04"
+    "hash": "31a8bd03236107e4",
+    "lastmod": "2026-12-09"
   },
   "/sectors/business-services/facilities-management/": {
-    "hash": "4867e04c7b9d1b21",
-    "lastmod": "2026-12-04"
+    "hash": "b6e2b3f06ab61f0e",
+    "lastmod": "2026-12-09"
   },
   "/sectors/business-services/hr-payroll-services/": {
-    "hash": "ca742b63a363938b",
-    "lastmod": "2026-12-04"
+    "hash": "7fdfa68d40e11140",
+    "lastmod": "2026-12-09"
   },
   "/sectors/business-services/recruitment-agencies/": {
-    "hash": "625ad144950d265c",
-    "lastmod": "2026-12-04"
+    "hash": "3808d8b880bd676d",
+    "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/": {
-    "hash": "3c6d5891ef6d4ff1",
+    "hash": "a247b527668a38a3",
     "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/care-homes-and-domiciliary-care/": {
-    "hash": "87940b25c77b2a0b",
-    "lastmod": "2026-12-04"
+    "hash": "0f850856b587e9ae",
+    "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/dental-practices/": {
-    "hash": "a8084c61441ece86",
-    "lastmod": "2026-12-04"
+    "hash": "8f4939874beb6ec7",
+    "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/mental-health-services/": {
-    "hash": "6353e0f0eea4d8ce",
-    "lastmod": "2026-12-04"
+    "hash": "0c8afaedeb981d75",
+    "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/occupational-health/": {
-    "hash": "7a83ce220125ad3b",
-    "lastmod": "2026-12-04"
+    "hash": "152b4b4df5c54d0e",
+    "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/specialist-clinics/": {
-    "hash": "2f6016dc0a8133ce",
-    "lastmod": "2026-12-04"
+    "hash": "b262be1c553af680",
+    "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/veterinary-practices/": {
-    "hash": "26b5a617559cde03",
-    "lastmod": "2026-12-04"
+    "hash": "ae7beb8448c7c9bb",
+    "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/": {
-    "hash": "a89bcf6df37b90b8",
+    "hash": "f2c0d041f2e42bdf",
     "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/engineering-services/": {
-    "hash": "76002c8d3b140993",
+    "hash": "a4783c3514c7459d",
     "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/industrial-coatings-and-surface-treatment/": {
-    "hash": "d4cbe5ef5aad3e7a",
-    "lastmod": "2026-12-04"
+    "hash": "84496f5a20862ba1",
+    "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/plant-hire-and-equipment-rental/": {
-    "hash": "d9b6adc2ce82db3a",
-    "lastmod": "2026-12-04"
+    "hash": "071e51093b965154",
+    "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/process-engineering/": {
-    "hash": "84c43e7ee1aaa9df",
-    "lastmod": "2026-12-04"
+    "hash": "7fb1a28af8866f35",
+    "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/specialist-manufacturing/": {
-    "hash": "5bea967156bf4360",
+    "hash": "16c1724f8e546dfe",
     "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/": {
-    "hash": "6ecdf5622355f72d",
+    "hash": "d4d571757d85f51d",
     "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/cold-chain-logistics/": {
-    "hash": "d45c125ff6516848",
-    "lastmod": "2026-12-04"
+    "hash": "3aa74d88c9cfef20",
+    "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/container-leasing/": {
-    "hash": "fd8bbdd4658c657f",
-    "lastmod": "2026-12-04"
+    "hash": "e7d9ab360a46fbc9",
+    "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/freight-forwarding/": {
-    "hash": "14d77988f014bf42",
-    "lastmod": "2026-12-04"
+    "hash": "0ee44aeba3a7ec72",
+    "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/last-mile-delivery/": {
-    "hash": "927d5c3fd988989f",
-    "lastmod": "2026-12-04"
+    "hash": "788f3068b859146f",
+    "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/marine-logistics/": {
-    "hash": "d10632f3d1514582",
-    "lastmod": "2026-12-04"
+    "hash": "626440cb45b6253d",
+    "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/third-party-logistics-3pl/": {
-    "hash": "778688f531f1ef4b",
-    "lastmod": "2026-12-04"
+    "hash": "edff4dc5e4afb5d9",
+    "lastmod": "2026-12-09"
   },
   "/sectors/logistics-and-distribution/warehousing-and-distribution/": {
-    "hash": "ec7f079f80e452c7",
-    "lastmod": "2026-12-04"
+    "hash": "77ccb085df542cfe",
+    "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/": {
-    "hash": "7a29436f6703ff50",
-    "lastmod": "2026-12-04"
+    "hash": "a9e0dce8b132d93c",
+    "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/consulting-practices/": {
-    "hash": "d66ec21c70fd0176",
-    "lastmod": "2026-12-04"
+    "hash": "6fad0861d49b58ee",
+    "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/insolvency-and-restructuring/": {
-    "hash": "4c8c6bc818921de7",
-    "lastmod": "2026-12-04"
+    "hash": "3de330c01431f7f6",
+    "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/legal-practices/": {
-    "hash": "42a8af5332eb4ec4",
-    "lastmod": "2026-12-04"
+    "hash": "58312fd6f8bfae40",
+    "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/specialist-accounting-firms/": {
-    "hash": "d266b9425979253b",
-    "lastmod": "2026-12-04"
+    "hash": "91fdda233992fe53",
+    "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/surveying-and-property-advisory/": {
-    "hash": "b6d4ce5dfdd02a7b",
+    "hash": "d7c27ef76da1e363",
     "lastmod": "2026-12-09"
   },
   "/sectors/tech-enabled-services/": {
-    "hash": "44f2d4bc0f9422c4",
-    "lastmod": "2026-12-04"
+    "hash": "bef4c598f0217961",
+    "lastmod": "2026-12-09"
   },
   "/sectors/tech-enabled-services/ai-and-ml-services/": {
-    "hash": "35915cb6f9348d82",
-    "lastmod": "2026-12-04"
+    "hash": "7e47ef1ae1e504bd",
+    "lastmod": "2026-12-09"
   },
   "/sectors/tech-enabled-services/cybersecurity-services/": {
-    "hash": "6062085ac2086c09",
-    "lastmod": "2026-12-04"
+    "hash": "944ab330ea05afd1",
+    "lastmod": "2026-12-09"
   },
   "/sectors/tech-enabled-services/data-and-analytics-services/": {
-    "hash": "0c0e572fd5ee070e",
-    "lastmod": "2026-12-04"
+    "hash": "008469cc670c4ae2",
+    "lastmod": "2026-12-09"
   },
   "/sectors/tech-enabled-services/digital-agencies/": {
-    "hash": "9a382aebfcada74d",
-    "lastmod": "2026-12-04"
+    "hash": "308693afbd23f766",
+    "lastmod": "2026-12-09"
   },
   "/sectors/tech-enabled-services/it-managed-service-providers/": {
-    "hash": "0fefe7518210c6fc",
-    "lastmod": "2026-12-04"
+    "hash": "d840accd7e81b301",
+    "lastmod": "2026-12-09"
   },
   "/sectors/tech-enabled-services/vertical-saas/": {
-    "hash": "f449d3ae2cc575ad",
-    "lastmod": "2026-12-04"
+    "hash": "a1a3fda3ef23879e",
+    "lastmod": "2026-12-09"
   },
   "/services/": {
     "hash": "90f44dee79ebbfb7",
@@ -468,20 +468,20 @@
     "lastmod": "2026-12-09"
   },
   "/services/growth-capital-advisor-uk/": {
-    "hash": "95daae1188b2fd30",
-    "lastmod": "2026-12-04"
+    "hash": "b0ee8d5a96f66943",
+    "lastmod": "2026-12-09"
   },
   "/services/how-to-sell-a-business/": {
-    "hash": "efb220404ea69a0a",
-    "lastmod": "2026-12-04"
+    "hash": "c4af98db97992f3a",
+    "lastmod": "2026-12-09"
   },
   "/services/m-and-a-advisor-uk/": {
-    "hash": "4104481b933a0cb6",
-    "lastmod": "2026-12-04"
+    "hash": "6c27f341d9a48d9b",
+    "lastmod": "2026-12-09"
   },
   "/services/management-buyout-advisor-uk/": {
-    "hash": "d6d9ac1cbd24ed0f",
-    "lastmod": "2026-12-04"
+    "hash": "bae55f40bb8ab9d3",
+    "lastmod": "2026-12-09"
   },
   "/team/": {
     "hash": "038b6e514ae9cc35",

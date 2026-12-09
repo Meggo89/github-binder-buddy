@@ -18,10 +18,10 @@ export const SECTORS: SectorPillar[] = [
     nameLower: "business services",
     title: "Business Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK business services company worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale processes for owner-managed firms.",
+      "Selling a UK business services company worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale processes for owner-managed firms.",
     h1: "Selling a business services company in the UK",
     intro:
-      "We advise UK owners of business services companies on confidential sales, MBOs and capital raises. Engagements are senior-led from first call to completion, focused on businesses worth £5M to £50M in enterprise value.",
+      "We advise UK owners of business services companies on confidential sales, MBOs and capital raises. Engagements are senior-led from first call to completion, focused on businesses worth £5M to £100M in enterprise value.",
     heroSubtitle:
       "Off-market approach to the 15 to 25 active PE-backed consolidators across UK business services.",
     faqs: [
@@ -57,7 +57,7 @@ export const SECTORS: SectorPillar[] = [
     whoWeWorkWith: {
       heading: "Which business services companies does Mastella Advisory advise?",
       cover: [
-        "Founder-managed UK business services firms worth £5M to £50M EV",
+        "Founder-managed UK business services firms worth £5M to £100M EV",
         "Owners 12 to 24 months from a potential exit, or already actively considering one",
         "Boards considering a buy-and-build / consolidator strategy",
         "Brief profile of the typical client situation we are called into",
@@ -115,10 +115,10 @@ export const SECTORS: SectorPillar[] = [
     nameLower: "healthcare services",
     title: "Healthcare Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK healthcare services business worth £5M to £50M? Senior-led, confidential M&A advisory across dental, vet, care, mental health and clinics.",
+      "Selling a UK healthcare services business worth £5M to £100M? Senior-led, confidential M&A advisory across dental, vet, care, mental health and clinics.",
     h1: "Selling a healthcare services business in the UK",
     intro:
-      "We advise owners of UK healthcare services businesses on confidential exits and growth-capital rounds. From dental and veterinary groups to care homes, mental health services and specialist clinics, senior-led, off-market, focused on the £5M to £50M segment.",
+      "We advise owners of UK healthcare services businesses on confidential exits and growth-capital rounds. From dental and veterinary groups to care homes, mental health services and specialist clinics, senior-led, off-market, focused on the £5M to £100M segment.",
     heroSubtitle:
       "Off-market process across the 8 to 15 active PE-backed dental, vet, care, mental-health and specialist-clinic consolidators.",
     faqs: [
@@ -144,19 +144,19 @@ export const SECTORS: SectorPillar[] = [
       },
       {
         q: "Do you handle single-site sales or only multi-site groups?",
-        a: "Both. We work on single-site sales at the upper end of the owner-managed segment (typically £5M+ EV) and on multi-site groups up to £50M. Below the £5M threshold we will refer you to a small set of brokers we trust rather than take a mandate we cannot deliver senior-led.",
+        a: "Both. We work on single-site sales at the upper end of the owner-managed segment (typically £5M+ EV) and on multi-site groups up to £100M. Below the £5M threshold we will refer you to a small set of brokers we trust rather than take a mandate we cannot deliver senior-led.",
       },
     ],
     whoWeWorkWith: {
       heading: "Which healthcare services businesses does Mastella Advisory advise?",
       cover: [
-        "Owners of UK healthcare services businesses worth £5M to £50M EV",
+        "Owners of UK healthcare services businesses worth £5M to £100M EV",
         "Single-site and multi-site groups",
         "CQC and equivalent-regulated services",
         "Founders 12 to 24 months from exit",
       ],
       body: [
-        "You own a UK healthcare services business worth between £5M and £50M in enterprise value. Maybe a dental group of three to twelve sites. A veterinary practice or a specialist referral platform. A care home group with mixed private and Local Authority funding. A mental health provider with contracted NHS work. An occupational health business serving corporate clients. A specialist clinic in aesthetics, fertility or ophthalmology.",
+        "You own a UK healthcare services business worth between £5M and £100M in enterprise value. Maybe a dental group of three to twelve sites. A veterinary practice or a specialist referral platform. A care home group with mixed private and Local Authority funding. A mental health provider with contracted NHS work. An occupational health business serving corporate clients. A specialist clinic in aesthetics, fertility or ophthalmology.",
         "What unites our healthcare services clients is that the business is regulated, the clinical or care quality matters as much as the financial performance, and the buyer landscape is highly concentrated. Most owners we work with have been approached by at least one consolidator before they reach us. The reason they pick up the phone is not the existence of approaches. It is the suspicion that running a real process across the full buyer pool will produce a materially better outcome than working a single bid.",
         "We typically engage 12 to 24 months before a target exit. That window gives time to address whatever needs addressing on regulatory standing, clinician retention, or financial reporting hygiene before the buyer diligence pack lands. Single-shareholder businesses, family ownership structures, and partner-led groups are all standard.",
         "This is not the right fit if your business sits below £5M EV, or if the regulatory position is in active remediation rather than near completion. In both cases we would prefer to point you toward the right next step rather than run a process that does not serve you. It is also not the right fit if you have decided to accept a specific buyer's approach and simply want execution support. That is a different mandate, and a different fee profile.",
@@ -212,10 +212,10 @@ export const SECTORS: SectorPillar[] = [
     nameLower: "manufacturing or industrial",
     title: "Manufacturing & Industrial M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK manufacturing or industrial business worth £5M to £50M? Senior-led M&A advisory for specialist manufacturing, plant hire and engineering owners.",
+      "Selling a UK manufacturing or industrial business worth £5M to £100M? Senior-led M&A advisory for specialist manufacturing, plant hire and engineering owners.",
     h1: "Selling a manufacturing or industrial business in the UK",
     intro:
-      "We advise UK owners of specialist manufacturing, engineering and plant hire businesses on confidential sales and growth-capital rounds. Senior-led, off-market, focused on the £5M to £50M EV segment.",
+      "We advise UK owners of specialist manufacturing, engineering and plant hire businesses on confidential sales and growth-capital rounds. Senior-led, off-market, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "German, US and Japanese strategic acquirers pay differently for UK specialist industrials. We run those processes.",
     faqs: [
@@ -247,13 +247,13 @@ export const SECTORS: SectorPillar[] = [
     whoWeWorkWith: {
       heading: "Which manufacturing and industrial businesses does Mastella Advisory advise?",
       cover: [
-        "UK specialist manufacturers worth £5M to £50M EV",
+        "UK specialist manufacturers worth £5M to £100M EV",
         "Plant hire and equipment rental businesses",
         "Engineering services and process engineering firms",
         "Industrial coatings and surface treatment specialists",
       ],
       body: [
-        "You own a UK manufacturing or industrial business worth between £5M and £50M in enterprise value. Specialist manufacturing in a defined niche. A plant hire or equipment rental platform serving construction or infrastructure. Engineering services across mechanical, electrical, controls or process. Industrial coatings, surface treatment, or other specialist finishing. Some of you make things; some of you make the things that make things possible.",
+        "You own a UK manufacturing or industrial business worth between £5M and £100M in enterprise value. Specialist manufacturing in a defined niche. A plant hire or equipment rental platform serving construction or infrastructure. Engineering services across mechanical, electrical, controls or process. Industrial coatings, surface treatment, or other specialist finishing. Some of you make things; some of you make the things that make things possible.",
         "What unites our manufacturing and industrial clients is asset weight, technical capability, and a customer book that took 15 to 30 years to build. The financials are real, the people know what they are doing, and the buyers who pay properly for businesses like yours are not necessarily the obvious ones. Strategic acquirers in adjacent sub-sectors, overseas industrial groups looking for UK footprint, infrastructure-style investors hunting for asset-backed cash flow, and PE consolidators executing buy-and-builds all play here, but they play differently and value differently.",
         "We typically engage 12 to 24 months before a target exit. The longer window matters more in this sector than in most, because capex normalisation, customer concentration management, and management succession take time to do honestly. A six-month rush does not produce the same outcome.",
         "This is not the right fit if your business sits below the £5M EV threshold, or if your reported EBITDA depends on capex deferrals that buyers will see through immediately. It is also not the right fit if you are time-pressured to accept a specific buyer's number: running a real process across UK, European and overseas strategic buyers takes 6 to 9 months and works best when the owner has the head-space to engage with it properly.",
@@ -305,10 +305,10 @@ export const SECTORS: SectorPillar[] = [
     nameLower: "logistics and distribution",
     title: "Logistics & Distribution M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK logistics or distribution business worth £5M to £50M? Senior-led, off-market M&A advisory. 3PL, cold-chain, freight, last-mile.",
+      "Selling a UK logistics or distribution business worth £5M to £100M? Senior-led, off-market M&A advisory. 3PL, cold-chain, freight, last-mile.",
     h1: "Selling a logistics or distribution business in the UK",
     intro:
-      "We advise UK owners of logistics and distribution businesses on confidential sales and growth-capital rounds. Senior-led across 3PL, cold-chain, freight forwarding, last-mile, warehousing and marine logistics. Focus on the £5M to £50M EV segment.",
+      "We advise UK owners of logistics and distribution businesses on confidential sales and growth-capital rounds. Senior-led across 3PL, cold-chain, freight forwarding, last-mile, warehousing and marine logistics. Focus on the £5M to £100M EV segment.",
     heroSubtitle:
       "Off-market M&A across 3PL, cold-chain, freight and marine. Recent completed exit: cold-chain + container leasing.",
     faqs: [
@@ -340,13 +340,13 @@ export const SECTORS: SectorPillar[] = [
     whoWeWorkWith: {
       heading: "Which logistics and distribution businesses does Mastella Advisory advise?",
       cover: [
-        "UK logistics and distribution owners worth £5M to £50M EV",
+        "UK logistics and distribution owners worth £5M to £100M EV",
         "Specialist 3PL, cold-chain, freight forwarders, last-mile, warehousing operators",
         "Container leasing platforms and marine logistics",
         "Owners 12 to 24 months from exit",
       ],
       body: [
-        "You own a UK logistics or distribution business worth between £5M and £50M in enterprise value. A specialist 3PL serving food, pharma or e-commerce. A cold-chain operator. A freight forwarder with strong customs brokerage capability post-Brexit. A last-mile platform with the courier model worked out. Warehousing and distribution with long-tenor contracts. Marine logistics, port services, container leasing.",
+        "You own a UK logistics or distribution business worth between £5M and £100M in enterprise value. A specialist 3PL serving food, pharma or e-commerce. A cold-chain operator. A freight forwarder with strong customs brokerage capability post-Brexit. A last-mile platform with the courier model worked out. Warehousing and distribution with long-tenor contracts. Marine logistics, port services, container leasing.",
         "Our logistics clients have built businesses on margin discipline, customer trust and operational reliability, not on hype. The buyers who pay properly for that look like one of three things: large UK and European logistics groups buying capability or geographic fill-in, PE consolidators rolling up specialist segments, and increasingly, infrastructure-style investors hunting predictable yield in cold-chain and warehousing assets.",
         "We typically engage 12 to 24 months before a target exit. That window gives time to address the things that matter most in this sector: fleet capex normalisation, customer concentration documentation, accreditation hygiene (BRC, ISO, MHRA where relevant), and senior team depth beyond the owner. We have recently completed a logistics exit (a cold-chain logistics and container leasing operator) so the buyer landscape is fresh and the live deal experience is current.",
         "This is not the right fit if your business is below £5M EV, or if your operating performance is dependent on capex deferrals that buyers will see through immediately. Equally, if you are already in advanced bilateral discussions with one buyer and looking only for execution support, that is a different mandate and we will be straight with you about whether it fits Mastella's model.",
@@ -396,10 +396,10 @@ export const SECTORS: SectorPillar[] = [
     nameLower: "professional services",
     title: "Professional Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK professional services firm worth £5M to £50M? Senior-led M&A advisory for accountancy, legal, consulting, surveying and insolvency owners.",
+      "Selling a UK professional services firm worth £5M to £100M? Senior-led M&A advisory for accountancy, legal, consulting, surveying and insolvency owners.",
     h1: "Selling a professional services firm in the UK",
     intro:
-      "We advise UK owners and partner groups of accountancy, legal, consulting, surveying and insolvency firms on confidential sales and merger transactions. Senior-led, off-market, focused on firms worth £5M to £50M in enterprise value.",
+      "We advise UK owners and partner groups of accountancy, legal, consulting, surveying and insolvency firms on confidential sales and merger transactions. Senior-led, off-market, focused on firms worth £5M to £100M in enterprise value.",
     heroSubtitle:
       "Partner alignment, off-market buyer sourcing, senior-led: how accountancy, legal and consulting deals actually close.",
     faqs: [
@@ -431,12 +431,12 @@ export const SECTORS: SectorPillar[] = [
     whoWeWorkWith: {
       heading: "Which professional services firms does Mastella Advisory advise?",
       cover: [
-        "UK partner-led professional services firms worth £5M to £50M EV",
+        "UK partner-led professional services firms worth £5M to £100M EV",
         "Specialist accountancy, legal, consulting, surveying, insolvency firms",
         "Partner groups exploring exit, merger or growth capital",
       ],
       body: [
-        "You are a partner or equity-holder in a UK professional services firm worth between £5M and £50M in enterprise value. An accountancy firm with a mix of audit, tax, advisory and outsourced finance work. A specialist or full-service law firm. A consulting practice: strategy, technology, sector-specialist. A surveying or property advisory firm. An insolvency or restructuring practice. Typically two to twelve equity partners, supported by a senior management layer and a wider professional staff.",
+        "You are a partner or equity-holder in a UK professional services firm worth between £5M and £100M in enterprise value. An accountancy firm with a mix of audit, tax, advisory and outsourced finance work. A specialist or full-service law firm. A consulting practice: strategy, technology, sector-specialist. A surveying or property advisory firm. An insolvency or restructuring practice. Typically two to twelve equity partners, supported by a senior management layer and a wider professional staff.",
         "What unites our professional services clients is the partnership structure itself. The financial performance matters, but the partner equity arrangement, lock-ins, succession, and the alignment of the partner group on objectives matters more. The single most common reason professional services sales stall in this market is not the buyer landscape. It is partners arriving at the negotiating table without having had the conversation with each other first.",
         "We work with firms exploring a full sale, a merger with a larger group, a PE-backed consolidator transaction, or a growth-capital round to fund partner-led buy-outs and succession events. Engagements typically run 12 to 24 months from first conversation to completion, with the longer window giving time to address partnership alignment, client retention storytelling, and lock-in structures properly.",
         "This is not the right fit if your firm is below £5M EV, or if the partner group is not yet aligned on whether to run a process at all. In the latter case we are happy to spend an exploratory conversation with the partner group helping you reach a position, rather than taking a mandate that is not ready to deliver against. It is also not the right fit if you are already in advanced merger discussions with a specific firm and want only execution support.",
@@ -486,10 +486,10 @@ export const SECTORS: SectorPillar[] = [
     nameLower: "tech-enabled services",
     title: "Tech-Enabled Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK tech-enabled services business worth £5M to £50M? Senior-led M&A advisory across SaaS, MSP, digital, data, cyber and AI services.",
+      "Selling a UK tech-enabled services business worth £5M to £100M? Senior-led M&A advisory across SaaS, MSP, digital, data, cyber and AI services.",
     h1: "Selling a tech-enabled services business in the UK",
     intro:
-      "We advise UK owners of tech-enabled services businesses (vertical SaaS, MSPs, digital agencies, data, cybersecurity and AI services) on confidential sales and capital rounds. Senior-led, off-market, focused on the £5M to £50M EV segment.",
+      "We advise UK owners of tech-enabled services businesses (vertical SaaS, MSPs, digital agencies, data, cybersecurity and AI services) on confidential sales and capital rounds. Senior-led, off-market, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "SaaS, MSP, digital, cyber, AI: buyer pool and valuation methodology are different for each. We run those processes.",
     faqs: [
@@ -525,12 +525,12 @@ export const SECTORS: SectorPillar[] = [
     whoWeWorkWith: {
       heading: "Which tech-enabled services businesses does Mastella Advisory advise?",
       cover: [
-        "UK tech-enabled services owners £5M to £50M EV",
+        "UK tech-enabled services owners £5M to £100M EV",
         "Vertical SaaS, IT MSPs, digital agencies, data, cyber, AI services",
         "Founder-led and PE-backed businesses considering next step",
       ],
       body: [
-        "You are the founder or majority shareholder of a UK tech-enabled services business worth between £5M and £50M in enterprise value. Vertical SaaS in a defined industry niche. An IT managed service provider: fully-managed, MSSP, or cloud-native. A digital agency with depth in performance, brand, product, or specialist technology. A data or analytics services business. A specialist cybersecurity firm: MSSP, consulting, GRC, penetration testing, SOC. An AI or machine-learning services business with applied capability rather than positioning.",
+        "You are the founder or majority shareholder of a UK tech-enabled services business worth between £5M and £100M in enterprise value. Vertical SaaS in a defined industry niche. An IT managed service provider: fully-managed, MSSP, or cloud-native. A digital agency with depth in performance, brand, product, or specialist technology. A data or analytics services business. A specialist cybersecurity firm: MSSP, consulting, GRC, penetration testing, SOC. An AI or machine-learning services business with applied capability rather than positioning.",
         "What unites our tech-enabled services clients is that the business has technology genuinely embedded in the offering, not just used as a delivery tool. That changes the buyer pool, the valuation methodology, and the diligence focus compared to pure services businesses. The buyers who pay properly for tech-enabled services include PE-backed consolidators (very active in MSPs, digital, vertical SaaS), larger horizontal platforms looking for capability or vertical depth, and US, Nordic and French strategics expanding into the UK.",
         "We work with founders 12 to 24 months out from a planned exit, and with founders responding to inbound approach who want to test whether a structured process would produce a better outcome. Single-shareholder businesses, founder-plus-co-founder structures, and PE-minority-backed businesses approaching the next liquidity event are all common.",
         "This is not the right fit if your business is below £5M EV, or if the senior team behind the founder has not been built out. In the latter case we will be straight with you that addressing founder dependency for 12 to 18 months pre-process produces a materially better outcome than running a process now. It is also not the right fit if you are committed to a specific approach and want execution support. That is a different mandate, on a different fee profile.",

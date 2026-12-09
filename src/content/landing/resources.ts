@@ -6,7 +6,7 @@ export const RESOURCES: ResourceLanding[] = [
     name: "Business broker vs M&A adviser",
     title: "Business Broker vs M&A Adviser Explained",
     metaDescription:
-      "Business broker or M&A adviser? Senior-led explainer for UK owners worth £5M to £50M. Models, fees, buyer pools and outcomes compared honestly.",
+      "Business broker or M&A adviser? Senior-led explainer for UK owners worth £5M to £100M. Models, fees, buyer pools and outcomes compared honestly.",
     h1: "Business broker vs M&A adviser: what is the difference?",
     intro:
       "A business broker lists businesses worth roughly £200,000 to £3M on broker networks and handles incoming enquiries, while an M&A adviser runs an off-market process for businesses worth roughly £5M to £100M+, approaching a curated list of strategic and PE buyers individually under NDA. Which one fits depends almost entirely on what your business is worth, and the gap in outcomes is bigger than most owners realise.",
@@ -108,7 +108,7 @@ export const RESOURCES: ResourceLanding[] = [
           "Mastella is a senior-led, off-market M&A adviser. It is structured around two things that distinguish our model from both the broker model and the traditional UK lower mid-market M&A adviser model.",
           "Senior-led delivery. Every conversation that matters runs through Leo Meggitt. Buyer mapping, financial normalisation, IM drafting, the negotiation, completion mechanics. None of these are delegated. A small in-house team and a proprietary technology layer for surfacing acquirer signals from licensed market data support the senior delivery rather than substitute for it.",
           "Off-market by default. We do not list businesses on broker networks or M&A databases. Every sell-side mandate runs as a structured approach to a curated list of strategic and PE buyers individually under NDA. For owner-managed businesses where confidentiality is commercially important (which is almost always), this is the only credible model.",
-          "We work with UK businesses worth £5M to £50M in enterprise value across six sectors: [business services](/sectors/business-services/), [healthcare services](/sectors/healthcare-services/), [manufacturing and industrials](/sectors/light-industrials/), [logistics and distribution](/sectors/logistics-and-distribution/), [professional services](/sectors/professional-services/), and [tech-enabled services](/sectors/tech-enabled-services/). For businesses below £5M EV we will happily refer you to a small set of brokers we trust rather than take a mandate that is not the right fit.",
+          "We work with UK businesses worth £5M to £100M in enterprise value across six sectors: [business services](/sectors/business-services/), [healthcare services](/sectors/healthcare-services/), [manufacturing and industrials](/sectors/light-industrials/), [logistics and distribution](/sectors/logistics-and-distribution/), [professional services](/sectors/professional-services/), and [tech-enabled services](/sectors/tech-enabled-services/). For businesses below £5M EV we will happily refer you to a small set of brokers we trust rather than take a mandate that is not the right fit.",
           "If you are weighing up which model fits your situation, [arrange a confidential conversation](/contact/). Forty-five minutes, no obligation. We will be straight about whether what you want to achieve fits Mastella's model or fits a different one, and either way you will leave with a clearer view of how to think about it.",
         ],
       },

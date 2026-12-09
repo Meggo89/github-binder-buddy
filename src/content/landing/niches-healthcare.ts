@@ -11,10 +11,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "dental",
     title: "Dental Practice M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK dental group or practice worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed dental groups.",
+      "Selling a UK dental group or practice worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed dental groups.",
     h1: "Selling a dental practice or group in the UK",
     intro:
-      "We advise UK owners of single-site dental practices and multi-site groups on confidential sales. Senior-led, off-market, focused on the £5M to £50M EV segment.",
+      "We advise UK owners of single-site dental practices and multi-site groups on confidential sales. Senior-led, off-market, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "8 to 12 active UK dental consolidators. Single-site 7 to 10x EBITDA; multi-site 9 to 12x; specialist referral higher.",
     faqs: [
@@ -47,10 +47,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
       {
         heading: "Which dental practices does Mastella Advisory advise?",
         cover: [
-          "Owners of UK dental practices and multi-site groups £5M to £50M EV",
+          "Owners of UK dental practices and multi-site groups £5M to £100M EV",
         ],
         body: [
-          "You own a UK dental practice or multi-site group worth between £5M and £50M in enterprise value. A single-site practice at the upper end of the segment. A regional group of three to twelve sites. A larger platform built over a decade or more by acquisition. NHS-heavy, private-heavy, or mixed.",
+          "You own a UK dental practice or multi-site group worth between £5M and £100M in enterprise value. A single-site practice at the upper end of the segment. A regional group of three to twelve sites. A larger platform built over a decade or more by acquisition. NHS-heavy, private-heavy, or mixed.",
           "The buyer pool is concentrated and unusually well-funded. 8 to 12 active corporate and PE-backed dental consolidators acquire in the UK at any given time, each with distinct strategies on NHS-vs-private mix, geography, site size, and integration intensity. Most owners we work with have been approached by at least one consolidator already. The question is rarely whether the market exists. It is whether running a real competitive process across the full pool produces a materially better outcome than working a single approach.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in dental (addressing CQC standing where required, documenting associate retention and lock-ins, cleaning up site-level reporting, and addressing the NHS contract position) takes time to do credibly.",
           "This is not the right fit if your practice or group sits below £5M EV, or if CQC standing is in active remediation. In both cases we will be straight about why and refer where appropriate. It is also not the right fit if you are committed to accepting a specific approach already on the table; that is a different mandate.",
@@ -100,10 +100,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "veterinary",
     title: "Veterinary Practice M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK veterinary practice or group worth £5M to £50M? Senior-led, off-market M&A advisory across small animal, equine and mixed practice.",
+      "Selling a UK veterinary practice or group worth £5M to £100M? Senior-led, off-market M&A advisory across small animal, equine and mixed practice.",
     h1: "Selling a veterinary practice or group in the UK",
     intro:
-      "We advise UK veterinary practice owners on confidential sales. Single-site practices and multi-site groups, small animal, equine and mixed. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK veterinary practice owners on confidential sales. Single-site practices and multi-site groups, small animal, equine and mixed. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Post-CMA the vet buyer landscape has shifted: CVS, IVC, VetPartners, Medivet remain active but more disciplined.",
     faqs: [
@@ -164,11 +164,11 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
       {
         heading: "Which veterinary practices does Mastella Advisory advise?",
         cover: [
-          "Owners of UK veterinary practices and groups £5M to £50M EV",
+          "Owners of UK veterinary practices and groups £5M to £100M EV",
           "Small animal, equine, mixed, referral",
         ],
         body: [
-          "You own a UK veterinary practice or group worth between £5M and £50M in enterprise value. A single-site small animal practice at the upper end of the segment. A regional first-opinion group of three to fifteen sites. A mixed or equine practice with strong client base depth. A specialist referral practice in oncology, orthopaedics, neurology or dermatology.",
+          "You own a UK veterinary practice or group worth between £5M and £100M in enterprise value. A single-site small animal practice at the upper end of the segment. A regional first-opinion group of three to fifteen sites. A mixed or equine practice with strong client base depth. A specialist referral practice in oncology, orthopaedics, neurology or dermatology.",
           "The buyer pool in UK vet M&A has evolved materially over the last 18 months. Several large PE-backed and corporate consolidators remain actively acquiring, but the CMA market investigation has changed both the pace and the diligence intensity. We track this carefully and advise owners on how it affects timing, buyer composition and process design. Specialist referral practices attract a separate, narrower but well-funded buyer pool again, including specialist referral consolidators and overseas strategics.",
           "We engage 12 to 24 months before a target exit. In vet specifically, the regulatory environment under the CMA review and the importance of vet retention make the longer preparation window more material than ever. Practices that go to market without addressing vet retention and CMA-driven diligence expectations consistently underperform.",
           "This is not the right fit if your practice is below £5M EV, or if vet retention is in active flux. In both cases we will be straight about why. It is also not the right fit if you are committed to a specific approach already on the table; that is execution support, which fits a different mandate.",
@@ -237,10 +237,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "care home and domiciliary care",
     title: "Care Home & Domiciliary Care M&A Adviser | Mastella Advisory",
     metaDescription:
-      "Selling a UK care home group or domiciliary care business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sales process.",
+      "Selling a UK care home group or domiciliary care business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sales process.",
     h1: "Selling a care home or domiciliary care business in the UK",
     intro:
-      "We advise UK owners of care home groups and domiciliary / live-in care businesses on confidential sales. Senior-led, off-market, in the £5M to £50M EV segment.",
+      "We advise UK owners of care home groups and domiciliary / live-in care businesses on confidential sales. Senior-led, off-market, in the £5M to £100M EV segment.",
     heroSubtitle:
       "OpCo/PropCo structuring is worth exploring for freehold-heavy portfolios, often produces stronger total outcomes than single-buyer sales.",
     faqs: [
@@ -272,9 +272,9 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which care home and domiciliary care businesses does Mastella Advisory advise?",
-        cover: ["Care home groups and domiciliary providers £5M to £50M EV"],
+        cover: ["Care home groups and domiciliary providers £5M to £100M EV"],
         body: [
-          "You own a UK care home group or a domiciliary / live-in care business worth between £5M and £50M in enterprise value. A regional residential or nursing care group of three to fifteen homes. A domiciliary care business with hourly and live-in services. A specialist provider (complex needs, dementia, learning disability, mental health residential). Most likely some combination of private-pay, Local Authority funded and CCG / ICB contracted revenue.",
+          "You own a UK care home group or a domiciliary / live-in care business worth between £5M and £100M in enterprise value. A regional residential or nursing care group of three to fifteen homes. A domiciliary care business with hourly and live-in services. A specialist provider (complex needs, dementia, learning disability, mental health residential). Most likely some combination of private-pay, Local Authority funded and CCG / ICB contracted revenue.",
           "The buyer pool is segmented. PE-backed consolidators dominate domiciliary care acquisitions. Larger strategic care operators acquire across both residential and domiciliary. Freehold-heavy residential portfolios attract a separate property-led buyer pool (REIT-style investors, OpCo/PropCo specialists, and infrastructure-style capital) willing to pay premium pricing for the property and lease the operating business back. The right process design unlocks both pools simultaneously.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in care (addressing CQC standing across every site, documenting occupancy and payer mix trajectories, surfacing payment model performance, and (for freehold-heavy portfolios) preparing the property and operating business to be sold separately or together) takes time.",
           "This is not the right fit if your business is below £5M EV, or if CQC standing is unresolved at material sites. In both cases the readiness phase comes first. It is also not the right fit if you are committed to a specific bilateral approach already; that is a different mandate.",
@@ -321,10 +321,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "mental health",
     title: "Mental Health Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK mental health services business worth £5M to £50M? Senior-led M&A advisory across CAMHS, adult mental health and addiction services.",
+      "Selling a UK mental health services business worth £5M to £100M? Senior-led M&A advisory across CAMHS, adult mental health and addiction services.",
     h1: "Selling a mental health services business in the UK",
     intro:
-      "We advise UK owners of mental health services businesses (adult, CAMHS, addiction, eating disorder and forensic services) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of mental health services businesses (adult, CAMHS, addiction, eating disorder and forensic services) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Concentrated, well-funded buyer pool: PE consolidators very active in CAMHS and complex-needs adult provision.",
     faqs: [
@@ -357,11 +357,11 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
       {
         heading: "Which mental health services businesses does Mastella Advisory advise?",
         cover: [
-          "Mental health providers £5M to £50M EV",
+          "Mental health providers £5M to £100M EV",
           "Adult, CAMHS, addiction, eating disorder, forensic",
         ],
         body: [
-          "You own a UK mental health services business worth between £5M and £50M in enterprise value. An adult mental health provider with NHS-contracted and private revenue. A CAMHS provider with inpatient or community services. A specialist provider in addiction, eating disorder, or complex needs. A forensic mental health operator. Most likely a mix of NHS / ICB contracted income, insurer-funded private revenue, and direct private pay.",
+          "You own a UK mental health services business worth between £5M and £100M in enterprise value. An adult mental health provider with NHS-contracted and private revenue. A CAMHS provider with inpatient or community services. A specialist provider in addiction, eating disorder, or complex needs. A forensic mental health operator. Most likely a mix of NHS / ICB contracted income, insurer-funded private revenue, and direct private pay.",
           "The buyer pool is unusually concentrated and well-funded for the size of the sector. PE-backed mental health consolidators have been very active over the last three years, particularly in CAMHS and complex-needs adult provision. Strategic acquirers include larger UK healthcare groups and a small number of overseas strategics. The narrower the buyer pool, the more buyer mapping accuracy matters.",
           "We engage 12 to 24 months before a target exit. The longer window matters because regulated and contractual diligence in this sector runs on longer calendars than most, and because clinician retention, the single biggest diligence concern, takes time to build out properly.",
           "This is not the right fit if your business is below £5M EV or if CQC / Ofsted standing is unresolved at material sites. In both cases the readiness phase is the place to start. It is also not the right fit if you are committed to a specific buyer's approach; that is a different mandate.",
@@ -411,10 +411,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "occupational health",
     title: "Occupational Health M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK occupational health business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential process for owner-managed OH providers.",
+      "Selling a UK occupational health business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed OH providers.",
     h1: "Selling an occupational health business in the UK",
     intro:
-      "We advise UK owners of occupational health providers on confidential sales. Senior-led, off-market, focused on the £5M to £50M EV segment.",
+      "We advise UK owners of occupational health providers on confidential sales. Senior-led, off-market, focused on the £5M to £100M EV segment.",
     heroSubtitle:
       "Corporate wellbeing consolidators, insurer-backed platforms, adjacent corporate-services strategics: three distinct pools.",
     faqs: [
@@ -446,9 +446,9 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which occupational health businesses does Mastella Advisory advise?",
-        cover: ["UK OH providers £5M to £50M EV"],
+        cover: ["UK OH providers £5M to £100M EV"],
         body: [
-          "You own a UK occupational health provider worth between £5M and £50M in enterprise value. A corporate OH provider serving mid-market and enterprise clients. An integrated wellbeing platform with OH at its core. A specialist provider (industrial OH, sector-specific compliance). Most likely a mix of multi-year contracted corporate clients, insurer-channelled referrals, and a growing telehealth or remote-assessment component.",
+          "You own a UK occupational health provider worth between £5M and £100M in enterprise value. A corporate OH provider serving mid-market and enterprise clients. An integrated wellbeing platform with OH at its core. A specialist provider (industrial OH, sector-specific compliance). Most likely a mix of multi-year contracted corporate clients, insurer-channelled referrals, and a growing telehealth or remote-assessment component.",
           "The buyer pool sits across PE-backed consolidators in the wellbeing and corporate health space, larger insurer-backed health platforms expanding their OH capability, and a small number of strategic acquirers in adjacent corporate services. Tech-enabled OH platforms attract a deeper and more international buyer pool than traditional clinician-led OH businesses.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in OH (strengthening contract tail, documenting technology integration depth, and addressing clinician retention on key contracts) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if your business is heavily dependent on one or two anchor clients without long contract tails; that diligence position is fixable but takes time and is better addressed before any process.",
@@ -490,10 +490,10 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     nameLower: "specialist clinic",
     title: "Specialist Clinics M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK specialist clinic group worth £5M to £50M? Senior-led M&A advisory across aesthetic, fertility, eye care and specialist medical clinics.",
+      "Selling a UK specialist clinic group worth £5M to £100M? Senior-led M&A advisory across aesthetic, fertility, eye care and specialist medical clinics.",
     h1: "Selling a specialist clinic group in the UK",
     intro:
-      "We advise UK owners of specialist clinic groups (aesthetic, fertility, eye care, dermatology, specialist medical) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of specialist clinic groups (aesthetic, fertility, eye care, dermatology, specialist medical) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Brand equity, clinical governance and clinician retention drive multiples in specialist clinics: 8 to 12x EBITDA typical.",
     faqs: [
@@ -526,11 +526,11 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
       {
         heading: "Which specialist clinics does Mastella Advisory advise?",
         cover: [
-          "Specialist clinic groups £5M to £50M EV",
+          "Specialist clinic groups £5M to £100M EV",
           "Aesthetic, fertility, eye care, dermatology, specialist medical",
         ],
         body: [
-          "You own a UK specialist clinic group worth between £5M and £50M in enterprise value. An aesthetic group with multi-site footprint and a strong brand. A fertility platform with established clinical results and a recognisable consultant team. An eye care or ophthalmology group. A dermatology platform. A specialist medical group in another defined sub-niche (pain, gastroenterology, women's health, men's health).",
+          "You own a UK specialist clinic group worth between £5M and £100M in enterprise value. An aesthetic group with multi-site footprint and a strong brand. A fertility platform with established clinical results and a recognisable consultant team. An eye care or ophthalmology group. A dermatology platform. A specialist medical group in another defined sub-niche (pain, gastroenterology, women's health, men's health).",
           "The buyer pool is segmented by sub-sector and well-funded across the board. PE-backed consolidators are active in every specialist clinic sub-segment, each with distinct strategies on geography, sub-sector and integration. Strategic acquirers include larger UK healthcare groups expanding their capability, and overseas strategics in fast-growing segments like aesthetics and fertility. The buyer composition for an aesthetic group looks very different from a fertility platform or an eye care chain.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in specialist clinics (strengthening the brand and digital marketing engine, documenting clinical governance, addressing senior clinician retention, and (for aesthetics specifically) demonstrating sustainable customer acquisition economics) takes time.",
           "This is not the right fit if your business is below £5M EV, or if CQC standing is in active remediation. In both cases the readiness phase is the place to start. It is also not the right fit if you are already committed to accepting a specific buyer's approach; that is a different mandate.",

@@ -11,10 +11,10 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "vertical SaaS",
     title: "Vertical SaaS M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK vertical SaaS business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential process for owner-managed SaaS founders.",
+      "Selling a UK vertical SaaS business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential process for owner-managed SaaS founders.",
     h1: "Selling a vertical SaaS business in the UK",
     intro:
-      "We advise UK owners of vertical SaaS businesses on confidential sales and growth-capital rounds. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of vertical SaaS businesses on confidential sales and growth-capital rounds. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "NRR, rule of 40 and CAC payback drive the multiple: 3 to 8x ARR range, with founder-dependency the primary flag.",
     faqs: [
@@ -46,9 +46,9 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which vertical SaaS businesses does Mastella Advisory advise?",
-        cover: ["Vertical SaaS founders £5M to £50M EV"],
+        cover: ["Vertical SaaS founders £5M to £100M EV"],
         body: [
-          "You are the founder or majority shareholder of a UK vertical SaaS business worth between £5M and £50M in enterprise value. A software platform serving a defined industry vertical with deep workflow capability. ARR somewhere between £2M and £20M. EBITDA-positive at scale, or growth-stage with a credible path to profitability. A senior team behind you that can run the business if you stepped back, or a team that needs building out.",
+          "You are the founder or majority shareholder of a UK vertical SaaS business worth between £5M and £100M in enterprise value. A software platform serving a defined industry vertical with deep workflow capability. ARR somewhere between £2M and £20M. EBITDA-positive at scale, or growth-stage with a credible path to profitability. A senior team behind you that can run the business if you stepped back, or a team that needs building out.",
           "The buyer pool for UK vertical SaaS is well-funded and increasingly international. PE-backed consolidators in each vertical have been active across the lower mid-market. Larger horizontal SaaS platforms acquire vertical-specific capability. US and Nordic strategics acquire UK vertical SaaS businesses for UK and European footprint. Sub-vertical specialism matters significantly: buyer composition for vertical SaaS in legal looks very different from vertical SaaS in property, healthcare or financial services.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in vertical SaaS (cleaning up SaaS metrics, addressing founder dependency, surfacing organic vs acquired ARR cleanly, and demonstrating cohort durability) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if founder dependency on technical or commercial leadership is high and no preparation work has been done; in that case the readiness phase is the place to start, before any process.",
@@ -96,10 +96,10 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "IT MSP",
     title: "IT MSP M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK IT MSP worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed managed service providers.",
+      "Selling a UK IT MSP worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed managed service providers.",
     h1: "Selling an IT MSP in the UK",
     intro:
-      "We advise UK owners of IT managed service providers (fully-managed MSPs, MSSP, cloud-focused MSPs) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of IT managed service providers (fully-managed MSPs, MSSP, cloud-focused MSPs) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Contracted MRR mix and tech-stack standardisation: the two items that separate premium MSP outcomes from median.",
     faqs: [
@@ -132,11 +132,11 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
       {
         heading: "Which IT managed service providers does Mastella Advisory advise?",
         cover: [
-          "UK MSP owners £5M to £50M EV",
+          "UK MSP owners £5M to £100M EV",
           "Fully-managed, MSSP, cloud-focused",
         ],
         body: [
-          "You own a UK IT managed service provider worth between £5M and £50M in enterprise value. A fully-managed MSP serving mid-market clients. An MSSP with strong cyber capability and accreditations. A cloud-focused MSP with deep Azure or AWS specialism. A specialist sub-vertical MSP (legal IT, healthcare IT, financial services IT). Most likely a recurring MRR book with growth through cross-sell, supported by project revenue.",
+          "You own a UK IT managed service provider worth between £5M and £100M in enterprise value. A fully-managed MSP serving mid-market clients. An MSSP with strong cyber capability and accreditations. A cloud-focused MSP with deep Azure or AWS specialism. A specialist sub-vertical MSP (legal IT, healthcare IT, financial services IT). Most likely a recurring MRR book with growth through cross-sell, supported by project revenue.",
           "The UK MSP M&A market has been one of the most active sub-segments of tech-enabled services over the last three years. PE-backed MSP consolidators are very active in the lower mid-market. Larger MSPs execute buy-and-build for capability or geographic fill-in. Strategic technology services groups acquire MSP capability to extend their offering. Overseas MSP consolidators acquire UK platforms for UK and European footprint.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in MSP (strengthening contracted MRR position, addressing customer concentration, standardising the tech stack across the client base, and surfacing recurring vs project revenue cleanly) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if more than 50% of revenue is project rather than recurring; that mix is fixable but needs readiness work, not just a process.",
@@ -182,10 +182,10 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "digital agency",
     title: "Digital Agency M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK digital agency worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale for performance, brand and product agency owners.",
+      "Selling a UK digital agency worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for performance, brand and product agency owners.",
     h1: "Selling a digital agency in the UK",
     intro:
-      "We advise UK owners of digital agencies (performance, brand, product, specialist tech) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of digital agencies (performance, brand, product, specialist tech) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Retainer mix and specialist capability drive the multiple: 5 to 8x EBITDA with premium for defensible vertical depth.",
     faqs: [
@@ -217,9 +217,9 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which digital agencies does Mastella Advisory advise?",
-        cover: ["UK digital agency owners £5M to £50M EV"],
+        cover: ["UK digital agency owners £5M to £100M EV"],
         body: [
-          "You own a UK digital agency worth between £5M and £50M in enterprise value. A performance marketing specialist with deep paid media capability. A brand or creative agency with a recognised reputation. A product and engineering agency building software for client brands. A specialist tech agency in MarTech, e-commerce, or platform engineering. Most likely a mix of retainer and project revenue with a recognisable client book.",
+          "You own a UK digital agency worth between £5M and £100M in enterprise value. A performance marketing specialist with deep paid media capability. A brand or creative agency with a recognised reputation. A product and engineering agency building software for client brands. A specialist tech agency in MarTech, e-commerce, or platform engineering. Most likely a mix of retainer and project revenue with a recognisable client book.",
           "The buyer pool sits across larger UK and overseas agency groups acquiring for capability or specialism, PE consolidators in defined agency niches (performance, programmatic, MarTech-adjacent, e-commerce), and technology services groups for tech-adjacent agencies. The agency M&A market has matured materially, with sophisticated buyers expecting metric-led IM presentation rather than creative-led pitch.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in agencies (strengthening retainer mix, addressing client concentration, surfacing specialist capability cleanly, documenting senior talent retention, and demonstrating margin discipline) takes time.",
           "This is not the right fit if your business is below £5M EV, or if margin discipline has been deteriorating despite revenue growth. In the latter case the readiness phase is the place to start.",
@@ -262,10 +262,10 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "data and analytics services",
     title: "Data & Analytics M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK data or analytics services business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale process.",
+      "Selling a UK data or analytics services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process.",
     h1: "Selling a data or analytics services business in the UK",
     intro:
-      "We advise UK owners of data and analytics services businesses (data engineering, analytics consulting, BI / visualisation, data science) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of data and analytics services businesses (data engineering, analytics consulting, BI / visualisation, data science) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "Snowflake Elite and Databricks Champion tier command multiple premium: buyers split Big Four, PE and US strategics.",
     faqs: [
@@ -325,9 +325,9 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which data and analytics services businesses does Mastella Advisory advise?",
-        cover: ["Data and analytics services owners £5M to £50M EV"],
+        cover: ["Data and analytics services owners £5M to £100M EV"],
         body: [
-          "You own a UK data and analytics services business worth between £5M and £50M in enterprise value. A specialist data engineering firm building data platforms for enterprise clients. An analytics consulting practice. A BI and visualisation specialist with deep tool expertise. A data science consultancy. A combined data and platform business with embedded software components. Most likely a mix of project, programmatic and (increasingly) managed-service revenue with a recognised client book.",
+          "You own a UK data and analytics services business worth between £5M and £100M in enterprise value. A specialist data engineering firm building data platforms for enterprise clients. An analytics consulting practice. A BI and visualisation specialist with deep tool expertise. A data science consultancy. A combined data and platform business with embedded software components. Most likely a mix of project, programmatic and (increasingly) managed-service revenue with a recognised client book.",
           "The buyer pool is increasingly international. Larger strategic consulting groups acquire data and analytics capability. Technology services groups acquire to extend their delivery model. PE consolidators in defined data and analytics niches have become active. Larger overseas data platforms acquire UK specialists for UK and European footprint. Embedded platform IP attracts a wider buyer pool including software acquirers.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in data and analytics services (strengthening recurring and managed-service revenue, addressing specialist talent retention, documenting methodology and platform IP cleanly, and (where embedded software exists) surfacing the platform component properly) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if more than 40% of revenue depends on one or two senior data scientists without engaged retention arrangements; that is fixable but needs readiness work.",
@@ -392,10 +392,10 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "cybersecurity services",
     title: "Cybersecurity Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK cybersecurity services business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed cyber firms.",
+      "Selling a UK cybersecurity services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale for owner-managed cyber firms.",
     h1: "Selling a cybersecurity services business in the UK",
     intro:
-      "We advise UK owners of cybersecurity services businesses (MSSP, consulting, GRC, penetration testing, SOC) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of cybersecurity services businesses (MSSP, consulting, GRC, penetration testing, SOC) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "NCSC, CREST and government framework positions are the barriers to entry: multiples reach 7 to 12x EBITDA at premium.",
     faqs: [
@@ -427,9 +427,9 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which cybersecurity services businesses does Mastella Advisory advise?",
-        cover: ["UK cyber services owners £5M to £50M EV"],
+        cover: ["UK cyber services owners £5M to £100M EV"],
         body: [
-          "You own a UK cybersecurity services business worth between £5M and £50M in enterprise value. An MSSP with a strong managed SOC capability. A specialist cyber consulting practice. A GRC specialist with strong audit and compliance revenue. A penetration testing and red-team specialist. An OT / industrial cybersecurity specialist. Most likely a mix of contracted MRR (managed services) and project revenue with sector and accreditation specialism.",
+          "You own a UK cybersecurity services business worth between £5M and £100M in enterprise value. An MSSP with a strong managed SOC capability. A specialist cyber consulting practice. A GRC specialist with strong audit and compliance revenue. A penetration testing and red-team specialist. An OT / industrial cybersecurity specialist. Most likely a mix of contracted MRR (managed services) and project revenue with sector and accreditation specialism.",
           "The buyer pool for UK cybersecurity services has been one of the most active in tech-enabled services over the last three years. PE consolidators specifically focused on cyber acquire across MSSPs, GRC and specialist consulting. Larger MSSPs execute buy-and-build for capability or geographic fill-in. Strategic technology services groups acquire cyber capability to extend their offering. Overseas cyber strategics, particularly US and Israeli, acquire UK platforms for UK and European footprint.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in cyber (strengthening contracted MRR, addressing accreditation depth, surfacing specialist capability cleanly, and documenting senior talent retention) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if more than 60% of revenue is project-based without a clear managed-service trajectory; that mix is fixable but needs readiness work.",
@@ -472,10 +472,10 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     nameLower: "AI and ML services",
     title: "AI & ML Services M&A Adviser UK | Mastella Advisory",
     metaDescription:
-      "Selling a UK AI or machine learning services business worth £5M to £50M? Senior-led, off-market M&A advisory. Confidential sale process.",
+      "Selling a UK AI or machine learning services business worth £5M to £100M? Senior-led, off-market M&A advisory. Confidential sale process.",
     h1: "Selling an AI or ML services business in the UK",
     intro:
-      "We advise UK owners of AI and machine learning services businesses (applied AI consulting, ML engineering, AI product / platform) on confidential sales. Senior-led in the £5M to £50M EV segment.",
+      "We advise UK owners of AI and machine learning services businesses (applied AI consulting, ML engineering, AI product / platform) on confidential sales. Senior-led in the £5M to £100M EV segment.",
     heroSubtitle:
       "AI-native positioning vs disintermediation risk: buyer diligence now sharply distinguishes wrappers from applied capability.",
     faqs: [
@@ -505,7 +505,7 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
       },
       {
         q: "What is AI M&A consulting and who does it in the UK?",
-        a: "AI M&A consulting usually means one of two things. First: strategy consulting to companies that are considering AI-driven acquisitions or divestments in their own business. That work sits primarily inside the Big Four's AI transformation practices, Accenture, and specialist strategy houses. Second: M&A advisory to AI and ML services companies themselves: helping AI founders sell, raise growth capital or acquire competitors. Mastella works in the second definition, specifically for UK AI and ML services businesses worth £5M to £50M in enterprise value. The two disciplines require different skill sets and rarely sit in the same firm.",
+        a: "AI M&A consulting usually means one of two things. First: strategy consulting to companies that are considering AI-driven acquisitions or divestments in their own business. That work sits primarily inside the Big Four's AI transformation practices, Accenture, and specialist strategy houses. Second: M&A advisory to AI and ML services companies themselves: helping AI founders sell, raise growth capital or acquire competitors. Mastella works in the second definition, specifically for UK AI and ML services businesses worth £5M to £100M in enterprise value. The two disciplines require different skill sets and rarely sit in the same firm.",
       },
       {
         q: "Who is the best M&A adviser for AI companies in the UK?",
@@ -535,9 +535,9 @@ export const TECH_ENABLED_NICHES: NicheLanding[] = [
     contentTodos: [
       {
         heading: "Which AI and machine learning services businesses does Mastella Advisory advise?",
-        cover: ["UK AI and ML services owners £5M to £50M EV"],
+        cover: ["UK AI and ML services owners £5M to £100M EV"],
         body: [
-          "You own a UK AI or machine learning services business worth between £5M and £50M in enterprise value. An applied AI consultancy with deep ML engineering capability. A specialist AI product or platform business with embedded software components. A specialist computer vision, NLP or specialist ML domain business. A specialist AI-augmented services business in a defined vertical. Most likely a mix of project, programmatic, and (increasingly) platform-based revenue with a recognised client book.",
+          "You own a UK AI or machine learning services business worth between £5M and £100M in enterprise value. An applied AI consultancy with deep ML engineering capability. A specialist AI product or platform business with embedded software components. A specialist computer vision, NLP or specialist ML domain business. A specialist AI-augmented services business in a defined vertical. Most likely a mix of project, programmatic, and (increasingly) platform-based revenue with a recognised client book.",
           "The buyer pool is moving quickly. Larger consulting groups acquire AI / ML capability to extend their delivery model. Strategic technology platforms acquire applied AI capability for product integration. PE consolidators in defined applied AI niches have emerged over the last 18 months. Overseas strategics, particularly US, acquire UK platforms for UK and European applied AI capability.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in AI / ML (strengthening platform IP positioning, addressing senior talent retention, surfacing proprietary methodology cleanly, and framing AI-native positioning honestly) takes time.",
           "This is not the right fit if your business is below £5M EV. It is also not the right fit if AI-native positioning is hype-led rather than genuine; buyers diligence this carefully and over-claiming damages credibility.",
