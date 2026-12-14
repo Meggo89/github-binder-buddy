@@ -93,6 +93,8 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
       { label: "Sector report: UK facilities management and cleaning M&A 2026: an owner's guide to the sale market", href: "/insights/facilities-management-cleaning-ma-2026/" },
       { label: "Sector report: Selling a UK fire, security or life-safety services business in 2026: who is buying and what they pay", href: "/insights/fire-security-life-safety-ma-2026/" },
       { label: "Sector report: Selling a UK waste management or environmental services business in 2026: who is buying and what they pay", href: "/insights/waste-environmental-services-ma-2026/" },
+      { label: "Sector report: Selling a UK lift, door or access maintenance business in 2026: who is buying and what they pay", href: "/insights/lifts-doors-access-maintenance-ma-2026/" },
+      { label: "Sector report: Selling a UK grounds maintenance, landscaping or tree care business in 2026: who is buying and what they pay", href: "/insights/grounds-maintenance-landscaping-arboriculture-ma-2026/" },
     ],
     pillarSlug: "business-services",
     name: "Facilities management",
@@ -179,6 +181,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
     slug: "cleaning-services",
     reportCallouts: [
       { label: "Sector report: UK facilities management and cleaning M&A 2026: an owner's guide to the sale market", href: "/insights/facilities-management-cleaning-ma-2026/" },
+      { label: "Sector report: Selling a UK pest control, hygiene or washroom services business in 2026: who is buying and what they pay", href: "/insights/pest-control-hygiene-washroom-ma-2026/" },
     ],
     pillarSlug: "business-services",
     name: "Cleaning services",

@@ -17,6 +17,11 @@ export type SectorGroup = (typeof SECTOR_GROUPS)[number];
 export type SectorReportMeta = { label: string; descriptor: string; group: SectorGroup };
 
 export const SECTOR_REPORTS: Record<string, SectorReportMeta> = {
+  'community-pharmacy-ma-2026': { label: 'Community pharmacy', descriptor: 'Single pharmacies, pharmacy groups, online and care home pharmacy services', group: 'Health, care and education' },
+  'dental-optical-specialist-clinics-ma-2026': { label: 'Dental, optical and specialist clinics', descriptor: 'Dental practices and laboratories, opticians, hearing care, fertility, aesthetics and physiotherapy clinics', group: 'Health, care and education' },
+  'grounds-maintenance-landscaping-arboriculture-ma-2026': { label: 'Grounds maintenance, landscaping and arboriculture', descriptor: 'Grounds maintenance contractors, landscapers, tree surgeons and vegetation management', group: 'Business services' },
+  'lifts-doors-access-maintenance-ma-2026': { label: 'Lifts, doors and access maintenance', descriptor: 'Lift and escalator maintenance, industrial doors, gates, shutters, stairlifts and facade access', group: 'Property, construction and building services' },
+  'pest-control-hygiene-washroom-ma-2026': { label: 'Pest control, hygiene and washroom services', descriptor: 'Pest control contractors, bird and wildlife control, washroom, hygiene and specialist cleaning services', group: 'Business services' },
   'environmental-ecology-consultancy-ma-2026': { label: 'Environmental and ecology consultancy', descriptor: 'Ecology and arboriculture practices, environmental consultancies, site investigation, remediation and carbon advisory', group: 'Property, construction and building services' },
   'hr-payroll-health-safety-compliance-ma-2026': { label: 'HR, payroll and health and safety', descriptor: 'HR and employment law advisers, health and safety consultancies, payroll bureaux, benefits and screening firms', group: 'Business services' },
   'testing-inspection-certification-ma-2026': { label: 'Testing, inspection and certification', descriptor: 'Testing laboratories, inspection and NDT firms, certification bodies, building control and asbestos testing', group: 'Industrial and manufacturing' },

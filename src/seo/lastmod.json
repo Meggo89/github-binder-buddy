@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "b1397c845ad9032c",
+    "hash": "853fe26e2fb6924f",
     "lastmod": "2026-12-14"
   },
   "/about/": {
@@ -24,7 +24,7 @@
     "lastmod": "2026-11-26"
   },
   "/insights/": {
-    "hash": "28dc217c32823a63",
+    "hash": "e54232bf9f221ef3",
     "lastmod": "2026-12-14"
   },
   "/insights/12-months-before-you-sell/": {
@@ -63,6 +63,10 @@
     "hash": "08b6aa71489a48e2",
     "lastmod": "2026-12-04"
   },
+  "/insights/community-pharmacy-ma-2026/": {
+    "hash": "b82464a6c3a72646",
+    "lastmod": "2026-12-14"
+  },
   "/insights/comprehensive-guide-business-exits/": {
     "hash": "4b48284d8561093b",
     "lastmod": "2026-11-26"
@@ -74,6 +78,10 @@
   "/insights/defence-aerospace-supply-chain-ma-2026/": {
     "hash": "673374208bccb87d",
     "lastmod": "2026-12-09"
+  },
+  "/insights/dental-optical-specialist-clinics-ma-2026/": {
+    "hash": "0ef3266f17a23d13",
+    "lastmod": "2026-12-14"
   },
   "/insights/earn-outs-explained-uk/": {
     "hash": "56911575151ba56c",
@@ -135,6 +143,10 @@
     "hash": "cf8b0f6bf6ebfb21",
     "lastmod": "2026-11-26"
   },
+  "/insights/grounds-maintenance-landscaping-arboriculture-ma-2026/": {
+    "hash": "7f9393fce043bfad",
+    "lastmod": "2026-12-14"
+  },
   "/insights/heads-of-terms-what-is-binding/": {
     "hash": "e299c40545450464",
     "lastmod": "2026-11-26"
@@ -142,6 +154,10 @@
   "/insights/healthcare-services-ma-2026/": {
     "hash": "74b5bfaa9de61518",
     "lastmod": "2026-12-04"
+  },
+  "/insights/how-management-buy-out-is-funded-now/": {
+    "hash": "dc0b1841c5abb069",
+    "lastmod": "2026-12-14"
   },
   "/insights/hr-payroll-health-safety-compliance-ma-2026/": {
     "hash": "ce032d245a61b495",
@@ -162,6 +178,10 @@
   "/insights/legal-services-ma-2026/": {
     "hash": "1f46621b046c6878",
     "lastmod": "2026-12-04"
+  },
+  "/insights/lifts-doors-access-maintenance-ma-2026/": {
+    "hash": "227c8908bd872751",
+    "lastmod": "2026-12-14"
   },
   "/insights/logistics-distribution-ma-2026/": {
     "hash": "0aeca7671e61d8d1",
@@ -186,6 +206,10 @@
   "/insights/packaging-ma-2026/": {
     "hash": "4cfce094a876958c",
     "lastmod": "2026-12-04"
+  },
+  "/insights/pest-control-hygiene-washroom-ma-2026/": {
+    "hash": "830b72d3bd2ae2ea",
+    "lastmod": "2026-12-14"
   },
   "/insights/pet-care-animal-health-ma-2026/": {
     "hash": "3be56b289328d694",
@@ -220,7 +244,7 @@
     "lastmod": "2026-11-26"
   },
   "/insights/sector-reports/": {
-    "hash": "8221dea22042c001",
+    "hash": "3beee13f6bf0b7bd",
     "lastmod": "2026-12-14"
   },
   "/insights/sme-valuations-key-considerations/": {
@@ -287,6 +311,10 @@
     "hash": "b3f22e937dfa761a",
     "lastmod": "2026-12-04"
   },
+  "/insights/where-private-company-deals-go-wrong/": {
+    "hash": "0712680c9fcbfa87",
+    "lastmod": "2026-12-14"
+  },
   "/lead-magnet/": {
     "hash": "f2f0044c3a221ee6",
     "lastmod": "2026-11-26"
@@ -312,16 +340,16 @@
     "lastmod": "2026-12-09"
   },
   "/sectors/business-services/": {
-    "hash": "18c3de436a446725",
+    "hash": "6ae7d287dc5b155a",
     "lastmod": "2026-12-14"
   },
   "/sectors/business-services/cleaning-services/": {
-    "hash": "6b1ce8be8598a7a6",
-    "lastmod": "2026-12-09"
+    "hash": "f54aae656d640a76",
+    "lastmod": "2026-12-14"
   },
   "/sectors/business-services/facilities-management/": {
-    "hash": "d451a68f8e59071c",
-    "lastmod": "2026-12-09"
+    "hash": "7159134f393108bb",
+    "lastmod": "2026-12-14"
   },
   "/sectors/business-services/hr-payroll-services/": {
     "hash": "5d672a6095a007c4",
@@ -332,16 +360,16 @@
     "lastmod": "2026-12-09"
   },
   "/sectors/healthcare-services/": {
-    "hash": "39b00a5af9762eb6",
-    "lastmod": "2026-12-09"
+    "hash": "02aed67e8975501c",
+    "lastmod": "2026-12-14"
   },
   "/sectors/healthcare-services/care-homes-and-domiciliary-care/": {
-    "hash": "b445324b563c3c05",
-    "lastmod": "2026-12-09"
+    "hash": "1db01bdcf1c7e443",
+    "lastmod": "2026-12-14"
   },
   "/sectors/healthcare-services/dental-practices/": {
-    "hash": "ebfec78916b9ce6d",
-    "lastmod": "2026-12-09"
+    "hash": "01c35ba5fdd1f8d5",
+    "lastmod": "2026-12-14"
   },
   "/sectors/healthcare-services/mental-health-services/": {
     "hash": "0c8afaedeb981d75",
@@ -480,11 +508,11 @@
     "lastmod": "2026-12-09"
   },
   "/services/exit-planning-advisor-uk/": {
-    "hash": "081a029c4f1bb3c7",
+    "hash": "c486b42ccd968ad2",
     "lastmod": "2026-12-14"
   },
   "/services/exit-readiness-assessment/": {
-    "hash": "014b7a54a61e2708",
+    "hash": "b1460ec55ff3e424",
     "lastmod": "2026-12-14"
   },
   "/services/growth-capital-advisor-uk/": {

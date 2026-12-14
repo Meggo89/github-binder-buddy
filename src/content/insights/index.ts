@@ -1,3 +1,10 @@
+import reportLiftsDoorsAccessMaintenance from './lifts-doors-access-maintenance-ma-2026';
+import reportGroundsMaintenanceLandscaping from './grounds-maintenance-landscaping-arboriculture-ma-2026';
+import reportPestControlHygieneWashroom from './pest-control-hygiene-washroom-ma-2026';
+import reportCommunityPharmacy from './community-pharmacy-ma-2026';
+import reportDentalOpticalSpecialistClinics from './dental-optical-specialist-clinics-ma-2026';
+import whereDealsGoWrong from './where-private-company-deals-go-wrong';
+import howMboIsFundedNow from './how-management-buy-out-is-funded-now';
 import fiveYearsAfterTheSale from './five-years-after-the-sale-55-uk-businesses';
 import waitOrSellTwentyYears from './wait-or-sell-twenty-years-of-uk-deal-data';
 import reportHrPayrollHealthSafetyCompliance from './hr-payroll-health-safety-compliance-ma-2026';
@@ -67,7 +74,8 @@ import type { Article } from './types';
 export type { Article };
 export { INSIGHT_LINKS } from './related';
 
-// Display order: newest first. The three sector reports and two research articles of 14 December 2026 lead,
+// Display order: newest first. The five sector reports and two research articles of 14 December 2026 lead,
+// then the three sector reports and two research articles of 14 December 2026 (first batch),
 // then the seven sector reports of 9 December 2026, then the fourteen
 // sector reports of 26 November 2026, then the five
 // sector reports of 23 November 2026, then the fifteen
@@ -75,6 +83,13 @@ export { INSIGHT_LINKS } from './related';
 // articles published earlier in November 2026, then the five pillar articles from August 2026,
 // then the earlier long-form pieces.
 export const articles: Article[] = [
+  reportLiftsDoorsAccessMaintenance,
+  reportGroundsMaintenanceLandscaping,
+  reportPestControlHygieneWashroom,
+  reportCommunityPharmacy,
+  reportDentalOpticalSpecialistClinics,
+  whereDealsGoWrong,
+  howMboIsFundedNow,
   reportHrPayrollHealthSafetyCompliance,
   reportTestingInspectionCertification,
   reportEnvironmentalEcologyConsultancy,

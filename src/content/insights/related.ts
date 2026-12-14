@@ -8,6 +8,34 @@ export type InsightLinks = {
 };
 
 export const INSIGHT_LINKS: Record<string, InsightLinks> = {
+  'lifts-doors-access-maintenance-ma-2026': {
+    pillarSlug: 'business-services',
+    related: ['fire-security-life-safety-ma-2026', 'building-services-compliance-ma-2026', 'facilities-management-cleaning-ma-2026'],
+  },
+  'grounds-maintenance-landscaping-arboriculture-ma-2026': {
+    pillarSlug: 'business-services',
+    related: ['facilities-management-cleaning-ma-2026', 'waste-environmental-services-ma-2026', 'building-services-compliance-ma-2026'],
+  },
+  'pest-control-hygiene-washroom-ma-2026': {
+    pillarSlug: 'business-services',
+    related: ['facilities-management-cleaning-ma-2026', 'building-services-compliance-ma-2026', 'waste-environmental-services-ma-2026'],
+  },
+  'community-pharmacy-ma-2026': {
+    pillarSlug: 'healthcare-services',
+    related: ['healthcare-services-ma-2026', 'dental-optical-specialist-clinics-ma-2026', 'medical-devices-healthcare-distribution-ma-2026'],
+  },
+  'dental-optical-specialist-clinics-ma-2026': {
+    pillarSlug: 'healthcare-services',
+    related: ['healthcare-services-ma-2026', 'occupational-health-wellbeing-ma-2026', 'pet-care-animal-health-ma-2026'],
+  },
+  'where-private-company-deals-go-wrong': {
+    pillarSlug: 'business-services',
+    related: ['warranties-indemnities-business-sale', 'earn-outs-explained-uk', 'heads-of-terms-what-is-binding'],
+  },
+  'how-management-buy-out-is-funded-now': {
+    pillarSlug: 'business-services',
+    related: ['earn-outs-explained-uk', 'rollover-equity-explained', 'heads-of-terms-what-is-binding'],
+  },
   'hr-payroll-health-safety-compliance-ma-2026': {
     pillarSlug: 'business-services',
     related: ['occupational-health-wellbeing-ma-2026', 'recruitment-staffing-ma-2026', 'testing-inspection-certification-ma-2026'],
