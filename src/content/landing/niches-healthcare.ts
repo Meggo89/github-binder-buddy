@@ -5,6 +5,7 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     slug: "dental-practices",
     reportCallouts: [
       { label: "Sector report: UK healthcare services M&A 2026: what owners should know before they sell", href: "/insights/healthcare-services-ma-2026/" },
+      { label: "Sector report: Selling a UK dental practice, optical business or specialist clinic in 2026: who is buying and what they pay", href: "/insights/dental-optical-specialist-clinics-ma-2026/" },
     ],
     pillarSlug: "healthcare-services",
     name: "Dental practices",
@@ -231,6 +232,7 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
     slug: "care-homes-and-domiciliary-care",
     reportCallouts: [
       { label: "Sector report: UK care and complex care M&A 2026: what owners should know before they sell", href: "/insights/care-complex-care-ma-2026/" },
+      { label: "Sector report: Selling a UK community pharmacy or pharmacy group in 2026: who is buying and what they pay", href: "/insights/community-pharmacy-ma-2026/" },
     ],
     pillarSlug: "healthcare-services",
     name: "Care homes & domiciliary care",
