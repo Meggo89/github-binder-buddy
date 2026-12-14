@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "fb628aa6405a9f0a",
-    "lastmod": "2026-12-09"
+    "hash": "b1397c845ad9032c",
+    "lastmod": "2026-12-14"
   },
   "/about/": {
     "hash": "b10b8af42f443983",
@@ -24,8 +24,8 @@
     "lastmod": "2026-11-26"
   },
   "/insights/": {
-    "hash": "70d57d51bade2f87",
-    "lastmod": "2026-12-09"
+    "hash": "28dc217c32823a63",
+    "lastmod": "2026-12-14"
   },
   "/insights/12-months-before-you-sell/": {
     "hash": "ce046e487bc77bba",
@@ -99,6 +99,10 @@
     "hash": "647959303a5fc0b1",
     "lastmod": "2026-12-04"
   },
+  "/insights/environmental-ecology-consultancy-ma-2026/": {
+    "hash": "94decc6a37eaea4a",
+    "lastmod": "2026-12-14"
+  },
   "/insights/estate-agency-lettings-property-ma-2026/": {
     "hash": "d6393d584c80fc22",
     "lastmod": "2026-12-04"
@@ -114,6 +118,10 @@
   "/insights/fire-security-life-safety-ma-2026/": {
     "hash": "b38c39acddf18ce8",
     "lastmod": "2026-12-04"
+  },
+  "/insights/five-years-after-the-sale-55-uk-businesses/": {
+    "hash": "ffd9ad62675eb38d",
+    "lastmod": "2026-12-14"
   },
   "/insights/food-drink-producers-ma-2026/": {
     "hash": "2b9837b652cdbd34",
@@ -134,6 +142,10 @@
   "/insights/healthcare-services-ma-2026/": {
     "hash": "74b5bfaa9de61518",
     "lastmod": "2026-12-04"
+  },
+  "/insights/hr-payroll-health-safety-compliance-ma-2026/": {
+    "hash": "ce032d245a61b495",
+    "lastmod": "2026-12-14"
   },
   "/insights/human-employment-ai-era/": {
     "hash": "dc69792423239e44",
@@ -208,8 +220,8 @@
     "lastmod": "2026-11-26"
   },
   "/insights/sector-reports/": {
-    "hash": "76dfe9a13e842967",
-    "lastmod": "2026-12-09"
+    "hash": "8221dea22042c001",
+    "lastmod": "2026-12-14"
   },
   "/insights/sme-valuations-key-considerations/": {
     "hash": "7a75554b7c57fb01",
@@ -239,6 +251,10 @@
     "hash": "b61003eddd07014d",
     "lastmod": "2026-12-04"
   },
+  "/insights/testing-inspection-certification-ma-2026/": {
+    "hash": "78693141dc82bc4c",
+    "lastmod": "2026-12-14"
+  },
   "/insights/travel-tour-operators-ma-2026/": {
     "hash": "3178d9730f1ee518",
     "lastmod": "2026-12-04"
@@ -254,6 +270,10 @@
   "/insights/vehicle-fleet-automotive-ma-2026/": {
     "hash": "a57753ffb7bd8d8e",
     "lastmod": "2026-12-04"
+  },
+  "/insights/wait-or-sell-twenty-years-of-uk-deal-data/": {
+    "hash": "acb1def7d916fb12",
+    "lastmod": "2026-12-14"
   },
   "/insights/warranties-indemnities-business-sale/": {
     "hash": "332707d3facdecd5",
@@ -292,8 +312,8 @@
     "lastmod": "2026-12-09"
   },
   "/sectors/business-services/": {
-    "hash": "f05a9a98bd44fd32",
-    "lastmod": "2026-12-09"
+    "hash": "18c3de436a446725",
+    "lastmod": "2026-12-14"
   },
   "/sectors/business-services/cleaning-services/": {
     "hash": "6b1ce8be8598a7a6",
@@ -304,8 +324,8 @@
     "lastmod": "2026-12-09"
   },
   "/sectors/business-services/hr-payroll-services/": {
-    "hash": "4412fc5310ad8520",
-    "lastmod": "2026-12-09"
+    "hash": "5d672a6095a007c4",
+    "lastmod": "2026-12-14"
   },
   "/sectors/business-services/recruitment-agencies/": {
     "hash": "b916ae3948563dae",
@@ -340,12 +360,12 @@
     "lastmod": "2026-12-09"
   },
   "/sectors/light-industrials/": {
-    "hash": "6d9c638760ec32f4",
-    "lastmod": "2026-12-09"
+    "hash": "7d236b2233bac73a",
+    "lastmod": "2026-12-14"
   },
   "/sectors/light-industrials/engineering-services/": {
-    "hash": "a4783c3514c7459d",
-    "lastmod": "2026-12-09"
+    "hash": "3b25d5a0908622d7",
+    "lastmod": "2026-12-14"
   },
   "/sectors/light-industrials/industrial-coatings-and-surface-treatment/": {
     "hash": "84496f5a20862ba1",
@@ -396,8 +416,8 @@
     "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/": {
-    "hash": "6964af5ed8eaeaf9",
-    "lastmod": "2026-12-09"
+    "hash": "56578055e3edc2fa",
+    "lastmod": "2026-12-14"
   },
   "/sectors/professional-services/consulting-practices/": {
     "hash": "6fad0861d49b58ee",
@@ -416,8 +436,8 @@
     "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/surveying-and-property-advisory/": {
-    "hash": "ee92d2fb4b9dc161",
-    "lastmod": "2026-12-09"
+    "hash": "85aa6750d2a5ffbc",
+    "lastmod": "2026-12-14"
   },
   "/sectors/tech-enabled-services/": {
     "hash": "e5847225fd41f9a8",
@@ -460,12 +480,12 @@
     "lastmod": "2026-12-09"
   },
   "/services/exit-planning-advisor-uk/": {
-    "hash": "af8b2c925ac95662",
-    "lastmod": "2026-12-09"
+    "hash": "081a029c4f1bb3c7",
+    "lastmod": "2026-12-14"
   },
   "/services/exit-readiness-assessment/": {
-    "hash": "ede5d3c43be8ca5f",
-    "lastmod": "2026-12-09"
+    "hash": "014b7a54a61e2708",
+    "lastmod": "2026-12-14"
   },
   "/services/growth-capital-advisor-uk/": {
     "hash": "dba62db289ea3740",

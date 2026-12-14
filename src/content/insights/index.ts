@@ -1,3 +1,8 @@
+import fiveYearsAfterTheSale from './five-years-after-the-sale-55-uk-businesses';
+import waitOrSellTwentyYears from './wait-or-sell-twenty-years-of-uk-deal-data';
+import reportHrPayrollHealthSafetyCompliance from './hr-payroll-health-safety-compliance-ma-2026';
+import reportTestingInspectionCertification from './testing-inspection-certification-ma-2026';
+import reportEnvironmentalEcologyConsultancy from './environmental-ecology-consultancy-ma-2026';
 import reportUtilitiesInfrastructureContractors from './utilities-infrastructure-contractors-ma-2026';
 import reportCoachBusPassengerTransport from './coach-bus-passenger-transport-ma-2026';
 import reportElectronicsPhotonicsSemiconductors from './electronics-photonics-semiconductors-ma-2026';
@@ -62,13 +67,19 @@ import type { Article } from './types';
 export type { Article };
 export { INSIGHT_LINKS } from './related';
 
-// Display order: newest first. The seven sector reports of 9 December 2026 lead, then the fourteen
+// Display order: newest first. The three sector reports and two research articles of 14 December 2026 lead,
+// then the seven sector reports of 9 December 2026, then the fourteen
 // sector reports of 26 November 2026, then the five
 // sector reports of 23 November 2026, then the fifteen
 // sector reports of 16 November 2026, then the six
 // articles published earlier in November 2026, then the five pillar articles from August 2026,
 // then the earlier long-form pieces.
 export const articles: Article[] = [
+  reportHrPayrollHealthSafetyCompliance,
+  reportTestingInspectionCertification,
+  reportEnvironmentalEcologyConsultancy,
+  fiveYearsAfterTheSale,
+  waitOrSellTwentyYears,
   reportUtilitiesInfrastructureContractors,
   reportCoachBusPassengerTransport,
   reportElectronicsPhotonicsSemiconductors,

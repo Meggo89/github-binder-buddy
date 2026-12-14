@@ -192,6 +192,7 @@ export const LIGHT_INDUSTRIALS_NICHES: NicheLanding[] = [
       { label: "Sector report: Selling a UK energy services or renewables installation business in 2026: who is buying and what they pay", href: "/insights/energy-services-renewables-ma-2026/" },
       { label: "Sector report: Selling a UK surveying, architecture or building consultancy practice in 2026: who is buying and what they pay", href: "/insights/surveying-architecture-property-consultancy-ma-2026/" },
       { label: "Sector report: Selling a UK utilities or infrastructure contractor in 2026: who is buying and what they pay", href: "/insights/utilities-infrastructure-contractors-ma-2026/" },
+      { label: "Sector report: Selling a UK testing, inspection or certification business in 2026: who is buying and what they pay", href: "/insights/testing-inspection-certification-ma-2026/" },
     ],
     pillarSlug: "light-industrials",
     name: "Engineering services",
