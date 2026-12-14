@@ -8,6 +8,26 @@ export type InsightLinks = {
 };
 
 export const INSIGHT_LINKS: Record<string, InsightLinks> = {
+  'hr-payroll-health-safety-compliance-ma-2026': {
+    pillarSlug: 'business-services',
+    related: ['occupational-health-wellbeing-ma-2026', 'recruitment-staffing-ma-2026', 'testing-inspection-certification-ma-2026'],
+  },
+  'testing-inspection-certification-ma-2026': {
+    pillarSlug: 'light-industrials',
+    related: ['test-measurement-instruments-ma-2026', 'building-services-compliance-ma-2026', 'engineering-technical-services-ma-2026'],
+  },
+  'environmental-ecology-consultancy-ma-2026': {
+    pillarSlug: 'professional-services',
+    related: ['testing-inspection-certification-ma-2026', 'surveying-architecture-property-consultancy-ma-2026', 'waste-environmental-services-ma-2026'],
+  },
+  'five-years-after-the-sale-55-uk-businesses': {
+    pillarSlug: 'business-services',
+    related: ['earn-outs-explained-uk', 'heads-of-terms-what-is-binding', 'wait-or-sell-twenty-years-of-uk-deal-data'],
+  },
+  'wait-or-sell-twenty-years-of-uk-deal-data': {
+    pillarSlug: 'business-services',
+    related: ['badr-changes-april-2027-should-you-sell-before', '12-months-before-you-sell', 'five-years-after-the-sale-55-uk-businesses'],
+  },
   'utilities-infrastructure-contractors-ma-2026': {
     pillarSlug: 'light-industrials',
     related: ['building-services-compliance-ma-2026', 'construction-products-specialist-contractors-ma-2026', 'energy-services-renewables-ma-2026'],

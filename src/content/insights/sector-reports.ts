@@ -17,6 +17,9 @@ export type SectorGroup = (typeof SECTOR_GROUPS)[number];
 export type SectorReportMeta = { label: string; descriptor: string; group: SectorGroup };
 
 export const SECTOR_REPORTS: Record<string, SectorReportMeta> = {
+  'environmental-ecology-consultancy-ma-2026': { label: 'Environmental and ecology consultancy', descriptor: 'Ecology and arboriculture practices, environmental consultancies, site investigation, remediation and carbon advisory', group: 'Property, construction and building services' },
+  'hr-payroll-health-safety-compliance-ma-2026': { label: 'HR, payroll and health and safety', descriptor: 'HR and employment law advisers, health and safety consultancies, payroll bureaux, benefits and screening firms', group: 'Business services' },
+  'testing-inspection-certification-ma-2026': { label: 'Testing, inspection and certification', descriptor: 'Testing laboratories, inspection and NDT firms, certification bodies, building control and asbestos testing', group: 'Industrial and manufacturing' },
   'accountancy-practices-ma-2026': { label: 'Accountancy practices', descriptor: 'Accountancy, tax, bookkeeping and payroll practices', group: 'Financial and professional services' },
   'building-services-compliance-ma-2026': { label: 'Building services and compliance', descriptor: 'M&E contractors, HVAC businesses and compliance and testing firms', group: 'Property, construction and building services' },
   'care-complex-care-ma-2026': { label: 'Care and complex care', descriptor: "Home care, complex care, supported living and children's services", group: 'Health, care and education' },

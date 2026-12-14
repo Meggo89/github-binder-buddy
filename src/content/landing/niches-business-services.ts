@@ -3,6 +3,9 @@ import type { NicheLanding } from "./types";
 export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
   {
     slug: "hr-payroll-services",
+    reportCallouts: [
+      { label: "Sector report: Selling a UK HR, payroll or health and safety services business in 2026: who is buying and what they pay", href: "/insights/hr-payroll-health-safety-compliance-ma-2026/" },
+    ],
     pillarSlug: "business-services",
     name: "HR & payroll services",
     nameLower: "HR and payroll services",
