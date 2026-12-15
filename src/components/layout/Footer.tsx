@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import mastellaLogo from '../../assets/mastella-logo.png';
 import { SECTORS } from '../../content/landing';
+import { SubscribeBlock, SUBSCRIBE_URL } from '../SubscribeBlock';
 
 export function Footer() {
   return (
@@ -25,6 +26,7 @@ export function Footer() {
               <li><Link to="/insights/" className="hover:text-[#FF87B7] transition-colors">Insights</Link></li>
               <li><Link to="/exit-readiness-score/" className="hover:text-[#FF87B7] transition-colors">Free Exit Readiness Score</Link></li>
               <li><Link to="/resources/exit-readiness-scoring/" className="hover:text-[#FF87B7] transition-colors">How we score exit readiness</Link></li>
+              <li><a href={SUBSCRIBE_URL} target="_blank" rel="noopener noreferrer" className="hover:text-[#FF87B7] transition-colors">Newsletter</a></li>
             </ul>
           </div>
           <div>
@@ -58,7 +60,8 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-[#FFFFFF]/10 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#FAF7F2]/60">
+        <SubscribeBlock variant="footer" className="mt-14" />
+        <div className="border-t border-[#FFFFFF]/10 mt-10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#FAF7F2]/60">
           <p>© {new Date().getFullYear()} Mastella Advisory. All rights reserved.</p>
         </div>
       </div>

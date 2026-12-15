@@ -15,6 +15,9 @@ import { FadeIn } from '../components/ui/motion';
 import { SITE } from '../seo/site-meta';
 import { BuyerListForm } from '../components/forms/BuyerListForm';
 import { ScoreBlock } from '../components/landing/ScoreBlock';
+import { SubscribeBlock } from '../components/SubscribeBlock';
+
+const SOURCES_MARKER = '<h2 id="sources">';
 
 export default function InsightArticle() {
   const { slug } = useParams<{ slug: string }>();
@@ -171,12 +174,28 @@ export default function InsightArticle() {
                 </div>
 
                 {/* A <!--FORM:buyer-list--> marker in the content places the buyer-list offer there. */}
-                {article.content.split('<!--FORM:buyer-list-->').map((part, i, parts) => (
-                  <Fragment key={i}>
-                    <div className="prose-article" dangerouslySetInnerHTML={{ __html: part }} />
-                    {i < parts.length - 1 && <BuyerListForm idPrefix={`buyer-list-${i + 1}`} report={article.formReportId ?? article.slug} niches={article.formNiches} />}
-                  </Fragment>
-                ))}
+                {article.content.split('<!--FORM:buyer-list-->').map((part, i, parts) => {
+                  // The newsletter block sits above the sources of a sector report, and at the end of any other article.
+                  const last = i === parts.length - 1;
+                  const sourcesAt = last && reportMeta ? part.indexOf(SOURCES_MARKER) : -1;
+                  return (
+                    <Fragment key={i}>
+                      {sourcesAt >= 0 ? (
+                        <>
+                          <div className="prose-article" dangerouslySetInnerHTML={{ __html: part.slice(0, sourcesAt) }} />
+                          <SubscribeBlock />
+                          <div className="prose-article" dangerouslySetInnerHTML={{ __html: part.slice(sourcesAt) }} />
+                        </>
+                      ) : (
+                        <>
+                          <div className="prose-article" dangerouslySetInnerHTML={{ __html: part }} />
+                          {last && <SubscribeBlock />}
+                        </>
+                      )}
+                      {!last && <BuyerListForm idPrefix={`buyer-list-${i + 1}`} report={article.formReportId ?? article.slug} niches={article.formNiches} />}
+                    </Fragment>
+                  );
+                })}
 
                 {/* Plain-text copy, linked at the foot of the report just below the sources. */}
                 {markdownHref && (
