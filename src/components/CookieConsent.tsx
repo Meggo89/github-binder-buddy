@@ -12,8 +12,8 @@ export function CookieConsent() {
   });
 
   useEffect(() => {
-    // Banner shows once per browser. Google Analytics and Snitcher stay off (no cookies) until the
-    // visitor accepts Analytics; a saved choice was already applied at start-up.
+    // Banner shows once per browser. Google Analytics stays off (no cookies) until the visitor
+    // accepts Analytics; a saved choice was already applied at start-up.
     const saved = readCookiePreferences();
     if (!saved) {
       setShowBanner(true);
