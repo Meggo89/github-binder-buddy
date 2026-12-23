@@ -96,6 +96,7 @@ export const RESOURCES: ResourceLanding[] = [
           "How are fees structured? Fully understand the fee structure, including upfront, monthly retainer, success fee, work fees, expenses, and any minimum charges. A commission-only structure economically pushes firms to take any deal that closes, even at a price below what a structured process would produce, because the commission is what funds the work. A retainer-led structure signals commitment on both sides and aligns the adviser to running the process properly through to the best deal, not just the quickest one. A modest retainer with the bulk of the fee weighted to a successful outcome usually strikes the right balance.",
           "What past transactions have you run in this sector? Specific completed transactions, not generic capability slides. If the firm cannot point to recent completed work in your sector or in directly adjacent sectors, the sector knowledge that drives buyer mapping, diligence anticipation, and structuring decisions may not be there.",
           "What are the three to five things that consistently move outcomes in this sector? A good test of sector knowledge. A senior adviser who actually works in the sector should be able to answer this in concrete terms within two minutes. A generalist firm will give you generic process language.",
+          "If you are weighing whether to use an adviser at all, see [do you need an M&A adviser to sell a £10m business](/insights/do-you-need-an-ma-adviser-to-sell-a-10m-business/).",
         ],
       },
       {

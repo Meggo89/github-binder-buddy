@@ -43,6 +43,7 @@ const article: Article = {
       <p>Adjustments should be consistent across years. If a cost is added back in one year but not in another, the buyer will ask why.</p>
       <h2>What is a quality of earnings review?</h2>
       <p>On larger deals, buyers commission accountants to carry out a quality of earnings review. It tests the adjusted EBITDA, the working capital position and the cash conversion of the business. Some sellers commission their own vendor review before going to market, so that the numbers buyers see have already been tested. For businesses at the upper end of the lower mid-market it can shorten diligence and protect the price.</p>
+      <p>Once adjusted EBITDA is agreed, the buyer's advisers test it against your records, and our guide to <a href="/insights/what-buyers-ask-for-in-due-diligence/">what buyers ask for in due diligence</a> sets out the first-week request list.</p>
       <h2>What should owners do now?</h2>
       <p>Look back over the last three years and list everything you would want to adjust. Then be honest about which items a sceptical buyer would accept. Remove the weak ones from the story before buyers find them, and build the evidence for the strong ones.</p>
       <p>Owners who take two or three years to run the business cleanly, with fewer personal costs and fewer one-offs, often need fewer add-backs at all. A smaller gap between reported and adjusted profit is itself a sign of quality to a buyer.</p>

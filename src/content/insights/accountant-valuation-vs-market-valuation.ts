@@ -91,6 +91,7 @@ const article: Article = {
 
       <p>Buyers, especially PE, run parallel DCF models to sanity-check multiple-based valuations. DCF projects the free cash flow the business is expected to generate over 5 to 10 years, discounts it back to present value at the buyer's required rate of return, and adds a terminal value. Where DCF and comparable multiples produce meaningfully different values, buyers investigate the reasons. DCF is a check, not typically the primary basis for a bid.</p>
 
+      <p>For a worked sector example, see <a href="/insights/what-is-a-uk-fire-and-security-business-worth/">what a UK fire and security business is worth when it sells</a>.</p>
       <h2>The compound effect: what actually drives premium vs discount</h2>
 
       <p>Within any sector's multiple range, what moves an individual business from the median to the top of the range (and vice versa) is not a single factor. It is the compound effect of a small number of structural characteristics that buyers care about:</p>

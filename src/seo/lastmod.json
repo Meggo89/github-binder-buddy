@@ -24,20 +24,20 @@
     "lastmod": "2026-11-26"
   },
   "/insights/": {
-    "hash": "e54232bf9f221ef3",
-    "lastmod": "2026-12-14"
+    "hash": "391b90abdb0935e4",
+    "lastmod": "2026-12-23"
   },
   "/insights/12-months-before-you-sell/": {
-    "hash": "ce046e487bc77bba",
-    "lastmod": "2026-11-26"
+    "hash": "0b9885991e0cb761",
+    "lastmod": "2026-12-23"
   },
   "/insights/accountancy-practices-ma-2026/": {
-    "hash": "ea7a372bd2c2e6c4",
-    "lastmod": "2026-12-04"
+    "hash": "0389673d6d943323",
+    "lastmod": "2026-12-23"
   },
   "/insights/accountant-valuation-vs-market-valuation/": {
-    "hash": "3fefbefc2db63ad8",
-    "lastmod": "2026-11-26"
+    "hash": "c1e8cbf60f752780",
+    "lastmod": "2026-12-23"
   },
   "/insights/ai-in-modern-ma-transactions/": {
     "hash": "fbd1c09d4af1037c",
@@ -52,8 +52,8 @@
     "lastmod": "2026-12-04"
   },
   "/insights/care-complex-care-ma-2026/": {
-    "hash": "06647e2240975f26",
-    "lastmod": "2026-12-04"
+    "hash": "7ce92171791f6f8c",
+    "lastmod": "2026-12-23"
   },
   "/insights/coach-bus-passenger-transport-ma-2026/": {
     "hash": "39aaf911882ba3a9",
@@ -83,13 +83,17 @@
     "hash": "0ef3266f17a23d13",
     "lastmod": "2026-12-14"
   },
+  "/insights/do-you-need-an-ma-adviser-to-sell-a-10m-business/": {
+    "hash": "cf654ab2b8a9c297",
+    "lastmod": "2026-12-23"
+  },
   "/insights/earn-outs-explained-uk/": {
     "hash": "56911575151ba56c",
     "lastmod": "2026-11-26"
   },
   "/insights/ebitda-add-backs-buyers-accept/": {
-    "hash": "51f3c50bac494c6a",
-    "lastmod": "2026-11-26"
+    "hash": "51ea8fcaf3fd2a00",
+    "lastmod": "2026-12-23"
   },
   "/insights/education-training-ma-2026/": {
     "hash": "b5b685d96530b14d",
@@ -98,6 +102,10 @@
   "/insights/electronics-photonics-semiconductors-ma-2026/": {
     "hash": "88472c4323b2be02",
     "lastmod": "2026-12-09"
+  },
+  "/insights/employee-ownership-trust-vs-trade-sale/": {
+    "hash": "97ce58f9b2fc5e11",
+    "lastmod": "2026-12-23"
   },
   "/insights/energy-services-renewables-ma-2026/": {
     "hash": "63d1ead360daf30c",
@@ -148,16 +156,24 @@
     "lastmod": "2026-12-14"
   },
   "/insights/heads-of-terms-what-is-binding/": {
-    "hash": "e299c40545450464",
-    "lastmod": "2026-11-26"
+    "hash": "aa2074430b39fb26",
+    "lastmod": "2026-12-23"
   },
   "/insights/healthcare-services-ma-2026/": {
     "hash": "74b5bfaa9de61518",
     "lastmod": "2026-12-04"
   },
+  "/insights/how-long-does-it-take-to-sell-a-business-uk/": {
+    "hash": "eb1ef727f4e34191",
+    "lastmod": "2026-12-23"
+  },
   "/insights/how-management-buy-out-is-funded-now/": {
     "hash": "dc0b1841c5abb069",
     "lastmod": "2026-12-14"
+  },
+  "/insights/how-to-sell-a-care-business-uk/": {
+    "hash": "9716549356cc32e6",
+    "lastmod": "2026-12-23"
   },
   "/insights/hr-payroll-health-safety-compliance-ma-2026/": {
     "hash": "ce032d245a61b495",
@@ -204,8 +220,8 @@
     "lastmod": "2026-12-04"
   },
   "/insights/packaging-ma-2026/": {
-    "hash": "4cfce094a876958c",
-    "lastmod": "2026-12-04"
+    "hash": "a6aa00f64e630a99",
+    "lastmod": "2026-12-23"
   },
   "/insights/pest-control-hygiene-washroom-ma-2026/": {
     "hash": "830b72d3bd2ae2ea",
@@ -216,8 +232,8 @@
     "lastmod": "2026-12-04"
   },
   "/insights/plant-hire-equipment-rental-ma-2026/": {
-    "hash": "8f3dcc53966fe984",
-    "lastmod": "2026-12-04"
+    "hash": "ad5e4920b25fee03",
+    "lastmod": "2026-12-23"
   },
   "/insights/plastics-rubber-composites-ma-2026/": {
     "hash": "61e034063a375e7c",
@@ -226,6 +242,10 @@
   "/insights/post-merger-integration-success/": {
     "hash": "b4f79065fbfb5849",
     "lastmod": "2026-11-26"
+  },
+  "/insights/prepare-business-for-sale-two-year-plan/": {
+    "hash": "f1de33b8d7e58edb",
+    "lastmod": "2026-12-23"
   },
   "/insights/print-signage-promotional-ma-2026/": {
     "hash": "21f911deb823eb47",
@@ -246,6 +266,18 @@
   "/insights/sector-reports/": {
     "hash": "3beee13f6bf0b7bd",
     "lastmod": "2026-12-14"
+  },
+  "/insights/sell-or-hold-business-inheritance-tax/": {
+    "hash": "c51b0e612f19c8cb",
+    "lastmod": "2026-12-23"
+  },
+  "/insights/selling-a-recruitment-agency-uk/": {
+    "hash": "4f1b06c03b8801a5",
+    "lastmod": "2026-12-23"
+  },
+  "/insights/selling-business-minority-shareholder-uk/": {
+    "hash": "1df2c2348f6a96d7",
+    "lastmod": "2026-12-23"
   },
   "/insights/sme-valuations-key-considerations/": {
     "hash": "7a75554b7c57fb01",
@@ -300,8 +332,8 @@
     "lastmod": "2026-12-14"
   },
   "/insights/warranties-indemnities-business-sale/": {
-    "hash": "332707d3facdecd5",
-    "lastmod": "2026-11-26"
+    "hash": "e3f6b5453ab2e171",
+    "lastmod": "2026-12-23"
   },
   "/insights/waste-environmental-services-ma-2026/": {
     "hash": "1f9e2915138c8cb6",
@@ -310,6 +342,14 @@
   "/insights/wealth-management-ifa-ma-2026/": {
     "hash": "b3f22e937dfa761a",
     "lastmod": "2026-12-04"
+  },
+  "/insights/what-buyers-ask-for-in-due-diligence/": {
+    "hash": "3de6168180a5b5ba",
+    "lastmod": "2026-12-23"
+  },
+  "/insights/what-is-a-uk-fire-and-security-business-worth/": {
+    "hash": "6799a0f08c731dee",
+    "lastmod": "2026-12-23"
   },
   "/insights/where-private-company-deals-go-wrong/": {
     "hash": "0712680c9fcbfa87",
@@ -320,16 +360,16 @@
     "lastmod": "2026-11-26"
   },
   "/privacy-policy/": {
-    "hash": "d7e4a214c679f1c6",
-    "lastmod": "2026-12-01"
+    "hash": "2a7e11e4e7825e68",
+    "lastmod": "2026-12-23"
   },
   "/process/": {
     "hash": "37af8e8ad38f9a44",
     "lastmod": "2026-12-09"
   },
   "/resources/business-broker-vs-m-a-advisor/": {
-    "hash": "872ca19d86922ae5",
-    "lastmod": "2026-12-09"
+    "hash": "82adf95afb21603b",
+    "lastmod": "2026-12-23"
   },
   "/resources/exit-readiness-scoring/": {
     "hash": "8c20d8cc57bf8f31",
@@ -356,16 +396,16 @@
     "lastmod": "2026-12-14"
   },
   "/sectors/business-services/recruitment-agencies/": {
-    "hash": "b916ae3948563dae",
-    "lastmod": "2026-12-09"
+    "hash": "cdabc77a5f5204de",
+    "lastmod": "2026-12-23"
   },
   "/sectors/healthcare-services/": {
     "hash": "02aed67e8975501c",
     "lastmod": "2026-12-14"
   },
   "/sectors/healthcare-services/care-homes-and-domiciliary-care/": {
-    "hash": "1db01bdcf1c7e443",
-    "lastmod": "2026-12-14"
+    "hash": "43407c6a4d3a9dbc",
+    "lastmod": "2026-12-23"
   },
   "/sectors/healthcare-services/dental-practices/": {
     "hash": "01c35ba5fdd1f8d5",
@@ -460,8 +500,8 @@
     "lastmod": "2026-12-09"
   },
   "/sectors/professional-services/specialist-accounting-firms/": {
-    "hash": "91fdda233992fe53",
-    "lastmod": "2026-12-09"
+    "hash": "f63ed24856e31b60",
+    "lastmod": "2026-12-23"
   },
   "/sectors/professional-services/surveying-and-property-advisory/": {
     "hash": "85aa6750d2a5ffbc",
@@ -508,8 +548,8 @@
     "lastmod": "2026-12-09"
   },
   "/services/exit-planning-advisor-uk/": {
-    "hash": "c486b42ccd968ad2",
-    "lastmod": "2026-12-14"
+    "hash": "bca5cc3fa7236920",
+    "lastmod": "2026-12-23"
   },
   "/services/exit-readiness-assessment/": {
     "hash": "b1460ec55ff3e424",
@@ -520,12 +560,12 @@
     "lastmod": "2026-12-09"
   },
   "/services/how-to-sell-a-business/": {
-    "hash": "6865e480068eb443",
-    "lastmod": "2026-12-09"
+    "hash": "36716cf54367c9c7",
+    "lastmod": "2026-12-23"
   },
   "/services/m-and-a-advisor-uk/": {
-    "hash": "31339066f486dd73",
-    "lastmod": "2026-12-09"
+    "hash": "9695765e8c4ea567",
+    "lastmod": "2026-12-23"
   },
   "/services/management-buyout-advisor-uk/": {
     "hash": "e648a16c98cfc8af",

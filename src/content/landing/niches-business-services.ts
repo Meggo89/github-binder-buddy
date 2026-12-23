@@ -320,6 +320,7 @@ export const BUSINESS_SERVICES_NICHES: NicheLanding[] = [
           "The buyer pool in UK recruitment is segmented and active. PE consolidators rolling up specialist niches (tech, finance, life sciences, energy, construction). Larger international staffing groups buying for capability or geography. Trade buyers in adjacent specialisms looking for cross-sell. Buyer composition for a specialist tech agency looks very different from a specialist healthcare agency, which looks different again from a generalist multi-sector business.",
           "We engage 12 to 24 months before a target exit. The longer window matters because the highest-return preparation work in recruitment (building out consultant retention arrangements, addressing top-biller concentration, surfacing NFI quality cleanly, and demonstrating sustainable margin through the cycle) takes time. Owners who address these honestly before going to market consistently outperform.",
           "This is not the right fit if your business is below £5M EV, or if more than 40% of revenue depends on one or two consultants who have not been engaged with the transaction story. The latter is fixable but takes time and is best addressed before, not during, a process.",
+          "For the routes, the buyer tests and the contract points that slow a deal, read our guide to [selling a recruitment agency in the UK](/insights/selling-a-recruitment-agency-uk/).",
         ],
       },
       {

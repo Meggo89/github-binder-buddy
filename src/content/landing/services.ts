@@ -56,6 +56,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
           "Customer concentration and contract tail come second. We map your top 20 customers by revenue, contract tail, length of relationship, contractual position, switching cost, and operational integration depth. Where concentration is high, we work with you to either broaden the book (where there is time) or document the depth of the anchor relationships properly so they can be defended rather than discounted.",
           "Management team depth and founder dependency third. The most overlooked piece of pre-sale work in the lower mid-market. We diagnose where you are personally the load-bearing structure (buying decisions, customer relationships, technical judgement, supplier negotiations) and work with you on the senior team build-out that lets a buyer see a business that can run without you.",
           "Tax structure, IP, contracts, property fourth. We coordinate with your tax advisers on pre-sale structuring (often substantial work in itself), with your lawyers on contract assignability and IP ownership clean-up, and with you on the property strategy where freehold sits in the business.",
+          "If a sale is more than a year away, our guide on [how to prepare your business for sale in the next two years](/insights/prepare-business-for-sale-two-year-plan/) sets out the order of work.",
         ],
       },
       {
@@ -140,6 +141,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
           "Stage four is competitive bidding. Indicative offers are received, evaluated, and a shortlist is selected. Selected buyers are admitted to deeper diligence and management meetings. Final binding offers are received. This stage runs four to eight weeks.",
           "Stage five is selection and diligence. The preferred buyer is selected and exclusivity is granted (usually with structuring discipline to protect the seller's position). Full diligence runs across commercial, financial, tax, legal, technical and (where applicable) operational and regulatory threads. Six to ten weeks.",
           "Stage six is legal documentation and exchange. The Share Purchase Agreement and ancillary documents are negotiated. Completion mechanics are agreed (working capital, completion accounts, earn-out where applicable). Exchange happens, sometimes simultaneously with completion, sometimes with a delay where regulatory or consent steps require it. Four to eight weeks.",
+          "Related guides: [how long it takes to sell a business in the UK](/insights/how-long-does-it-take-to-sell-a-business-uk/), [what buyers ask for in due diligence](/insights/what-buyers-ask-for-in-due-diligence/), [heads of terms: what is binding](/insights/heads-of-terms-what-is-binding/), [earn-outs explained](/insights/earn-outs-explained-uk/), [selling with a minority shareholder](/insights/selling-business-minority-shareholder-uk/), [employee ownership trust or trade sale](/insights/employee-ownership-trust-vs-trade-sale/) and [do you need an M&A adviser to sell a £10m business](/insights/do-you-need-an-ma-adviser-to-sell-a-10m-business/).",
         ],
       },
       {
@@ -435,7 +437,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
   {
     slug: "m-and-a-advisor-uk",
     name: "M&A adviser (UK)",
-    title: "M&A Adviser UK | Mastella Advisory",
+    title: "M&A Adviser UK: Sell-Side M&A Advisory | Mastella Advisory",
     metaDescription:
       "UK M&A adviser for SME owners worth £5M to £100M. Senior-led sell-side, buy-side, MBO and capital advisory. Confidential.",
     h1: "M&A adviser for UK SME owners",
@@ -532,6 +534,7 @@ export const SERVICE_LANDINGS: ServiceLanding[] = [
           "**Fee structure: full, transparent, in writing before signature.** A good M&A adviser shares the full fee structure in the first serious conversation: retainer amount and duration, success fee tiers, expenses treatment, any minimum fees or long-stop provisions, tail-period arrangements. A firm reluctant to be specific about fees before the engagement letter arrives is a firm you should be careful about. Retainer-led fee models fund senior-led delivery; commission-only models economically drive junior delivery regardless of how the mandate is sold.",
           "**Willingness to say the honest downside of choosing them.** The best M&A advisers will tell you, unprompted, where their model does not fit and where a different firm or a different transaction type would serve you better. If every firm you interview describes themselves as the right choice for every situation, you have learned nothing. The firm that says 'if your priority is X, firm Y is probably a better fit' is usually the firm to shortlist.",
           "**Bench depth beyond the lead adviser.** Even a senior-led boutique needs analytical bench depth to deliver at the level of intensity a modern M&A process requires. Ask about the in-house team (analysts, associates, technology capability) and the wider network the firm draws on for specialist counsel. Boutique senior-led delivery only works when the senior person is genuinely leveraged by strong analytical support behind them.",
+          "Not sure whether you need an adviser at all? Read [when an adviser pays for itself at £10m](/insights/do-you-need-an-ma-adviser-to-sell-a-10m-business/).",
         ],
       },
       {

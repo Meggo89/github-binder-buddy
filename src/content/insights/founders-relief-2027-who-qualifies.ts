@@ -12,7 +12,7 @@ const article: Article = {
       <p><em>Advised by Leo Meggitt, Managing Director, Mastella Advisory. Last updated November 2026.</em></p>
       <p>The Budget on 28 October 2026 introduced a new capital gains tax relief for founders. From April 2027, qualifying founders will pay 10% on up to £10m of lifetime gains when they sell shares in a company they started. For a higher-rate taxpayer, that compares with 24% on gains outside any relief.</p>
       <p>On a £10m gain the difference is £1.4m. That is a significant sum, and it is worth understanding whether you could qualify before you settle on the timing of a sale. For most owner-managed businesses the honest answer will be no, because the conditions are aimed at fast-growing companies. Some of the businesses we advise will meet them, though, and for those owners the relief could change the right moment to sell.</p>
-      <p>The rules below come from the government's consultation, which closes on 30 November 2026. They may change before legislation.</p>
+      <p>The rules below come from the government's consultation, which closed on 30 November 2026. They may change before legislation.</p>
       <h2>What does an individual need to meet?</h2>
       <p>Three personal conditions apply.</p>
       <ol>
@@ -46,7 +46,7 @@ const article: Article = {
       <p>If you want to talk through how the new rules affect your exit timing, email <a href="mailto:leo@mastellagroup.com">leo@mastellagroup.com</a> for a confidential conversation.</p>
       <h2>FAQ</h2>
       <h3>When does Founders' Relief start?</h3>
-      <p>The government intends it to apply to qualifying disposals from April 2027, subject to legislation after the consultation closes on 30 November 2026.</p>
+      <p>The government intends it to apply to qualifying disposals from April 2027, subject to legislation following the consultation, which closed on 30 November 2026.</p>
       <h3>What is the rate and limit?</h3>
       <p>10% capital gains tax on up to £10m of lifetime gains.</p>
       <h3>Can I claim both Founders' Relief and BADR?</h3>
@@ -64,7 +64,7 @@ const article: Article = {
   faqs: [
     {
       q: "When does Founders' Relief start?",
-      a: "The government intends it to apply to qualifying disposals from April 2027, subject to legislation after the consultation closes on 30 November 2026.",
+      a: "The government intends it to apply to qualifying disposals from April 2027, subject to legislation following the consultation, which closed on 30 November 2026.",
     },
     {
       q: "What is the rate and limit?",
