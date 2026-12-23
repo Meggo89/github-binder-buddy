@@ -5,12 +5,12 @@ const article: Article = {
   title: "Should you sell or hold your business? The inheritance tax maths after Budget 2026",
   titleTag: "Sell or Hold a Business? The IHT Maths | Mastella Advisory",
   excerpt:
-    "Since 6 April 2026, business property relief (BPR) for inheritance tax (IHT) has been capped. The first £2.5m of qualifying business value gets 100% relief and anything above that gets 50%, which is an effective IHT rate of 20% on the excess. The Budget on 28 October confirmed the £2.5m allowance and froze it until 5 April 2031. It can be transferred between spouses and civil partners.",
+    "Since 6 April 2026, business property relief (BPR) for inheritance tax (IHT) has been capped. The first £2.5m of qualifying business value gets 100% relief and anything above that gets 50%, which is an effective IHT rate of 20% on the excess. The allowance is fixed at £2.5m until April 2031, and any unused part can be transferred to a surviving spouse or civil partner.",
   metaDescription:
     "Business property relief is capped at £2.5m. Worked examples for a £6m and a £3m company show how IHT and CGT compare if you sell or hold.",
   content: `
       <p><em>Advised by Leo Meggitt, Managing Director, Mastella Advisory. Last updated December 2026.</em></p>
-      <p>Since 6 April 2026, business property relief (BPR) for inheritance tax (IHT) has been capped. The first £2.5m of qualifying business value gets 100% relief and anything above that gets 50%, which is an effective IHT rate of 20% on the excess. The Budget on 28 October confirmed the £2.5m allowance and froze it until 5 April 2031. It can be transferred between spouses and civil partners.</p>
+      <p>Since 6 April 2026, business property relief (BPR) for inheritance tax (IHT) has been capped. The first £2.5m of qualifying business value gets 100% relief and anything above that gets 50%, which is an effective IHT rate of 20% on the excess. The allowance is fixed at £2.5m until April 2031, and any unused part can be transferred to a surviving spouse or civil partner.</p>
       <p>For an owner thinking about a sale, that leaves a calculation many have never had to do: is the business worth more to the family held or sold, once both taxes are counted? The examples below show how the numbers behave. They are illustrations with simplifying assumptions, not advice.</p>
       <h2>Does the Budget change inheritance tax for business owners?</h2>
       <p>It confirmed the position and did not change it. There had been speculation that the 28 October Budget would soften the cap, and it did not. The Budget also made no change to capital gains tax (CGT) rates. For owners who sell, the Business Asset Disposal Relief (BADR) lifetime limit halves from £1m to £500,000 for disposals from 6 April 2027.</p>
@@ -26,7 +26,7 @@ const article: Article = {
       <p>Holding is ahead by about £836,000. The smaller the company relative to the allowance, the more of its value sits inside the 100% band, and the more the IHT result favours holding.</p>
       <h2>How much does the BADR change add to a sale?</h2>
       <p>From 6 April 2027 the BADR lifetime limit falls from £1m to £500,000. For a seller who would have used the full £1m, the extra £500,000 of gain is taxed at 24% instead of 18%, which costs 6% of £500,000, or £30,000. On a £6m company that is 0.5% of the price. The case for and against selling before April is set out in <a href="/insights/badr-changes-april-2027-should-you-sell-before/">the BADR changes in April 2027</a>.</p>
-      <p>A separate government consultation, which closes on 30 November 2026, looks at a lower rate of CGT for qualifying founder share sales. It is a proposal and not law.</p>
+      <p>A separate government consultation, which closed on 30 November 2026, proposed a 10% rate of CGT on qualifying founder share sales. It is a proposal and not yet law.</p>
       <h2>What else sits outside the examples?</h2>
       <p>Pensions are one item. From 6 April 2027, unused pension funds come within the estate for IHT. That matters for owners who had planned around a self-invested pension holding the business premises.</p>
       <p>The examples also leave out a good deal else. Cash can be spent, given away or put into assets that carry their own reliefs and risks. A buyer's price may include a rollover or a deferred element. The business may not qualify fully for BPR, for example if it holds a lot of investments. An owner who holds on may also still be running the business, and may value that.</p>
@@ -36,7 +36,7 @@ const article: Article = {
       <p>If you are weighing a sale and want a view on the price, start with a confidential conversation: <a href="mailto:leo@mastellagroup.com">leo@mastellagroup.com</a></p>
       <h2>Frequently asked questions</h2>
       <h3>Is business property relief capped?</h3>
-      <p>Yes. Since 6 April 2026 the first £2.5m of qualifying business value gets 100% relief and the excess gets 50%. The Budget of 28 October 2026 confirmed the allowance and froze it until 5 April 2031.</p>
+      <p>Yes. Since 6 April 2026 the first £2.5m of qualifying business value gets 100% relief and the excess gets 50%. The allowance is fixed at that level until April 2031.</p>
       <h3>Can the £2.5m allowance be shared with a spouse?</h3>
       <p>Yes. Unused allowance can be transferred between spouses and civil partners, so a married couple can shelter up to £5m of qualifying business value between them.</p>
       <h3>Is it better to sell a business or keep it for inheritance tax purposes?</h3>
@@ -47,7 +47,7 @@ const article: Article = {
       <p>From 6 April 2027, unused pension funds are brought within the estate for IHT.</p>
       
       <p>Not tax advice. These are illustrations with simplifying assumptions: single owner, qualifying trading company, nil rate bands and other reliefs ignored, negligible base cost, and 2026-27 CGT rates with the full £1m of BADR.</p>
-      <p><em>Sources: Budget 2026 (28 October 2026), OOTLAR Annex A on the BPR and APR allowance; HMRC policy paper on the BADR lifetime limit (29 October 2026); HCR Law, "Autumn Budget 2026 overview" (30 October 2026).</em></p>
+      <p><em>Sources: GOV.UK, Agricultural property relief and business property relief changes (policy paper, 26 November 2025, and the announcement of 23 December 2025 raising the allowance to £2.5m); Budget 2026 (28 October 2026); HMRC policy paper on the BADR lifetime limit (29 October 2026); HCR Law, "Autumn Budget 2026 overview" (30 October 2026).</em></p>
     `,
   author: 'Leo Meggitt',
   date: '24 December 2026',
@@ -58,7 +58,7 @@ const article: Article = {
   faqs: [
     {
       q: "Is business property relief capped?",
-      a: "Yes. Since 6 April 2026 the first £2.5m of qualifying business value gets 100% relief and the excess gets 50%. The Budget of 28 October 2026 confirmed the allowance and froze it until 5 April 2031.",
+      a: "Yes. Since 6 April 2026 the first £2.5m of qualifying business value gets 100% relief and the excess gets 50%. The allowance is fixed at that level until April 2031.",
     },
     {
       q: "Can the £2.5m allowance be shared with a spouse?",
