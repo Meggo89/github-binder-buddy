@@ -95,6 +95,7 @@ const article: Article = {
       <p class="report-cta-secondary">Or start with a confidential conversation: <a href="mailto:leo@mastellagroup.com">leo@mastellagroup.com</a></p>
       <aside class="report-related"><p class="report-related-label">Related</p><ul><li><a href="/insights/12-months-before-you-sell/">12 months before you sell: the preparation that moves the number</a></li><li><a href="/services/how-to-sell-a-business/">How to sell a business in the UK</a></li></ul></aside>
       <!--FORM:buyer-list-->
+      <p>Read how our <a href="/services/m-and-a-advisor-uk/">M&amp;A advisory for UK owners</a> works.</p>
       <h2 id="sources">Sources</h2>
       <div class="report-sources">
       <h3 id="deals-with-published-terms">Deals with published terms</h3>

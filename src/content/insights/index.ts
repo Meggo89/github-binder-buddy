@@ -70,11 +70,21 @@ import futureOfMaTech from './future-of-ma-technology-sector';
 import smeValuations from './sme-valuations-key-considerations';
 import postMergerIntegration from './post-merger-integration-success';
 import type { Article } from './types';
+import howLongDoesItTakeToSellABusinessUk from './how-long-does-it-take-to-sell-a-business-uk';
+import sellOrHoldBusinessInheritanceTax from './sell-or-hold-business-inheritance-tax';
+import sellingBusinessMinorityShareholderUk from './selling-business-minority-shareholder-uk';
+import employeeOwnershipTrustVsTradeSale from './employee-ownership-trust-vs-trade-sale';
+import sellingARecruitmentAgencyUk from './selling-a-recruitment-agency-uk';
+import whatBuyersAskForInDueDiligence from './what-buyers-ask-for-in-due-diligence';
+import whatIsAUkFireAndSecurityBusinessWorth from './what-is-a-uk-fire-and-security-business-worth';
+import prepareBusinessForSaleTwoYearPlan from './prepare-business-for-sale-two-year-plan';
+import doYouNeedAnMaAdviserToSellA10mBusiness from './do-you-need-an-ma-adviser-to-sell-a-10m-business';
+import howToSellACareBusinessUk from './how-to-sell-a-care-business-uk';
 
 export type { Article };
 export { INSIGHT_LINKS } from './related';
 
-// Display order: newest first. The five sector reports and two research articles of 14 December 2026 lead,
+// Display order: newest first. The ten owner guides of 24 December 2026 lead, then the five sector reports and two research articles of 14 December 2026 lead,
 // then the three sector reports and two research articles of 14 December 2026 (first batch),
 // then the seven sector reports of 9 December 2026, then the fourteen
 // sector reports of 26 November 2026, then the five
@@ -83,6 +93,16 @@ export { INSIGHT_LINKS } from './related';
 // articles published earlier in November 2026, then the five pillar articles from August 2026,
 // then the earlier long-form pieces.
 export const articles: Article[] = [
+  howToSellACareBusinessUk,
+  doYouNeedAnMaAdviserToSellA10mBusiness,
+  prepareBusinessForSaleTwoYearPlan,
+  whatIsAUkFireAndSecurityBusinessWorth,
+  whatBuyersAskForInDueDiligence,
+  sellingARecruitmentAgencyUk,
+  employeeOwnershipTrustVsTradeSale,
+  sellingBusinessMinorityShareholderUk,
+  sellOrHoldBusinessInheritanceTax,
+  howLongDoesItTakeToSellABusinessUk,
   reportLiftsDoorsAccessMaintenance,
   reportGroundsMaintenanceLandscaping,
   reportPestControlHygieneWashroom,

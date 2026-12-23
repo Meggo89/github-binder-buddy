@@ -312,6 +312,7 @@ export const HEALTHCARE_NICHES: NicheLanding[] = [
           "Regulated and contractual diligence sit on longer clocks than commercial diligence. CQC reports across every site, LA / CCG / ICB contract novation, property and lease diligence, and (for any open commissioning matters) ongoing dialogue with commissioners. We build all of this into the process design from the start.",
           "Buyer mapping covers two distinct pools simultaneously: operating acquirers (PE consolidators and strategic operators) and property-led acquirers. The right process design surfaces interest from both, often producing the strongest total outcome through an OpCo/PropCo structure rather than a single-pool sale. Our buyer mapping is supported by our proprietary technology layer for surfacing acquirer signals.",
           "Carer and senior team engagement is structured into the process design from the start. Get this wrong and the deal stalls; get it right and the buyer pays for the team alongside the assets. See [the healthcare services pillar](/sectors/healthcare-services/) for context and [mental health services](/sectors/healthcare-services/mental-health-services/) for the closest specialist niche.",
+          "For the CQC steps and the choice between a share sale and a transfer of the service, read [how to sell a care business](/insights/how-to-sell-a-care-business-uk/).",
         ],
       },
     ],

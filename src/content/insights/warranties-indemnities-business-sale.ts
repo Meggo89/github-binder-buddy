@@ -21,6 +21,7 @@ const article: Article = {
       <h2>How does disclosure protect the seller?</h2>
       <p>The seller protects itself against warranty claims by disclosing matters against the warranties in a disclosure letter. If something is fairly disclosed, the buyer cannot later claim for it, because it knew about it when it bought the business.</p>
       <p>Good disclosure is specific. A general statement that "the data room is disclosed" is often resisted by buyers. Sellers should list known issues clearly, with enough detail for the buyer to understand them. This is one of the main reasons <a href="/process/">preparation matters</a>. Owners who know their business's weak spots and set them out early are in a far stronger position than those who discover them during the drafting.</p>
+      <p>What you tell the buyer during due diligence feeds the disclosure letter, and our guide to <a href="/insights/what-buyers-ask-for-in-due-diligence/">what buyers ask for in due diligence</a> lists the records they request first.</p>
       <h2>How are claims limited?</h2>
       <p>The sale agreement should include limitations on the seller's liability. The main ones are:</p>
       <ul>

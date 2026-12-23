@@ -40,6 +40,7 @@ const article: Article = {
       <p>The strongest heads of terms come from <a href="/process/">a process where several credible buyers are bidding at the same time</a>. Each knows it is not the only party, so terms are clearer and price is firmer. Signing heads with the only buyer you have spoken to leaves you negotiating the rest of the deal on their terms.</p>
       <p>This article is general information, not legal advice. Your lawyer should review heads of terms before you sign.</p>
       <p>If you have heads of terms in front of you and want a view in confidence, email <a href="mailto:leo@mastellagroup.com">leo@mastellagroup.com</a>.</p>
+      <p>After heads of terms are agreed, the buyer's advisers send their first due diligence request list; see <a href="/insights/what-buyers-ask-for-in-due-diligence/">what buyers ask for in due diligence</a>.</p>
       <h2>FAQ</h2>
       <h3>Are heads of terms legally binding?</h3>
       <p>Mostly not. Clauses on exclusivity, confidentiality, costs and governing law are usually binding. Price and other commercial terms are usually subject to contract.</p>

@@ -8,6 +8,46 @@ export type InsightLinks = {
 };
 
 export const INSIGHT_LINKS: Record<string, InsightLinks> = {
+  'how-long-does-it-take-to-sell-a-business-uk': {
+    pillarSlug: 'business-services',
+    related: ['12-months-before-you-sell', 'heads-of-terms-what-is-binding', 'badr-changes-april-2027-should-you-sell-before'],
+  },
+  'sell-or-hold-business-inheritance-tax': {
+    pillarSlug: 'business-services',
+    related: ['badr-changes-april-2027-should-you-sell-before', 'founders-relief-2027-who-qualifies', 'how-long-does-it-take-to-sell-a-business-uk'],
+  },
+  'selling-business-minority-shareholder-uk': {
+    pillarSlug: 'business-services',
+    related: ['heads-of-terms-what-is-binding', '12-months-before-you-sell', 'warranties-indemnities-business-sale'],
+  },
+  'employee-ownership-trust-vs-trade-sale': {
+    pillarSlug: 'business-services',
+    related: ['earn-outs-explained-uk', 'badr-changes-april-2027-should-you-sell-before', 'rollover-equity-explained'],
+  },
+  'selling-a-recruitment-agency-uk': {
+    pillarSlug: 'business-services',
+    related: ['recruitment-staffing-ma-2026', 'earn-outs-explained-uk', 'ebitda-add-backs-buyers-accept'],
+  },
+  'what-buyers-ask-for-in-due-diligence': {
+    pillarSlug: 'business-services',
+    related: ['ebitda-add-backs-buyers-accept', 'warranties-indemnities-business-sale', 'heads-of-terms-what-is-binding'],
+  },
+  'what-is-a-uk-fire-and-security-business-worth': {
+    pillarSlug: 'business-services',
+    related: ['fire-security-life-safety-ma-2026', 'accountant-valuation-vs-market-valuation', 'ebitda-add-backs-buyers-accept'],
+  },
+  'prepare-business-for-sale-two-year-plan': {
+    pillarSlug: 'business-services',
+    related: ['12-months-before-you-sell', 'comprehensive-guide-business-exits', 'ebitda-add-backs-buyers-accept'],
+  },
+  'do-you-need-an-ma-adviser-to-sell-a-10m-business': {
+    pillarSlug: 'business-services',
+    related: ['heads-of-terms-what-is-binding', 'earn-outs-explained-uk', '12-months-before-you-sell'],
+  },
+  'how-to-sell-a-care-business-uk': {
+    pillarSlug: 'healthcare-services',
+    related: ['care-complex-care-ma-2026', 'healthcare-services-ma-2026', 'what-buyers-ask-for-in-due-diligence'],
+  },
   'lifts-doors-access-maintenance-ma-2026': {
     pillarSlug: 'business-services',
     related: ['fire-security-life-safety-ma-2026', 'building-services-compliance-ma-2026', 'facilities-management-cleaning-ma-2026'],

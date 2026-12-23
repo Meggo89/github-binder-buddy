@@ -17,6 +17,7 @@ const article: Article = {
 
       <p>The order below is roughly the order of return-on-effort. Start at the top.</p>
 
+      <p>If you are further out than 12 months, see our <a href="/insights/prepare-business-for-sale-two-year-plan/">two-year plan for preparing a business for sale</a>.</p>
       <h2>1. Financial hygiene</h2>
 
       <p>The single highest-return item on the pre-sale list. Buyers will rebuild your EBITDA from your management accounts during diligence. Every adjustment you make (owner salary normalisation, personal expenses, one-off items, pro-forma adjustments) will be tested. Owners who arrive with a defensible EBITDA bridge already documented, backed by supporting evidence, keep the value they claim. Owners who leave adjustments undocumented lose them.</p>
@@ -32,6 +33,7 @@ const article: Article = {
 
       <p>Where owners have historically run their business on annual accounts alone, this piece of work often takes 6 months to do properly. Start early.</p>
 
+      <p>Gathering the records a buyer asks for in the first week of due diligence is a sensible early task; see <a href="/insights/what-buyers-ask-for-in-due-diligence/">what buyers ask for in due diligence</a>.</p>
       <h2>2. Customer concentration</h2>
 
       <p>Customer concentration is the single most-cited diligence flag across every sector we cover. The rule of thumb in the UK lower mid-market is that no single customer should represent more than 10 to 15% of revenue. Concentrations above 20% typically discount the multiple. Concentrations above 30% narrow the buyer pool materially. Concentrations above 50% often kill deals outright.</p>
